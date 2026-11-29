@@ -1,0 +1,164 @@
+{
+  "version": "3.2.2",
+  "iconBase": "3.1.0",
+  "sources": {
+    "tsx": "https://github.com/impertisi/impertisi-equipe/blob/main/components/TeamNavigationV2.tsx",
+    "css": "https://github.com/impertisi/impertisi-equipe/blob/main/components/team-navigation-v2.css"
+  },
+  "statusDefinitions": {
+    "extraido": "geometria e comportamento de origem adaptados a API reutilizável; validar paridade no app",
+    "tokens": "existente na base V3.1",
+    "referencia": "referência existente ou parcial",
+    "pendente": "não implementado; fonte adicional necessária",
+    "implementado": "componente aprovado no DS, ainda não integrado em produção"
+  },
+  "components": [
+    {
+      "category": "identidade",
+      "name": "Identidade visual",
+      "status": "tokens",
+      "notes": "Cores e tipografia V3.1 preservadas; logotipos pendentes de inventário."
+    },
+    {
+      "category": "iconografia",
+      "name": "Iconografia",
+      "status": "tokens",
+      "notes": "91 SVGs da V3.1; nenhuma alteração nesta entrega.",
+      "component": "manifest.json"
+    },
+    {
+      "category": "navegacao",
+      "name": "Cabeçalho secundário",
+      "status": "extraido",
+      "notes": "34 px; ações laterais e título centralizado.",
+      "component": "CabecalhoSecundario"
+    },
+    {
+      "category": "navegacao",
+      "name": "Submenu horizontal",
+      "status": "extraido",
+      "notes": "39 px; #8CC8D5; cantos 13 px; margens 17 px; seleção branca. Variante cliente com margens 15 px.",
+      "component": "SubmenuHorizontal"
+    },
+    {
+      "category": "navegacao",
+      "name": "Cabeçalho principal",
+      "status": "pendente",
+      "notes": "Fonte Equipe localizada; logo e comportamento completo ainda não extraídos."
+    },
+    {
+      "category": "navegacao",
+      "name": "Rodapé Equipe",
+      "status": "pendente",
+      "notes": "CSS localizado; curva e FAB dependem dos vetores e comportamento de origem."
+    },
+    {
+      "category": "navegacao",
+      "name": "Rodapé Liquid Glass do Gestão",
+      "status": "pendente",
+      "notes": "Código principal do Gestão não retornou conteúdo."
+    },
+    {
+      "category": "navegacao",
+      "name": "Menu de tela cheia",
+      "status": "pendente",
+      "notes": "Requer fonte atual do Gestão."
+    },
+    {
+      "category": "componentes",
+      "name": "Busca expansível",
+      "status": "extraido",
+      "notes": "Expansão da direita para a esquerda: 360 ms; opacidade 240 ms.",
+      "component": "BuscaExpansivel"
+    },
+    {
+      "category": "componentes",
+      "name": "Filtro popover",
+      "status": "extraido",
+      "notes": "Largura até 235 px; raio 15 px; opções de 39 px.",
+      "component": "FiltroPopover"
+    },
+    {
+      "category": "componentes",
+      "name": "Botões, campos e seletores",
+      "status": "referencia",
+      "notes": "Galeria existente; extrair variantes de produção antes de aprovar."
+    },
+    {
+      "category": "cards",
+      "name": "Régua de indicadores",
+      "status": "extraido",
+      "notes": "4 colunas no resumo de simulações; altura mínima 60 px; números 16 px/800.",
+      "component": "ReguaIndicadores"
+    },
+    {
+      "category": "cards",
+      "name": "Régua de status",
+      "status": "extraido",
+      "notes": "Variante selecionável de ReguaIndicadores; mesmas dimensões, divisórias permanentes, fundo e texto ativos; ReguaStatus mantido como alias.",
+      "component": "ReguaStatus"
+    },
+    {
+      "category": "cards",
+      "name": "Cards de listagem e resumos",
+      "status": "pendente",
+      "notes": "Precisam de extração por tela."
+    },
+    {
+      "category": "feedback",
+      "name": "Pop-up de confirmação",
+      "status": "extraido",
+      "notes": "Variante de saída do orçamento do Equipe: 365 px máx., raio 19 px. Escuro aprovado: superfície #1D272C, ícone #163A46, botão secundário #2A383F.",
+      "component": "PopupConfirmacao"
+    },
+    {
+      "category": "feedback",
+      "name": "Toast",
+      "status": "implementado",
+      "component": "Toast",
+      "notes": "Centralizado no viewport, largura máxima 370 px; sem backdrop nem bloqueio de cliques. Duração 3–10 s conforme tamanho, saída de 200 ms, claro/escuro. Novo padrão aprovado, integração nos apps pendente."
+    },
+    {
+      "category": "feedback",
+      "name": "Alertas e notificações",
+      "status": "pendente",
+      "notes": "A central e o sino exigem extração adicional."
+    },
+    {
+      "category": "status",
+      "name": "Pílulas de status",
+      "status": "pendente",
+      "notes": "Sem tokens de produção confirmados para todas as situações."
+    },
+    {
+      "category": "animacoes",
+      "name": "Transições e carregamento",
+      "status": "referencia",
+      "notes": "Submenu e busca extraídos; demais animações precisam de inventário."
+    },
+    {
+      "category": "estados",
+      "name": "Vazio, carregando, erro, sucesso",
+      "status": "pendente",
+      "notes": "Não criar layouts substitutos sem fonte."
+    },
+    {
+      "category": "temas",
+      "name": "Claro, escuro e automático",
+      "status": "referencia",
+      "notes": "Tokens V3.1; escuro das novas amostras é proposta a validar."
+    },
+    {
+      "category": "responsividade",
+      "name": "Dimensões e espaçamentos",
+      "status": "referencia",
+      "notes": "Tokens existentes; variações por dispositivo devem ser extraídas."
+    },
+    {
+      "category": "regras",
+      "name": "Regras técnicas",
+      "status": "tokens",
+      "notes": "SVGs oficiais, IDs preservados, OKC e rastreabilidade."
+    }
+  ]
+}

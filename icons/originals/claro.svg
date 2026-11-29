@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="2981.2 3123.78 557.2 556.92"><defs>
+  <style type="text/css">
+   
+    .str6 {stroke:black;stroke-width:33.86;stroke-miterlimit:22.9256}
+    .str5 {stroke:black;stroke-width:42.33;stroke-miterlimit:22.9256}
+    .str4 {stroke:black;stroke-width:33.86;stroke-linecap:round;stroke-miterlimit:22.9256}
+    .str2 {stroke:#373435;stroke-width:33.86;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:22.9256}
+    .str3 {stroke:#373435;stroke-width:42.33;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:22.9256}
+    .str0 {stroke:black;stroke-width:42.33;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:22.9256}
+    .str1 {stroke:black;stroke-width:50.79;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:22.9256}
+    .fil0 {fill:none}
+    .fil1 {fill:#373435}
+    .fil4 {fill:black}
+    .fil2 {fill:#373435;fill-rule:nonzero}
+    .fil3 {fill:black;fill-rule:nonzero}
+   
+  </style>
+ </defs>
+ <g>
+   <circle class="fil0 str0" cx="3259.66" cy="3402.24" r="114.22"/>
+   <line class="fil0 str1" x1="3259.66" y1="3173.78" x2="3259.94" y2="3173.78"/>
+   <line class="fil0 str1" x1="3488.12" y1="3402.24" x2="3488.4" y2="3402.24"/>
+   <line class="fil0 str1" x1="3259.66" y1="3630.7" x2="3259.94" y2="3630.7"/>
+   <line class="fil0 str1" x1="3031.2" y1="3402.24" x2="3031.49" y2="3402.24"/>
+   <line class="fil0 str1" x1="3421.2" y1="3240.7" x2="3421.49" y2="3240.7"/>
+   <line class="fil0 str1" x1="3421.2" y1="3563.78" x2="3421.49" y2="3563.78"/>
+   <line class="fil0 str1" x1="3098.12" y1="3563.78" x2="3098.4" y2="3563.78"/>
+   <line class="fil0 str1" x1="3098.12" y1="3240.7" x2="3098.4" y2="3240.7"/>
+  </g>
+  </svg>

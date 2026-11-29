@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="284.44 1092.99 629.16 523.33"><defs>
+  <style type="text/css">
+   
+    .str6 {stroke:black;stroke-width:33.86;stroke-miterlimit:22.9256}
+    .str5 {stroke:black;stroke-width:42.33;stroke-miterlimit:22.9256}
+    .str4 {stroke:black;stroke-width:33.86;stroke-linecap:round;stroke-miterlimit:22.9256}
+    .str2 {stroke:#373435;stroke-width:33.86;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:22.9256}
+    .str3 {stroke:#373435;stroke-width:42.33;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:22.9256}
+    .str0 {stroke:black;stroke-width:42.33;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:22.9256}
+    .str1 {stroke:black;stroke-width:50.79;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:22.9256}
+    .fil0 {fill:none}
+    .fil1 {fill:#373435}
+    .fil4 {fill:black}
+    .fil2 {fill:#373435;fill-rule:nonzero}
+    .fil3 {fill:black;fill-rule:nonzero}
+   
+  </style>
+ </defs>
+ <g id="_1415967622928">
+   <path class="fil0 str0" d="M863.59 1222.37l-237.89 151.53c-8.06,4.68 -17.23,7.15 -26.57,7.15 -9.32,0 -18.49,-2.47 -26.56,-7.16l-238.13 -151.52"/>
+   <path class="fil0 str0" d="M387.35 1142.99l423.33 0c29.22,0 52.92,23.7 52.92,52.92l-0.01 317.49c0.01,29.21 -23.69,52.91 -52.91,52.91l-423.33 0.01c-29.21,-0.01 -52.91,-23.71 -52.91,-52.93l0 -317.48c0,-29.22 23.7,-52.92 52.92,-52.92z"/>
+  </g>
+  </svg>

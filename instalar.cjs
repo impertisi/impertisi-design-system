@@ -1,6 +1,6 @@
 const fs=require('node:fs'),p=require('node:path');
 const src=__dirname;const roots=process.argv.slice(2);if(!roots.length){console.error('Informe os caminhos dos apps.');process.exit(1)}
-const files=['index.html','manifest.json','DESIGN-SYSTEM.md','AGENTS.md','README.md','icons','tokens','src','documentation'];
+const files=['index.html','componentes.html','manifest.json','DESIGN-SYSTEM.md','AGENTS.md','README.md','icons','tokens','src','documentation'];
 function walk(base,rel){const full=p.join(base,rel);return fs.statSync(full).isDirectory()?fs.readdirSync(full).flatMap(n=>walk(base,p.join(rel,n))):[rel]}
 const paths=files.flatMap(f=>walk(src,f));
 const plan=roots.map(r=>{r=p.resolve(r);if(!fs.existsSync(p.join(r,'package.json')))throw Error('Projeto Node não encontrado: '+r);return p.join(r,'design-system')});

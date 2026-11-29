@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW 2017 -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="91.44mm" height="91.44mm" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 9144 9144"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .str0 {stroke:black;stroke-width:42.33;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:22.9256}
+    .fil0 {fill:none}
+   ]]>
+  </style>
+ </defs>
+ <g id="Camada_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <path class="fil0 str0" d="M4776.59 5271.38l149.62 0c13.77,-0.01 24.94,11.16 24.94,24.93l-0.01 49.87c0.01,13.77 -11.16,24.94 -24.93,24.94l-149.62 0c-13.76,0 -24.93,-11.17 -24.93,-24.94l0 -49.87c0,-13.77 11.17,-24.94 24.94,-24.94z"/>
+  <path class="fil0 str0" d="M4951.14 5321.25l49.88 0c27.54,0 49.87,22.33 49.87,49.87l0 349.11c0,27.53 -22.33,49.86 -49.87,49.86l-299.23 0c-27.53,0 -49.87,-22.33 -49.87,-49.87l-0.01 -349.1c0.01,-27.54 22.35,-49.87 49.88,-49.87l49.87 0"/>
+  <line class="fil0 str0" x1="4851.4" y1="5495.8" x2="4951.14" y2= "5495.8" />
+  <line class="fil0 str0" x1="4851.4" y1="5620.48" x2="4951.14" y2= "5620.48" />
+  <line class="fil0 str0" x1="4751.66" y1="5495.8" x2="4751.91" y2= "5495.8" />
+  <line class="fil0 str0" x1="4751.66" y1="5620.48" x2="4751.91" y2= "5620.48" />
+ </g>
+</svg>

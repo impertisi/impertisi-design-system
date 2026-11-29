@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="2265.64 11375.76 627.17972 629.15"><defs>
+  <style type="text/css">
+   
+    .str6 {stroke:black;stroke-width:33.86;stroke-miterlimit:22.9256}
+    .str5 {stroke:black;stroke-width:42.33;stroke-miterlimit:22.9256}
+    .str4 {stroke:black;stroke-width:33.86;stroke-linecap:round;stroke-miterlimit:22.9256}
+    .str2 {stroke:#373435;stroke-width:33.86;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:22.9256}
+    .str3 {stroke:#373435;stroke-width:42.33;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:22.9256}
+    .str0 {stroke:black;stroke-width:42.33;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:22.9256}
+    .str1 {stroke:black;stroke-width:50.79;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:22.9256}
+    .fil0 {fill:none}
+    .fil1 {fill:#373435}
+    .fil4 {fill:black}
+    .fil2 {fill:#373435;fill-rule:nonzero}
+    .fil3 {fill:black;fill-rule:nonzero}
+   
+  </style>
+ </defs>
+ <g>
+   <path class="fil0 str0" d="M2580.21 11637.42c-29.2,0 -52.9,23.7 -52.9,52.91 0,26.99 -2.65,66.41 -6.88,105.83"/>
+   <path class="fil0 str0" d="M2633.13 11719.96c0,62.97 0,168.8 -26.46,234.95"/>
+   <path class="fil0 str0" d="M2720.17 11928.98c3.18,-15.88 11.38,-60.85 13.23,-79.9"/>
+   <path class="fil0 str0" d="M2315.64 11690.33c0.01,-146.09 118.49,-264.57 264.57,-264.57 83.27,0 161.73,39.21 211.67,105.82"/>
+   <line class="fil0 str0" x1="2315.64" y1="11796.16" x2="2315.9" y2="11796.16"/>
+   <path class="fil0 str0" d="M2839.5 11796.16c5.29,-52.92 3.47,-141.65 0,-158.74"/>
+   <path class="fil0 str0" d="M2395.01 11888.77c13.23,-39.69 26.46,-119.06 26.46,-198.44 0.01,-0.08 0.01,-0.16 0.01,-0.24 0,-17.92 3.06,-35.77 8.99,-52.67"/>
+   <path class="fil0 str0" d="M2491.58 11954.91c5.56,-17.46 11.91,-34.93 15.08,-52.92"/>
+   <path class="fil0 str0" d="M2500.84 11552.76c24.12,-13.92 51.54,-21.27 79.37,-21.27 87.66,0 158.75,71.09 158.75,158.74 0,0.02 0,0.08 0,0.1l0 52.92"/>
+  </g>
+  </svg>

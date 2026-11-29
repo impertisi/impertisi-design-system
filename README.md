@@ -7,9 +7,26 @@ Abra index.html no navegador para consultar a galeria completa.
 Execute no terminal, dentro desta pasta: 
 
 ```cmd
-node instalar.cjs "%USERPROFILE%\impertisi-app" "%USERPROFILE%\impertisi-equipe" "%USERPROFILE%\impertisi-orcamento"
+node instalar.cjs "%USERPROFILE%\impertisi-app" "%USERPROFILE%\impertisi-equipe" "%USERPROFILE%\app-impertisi-calculadora"
 ```
 
 O instalador copia a biblioteca para design-system/ de cada projeto, sem sobrescrever arquivos existentes diferentes. Não edita arquivos de aplicação, não faz commit e não publica. Confirme os caminhos dos seus projetos locais antes de executar.
 
 Para usar o componente React posteriormente, importe src/Icon.tsx e tokens/tokens.css com cuidado: os tokens incluem variáveis globais da galeria. Nenhuma migração de componentes existentes foi realizada.
+
+## V3.1
+91 ícones oficiais. Para atualizar instalações V3, utilize o atualizador verificado fornecido no pacote de atualização.
+
+## V3.2.1 — biblioteca de componentes
+Abra `componentes.html` para demonstrações e inventário de pendências. Importação React: `src/components/index.tsx` e tokens do DS (avalie colisões antes de importar). A API desacopla a navegação e os dados reais; cada app fornece os callbacks. Não substitui as telas existentes. Use Montserrat no cabeçalho/submenu Equipe se já instalado, mantendo Plus Jakarta Sans nos demais componentes. As variantes escuro e Gestão são referências para validação.
+
+## Correções V3.2.1
+- Pop-up: paleta escura integral; ícone e ação secundária sem superfícies claras.
+- Régua: `ReguaIndicadores` com variante `selecionavel` (ou `informativa` padrão). `ReguaStatus` permanece como alias compatível. Mesma geometria, divisórias permanentes; seleção apenas por cor de fundo e texto.
+- Alterações aprovadas no DS; validação nos aplicativos ainda pendente.
+
+## V3.2.2 — Toast central (Feedback)
+- `Toast` em `src/components/index.tsx`: centralizado no viewport por portal; sem fundo modal, blur, bloqueio de cliques ou captura de foco. Uma mensagem por instância; `eventId` permite repetir a mesma mensagem.
+- Paleta clara #103849, escura #243C49, texto branco, raio 12 px, largura até 370 px, entrada 250 ms e saída 200 ms; respeita `prefers-reduced-motion`. Duração automática de 3 a 10 segundos (`2000 + 55 ms × caracteres`, limitada ao intervalo). Mensagens longas ou com ação obrigatória devem usar outro componente.
+- `role=status` / `aria-live=polite`. Use `theme` se o tema for definido em um contêiner e não no documento. Ex.: `<Toast message={message} eventId={notificationId} onDismiss={() => setMessage(null)} />`.
+- Padrão aprovado no DS; migração dos toasts existentes dos três apps e publicação ainda pendentes.

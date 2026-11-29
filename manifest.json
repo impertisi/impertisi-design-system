@@ -1,6 +1,6 @@
 {
-  "version": "3.0.0",
-  "source": "impertisi-design-system-v3.html",
+  "version": "3.2.2",
+  "source": "impertisi-design-system-v3.1.html",
   "icons": [
     {
       "id": "abandonar",
@@ -441,6 +441,295 @@
       "cat": "Comunicação",
       "fn": "Contato via WhatsApp.",
       "path": "icons/optimized/social_whatsapp.svg"
+    },
+    {
+      "id": "email",
+      "file": "email.svg",
+      "label": "E-mail",
+      "cat": "Comunicação",
+      "fn": "E-mail. Aplicações definidas conforme a necessidade dos aplicativos.",
+      "path": "icons/optimized/email.svg"
+    },
+    {
+      "id": "relogio",
+      "file": "relogio.svg",
+      "label": "Relógio",
+      "cat": "Gestão",
+      "fn": "Relógio. Aplicações definidas conforme a necessidade dos aplicativos.",
+      "path": "icons/optimized/relogio.svg"
+    },
+    {
+      "id": "camera",
+      "file": "camera.svg",
+      "label": "Câmera",
+      "cat": "Ações",
+      "fn": "Câmera. Aplicações definidas conforme a necessidade dos aplicativos.",
+      "path": "icons/optimized/camera.svg"
+    },
+    {
+      "id": "confirmado",
+      "file": "confirmado.svg",
+      "label": "Confirmado",
+      "cat": "Ações",
+      "fn": "Confirmado. Aplicações definidas conforme a necessidade dos aplicativos.",
+      "path": "icons/optimized/confirmado.svg"
+    },
+    {
+      "id": "informacao",
+      "file": "informacao.svg",
+      "label": "Informação",
+      "cat": "Alertas",
+      "fn": "Informação. Aplicações definidas conforme a necessidade dos aplicativos.",
+      "path": "icons/optimized/informacao.svg"
+    },
+    {
+      "id": "entrada",
+      "file": "entrada.svg",
+      "label": "Entrada",
+      "cat": "Financeiro",
+      "fn": "Entrada. Aplicações definidas conforme a necessidade dos aplicativos.",
+      "path": "icons/optimized/entrada.svg"
+    },
+    {
+      "id": "saida",
+      "file": "saida.svg",
+      "label": "Saída",
+      "cat": "Financeiro",
+      "fn": "Saída. Aplicações definidas conforme a necessidade dos aplicativos.",
+      "path": "icons/optimized/saida.svg"
+    },
+    {
+      "id": "face_id",
+      "file": "face_id.svg",
+      "label": "Face ID",
+      "cat": "Pessoas",
+      "fn": "Face ID. Aplicações definidas conforme a necessidade dos aplicativos.",
+      "path": "icons/optimized/face_id.svg"
+    },
+    {
+      "id": "claro",
+      "file": "claro.svg",
+      "label": "Claro",
+      "cat": "Gestão",
+      "fn": "Claro. Aplicações definidas conforme a necessidade dos aplicativos.",
+      "path": "icons/optimized/claro.svg"
+    },
+    {
+      "id": "escuro",
+      "file": "escuro.svg",
+      "label": "Escuro",
+      "cat": "Gestão",
+      "fn": "Escuro. Aplicações definidas conforme a necessidade dos aplicativos.",
+      "path": "icons/optimized/escuro.svg"
+    },
+    {
+      "id": "automatico",
+      "file": "automatico.svg",
+      "label": "Automático",
+      "cat": "Gestão",
+      "fn": "Automático. Aplicações definidas conforme a necessidade dos aplicativos.",
+      "path": "icons/optimized/automatico.svg"
+    },
+    {
+      "id": "mais_opcoes",
+      "file": "mais_opcoes.svg",
+      "label": "Mais opções",
+      "cat": "Ações",
+      "fn": "Mais opções. Aplicações definidas conforme a necessidade dos aplicativos.",
+      "path": "icons/optimized/mais_opcoes.svg"
+    },
+    {
+      "id": "seta_direcional",
+      "file": "seta_direcional.svg",
+      "label": "Seta direcional",
+      "cat": "Navegação",
+      "fn": "Seta direcional. Aplicações definidas conforme a necessidade dos aplicativos.",
+      "path": "icons/optimized/seta_direcional.svg"
+    },
+    {
+      "id": "aparencia",
+      "file": "aparencia.svg",
+      "label": "Aparência",
+      "cat": "Gestão",
+      "fn": "Aparência. Aplicações definidas conforme a necessidade dos aplicativos.",
+      "path": "icons/optimized/aparencia.svg"
+    },
+    {
+      "id": "integracoes",
+      "file": "integracoes.svg",
+      "label": "Integrações",
+      "cat": "Gestão",
+      "fn": "Integrações. Aplicações definidas conforme a necessidade dos aplicativos.",
+      "path": "icons/optimized/integracoes.svg"
+    },
+    {
+      "id": "excluir",
+      "file": "excluir.svg",
+      "label": "Excluir",
+      "cat": "Ações",
+      "fn": "Excluir. Aplicações definidas conforme a necessidade dos aplicativos.",
+      "path": "icons/optimized/excluir.svg"
+    },
+    {
+      "id": "baixar",
+      "file": "baixar.svg",
+      "label": "Baixar",
+      "cat": "Ações",
+      "fn": "Baixar. Aplicações definidas conforme a necessidade dos aplicativos.",
+      "path": "icons/optimized/baixar.svg"
+    },
+    {
+      "id": "carregar",
+      "file": "carregar.svg",
+      "label": "Carregar",
+      "cat": "Ações",
+      "fn": "Carregar. Aplicações definidas conforme a necessidade dos aplicativos.",
+      "path": "icons/optimized/carregar.svg"
+    },
+    {
+      "id": "assinatura",
+      "file": "assinatura.svg",
+      "label": "Assinatura",
+      "cat": "Ações",
+      "fn": "Assinatura. Aplicações definidas conforme a necessidade dos aplicativos.",
+      "path": "icons/optimized/assinatura.svg"
+    },
+    {
+      "id": "diminuir",
+      "file": "diminuir.svg",
+      "label": "Diminuir",
+      "cat": "Ações",
+      "fn": "Diminuir. Aplicações definidas conforme a necessidade dos aplicativos.",
+      "path": "icons/optimized/diminuir.svg"
+    },
+    {
+      "id": "anexar",
+      "file": "anexar.svg",
+      "label": "Anexar",
+      "cat": "Ações",
+      "fn": "Anexar. Aplicações definidas conforme a necessidade dos aplicativos.",
+      "path": "icons/optimized/anexar.svg"
+    },
+    {
+      "id": "imprimir",
+      "file": "imprimir.svg",
+      "label": "Imprimir",
+      "cat": "Ações",
+      "fn": "Imprimir. Aplicações definidas conforme a necessidade dos aplicativos.",
+      "path": "icons/optimized/imprimir.svg"
+    },
+    {
+      "id": "enviar",
+      "file": "enviar.svg",
+      "label": "Enviar",
+      "cat": "Comunicação",
+      "fn": "Enviar. Aplicações definidas conforme a necessidade dos aplicativos.",
+      "path": "icons/optimized/enviar.svg"
+    },
+    {
+      "id": "concluido",
+      "file": "concluido.svg",
+      "label": "Concluído",
+      "cat": "Gestão",
+      "fn": "Concluído. Aplicações definidas conforme a necessidade dos aplicativos.",
+      "path": "icons/optimized/concluido.svg"
+    },
+    {
+      "id": "veiculo",
+      "file": "veiculo.svg",
+      "label": "Veículo",
+      "cat": "Gestão",
+      "fn": "Veículo. Aplicações definidas conforme a necessidade dos aplicativos.",
+      "path": "icons/optimized/veiculo.svg"
+    },
+    {
+      "id": "estoque",
+      "file": "estoque.svg",
+      "label": "Estoque",
+      "cat": "Gestão",
+      "fn": "Estoque. Aplicações definidas conforme a necessidade dos aplicativos.",
+      "path": "icons/optimized/estoque.svg"
+    },
+    {
+      "id": "equipamentos",
+      "file": "equipamentos.svg",
+      "label": "Equipamentos",
+      "cat": "Gestão",
+      "fn": "Equipamentos. Aplicações definidas conforme a necessidade dos aplicativos.",
+      "path": "icons/optimized/equipamentos.svg"
+    },
+    {
+      "id": "usuarios",
+      "file": "usuarios.svg",
+      "label": "Usuários",
+      "cat": "Pessoas",
+      "fn": "Usuários. Aplicações definidas conforme a necessidade dos aplicativos.",
+      "path": "icons/optimized/usuarios.svg"
+    },
+    {
+      "id": "digital",
+      "file": "digital.svg",
+      "label": "Digital",
+      "cat": "Pessoas",
+      "fn": "Digital. Aplicações definidas conforme a necessidade dos aplicativos.",
+      "path": "icons/optimized/digital.svg"
+    },
+    {
+      "id": "bloquear",
+      "file": "bloquear.svg",
+      "label": "Bloquear",
+      "cat": "Ações",
+      "fn": "Bloquear. Aplicações definidas conforme a necessidade dos aplicativos.",
+      "path": "icons/optimized/bloquear.svg"
+    },
+    {
+      "id": "desbloquear",
+      "file": "desbloquear.svg",
+      "label": "Desbloquear",
+      "cat": "Ações",
+      "fn": "Desbloquear. Aplicações definidas conforme a necessidade dos aplicativos.",
+      "path": "icons/optimized/desbloquear.svg"
+    },
+    {
+      "id": "mapa",
+      "file": "mapa.svg",
+      "label": "Mapa",
+      "cat": "Navegação",
+      "fn": "Mapa. Aplicações definidas conforme a necessidade dos aplicativos.",
+      "path": "icons/optimized/mapa.svg"
+    },
+    {
+      "id": "qrcode",
+      "file": "qrcode.svg",
+      "label": "QR Code",
+      "cat": "Gestão",
+      "fn": "QR Code. Aplicações definidas conforme a necessidade dos aplicativos.",
+      "path": "icons/optimized/qrcode.svg"
+    },
+    {
+      "id": "token",
+      "file": "token.svg",
+      "label": "Token",
+      "cat": "Gestão",
+      "fn": "Token. Aplicações definidas conforme a necessidade dos aplicativos.",
+      "path": "icons/optimized/token.svg"
+    },
+    {
+      "id": "orcamento",
+      "file": "orcamento.svg",
+      "label": "Orçamento",
+      "cat": "Gestão",
+      "fn": "Orçamento. Aplicações definidas conforme a necessidade dos aplicativos.",
+      "path": "icons/optimized/orcamento.svg"
+    },
+    {
+      "id": "ordem_servico",
+      "file": "ordem_servico.svg",
+      "label": "Ordem de serviço",
+      "cat": "Gestão",
+      "fn": "Ordem de serviço. Aplicações definidas conforme a necessidade dos aplicativos.",
+      "path": "icons/optimized/ordem_servico.svg"
     }
-  ]
+  ],
+  "components": "documentation/components.json"
 }

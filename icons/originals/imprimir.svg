@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8067.42 7764.72 629.16 629.16"><defs>
+  <style type="text/css">
+   
+    .str6 {stroke:black;stroke-width:33.86;stroke-miterlimit:22.9256}
+    .str5 {stroke:black;stroke-width:42.33;stroke-miterlimit:22.9256}
+    .str4 {stroke:black;stroke-width:33.86;stroke-linecap:round;stroke-miterlimit:22.9256}
+    .str2 {stroke:#373435;stroke-width:33.86;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:22.9256}
+    .str3 {stroke:#373435;stroke-width:42.33;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:22.9256}
+    .str0 {stroke:black;stroke-width:42.33;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:22.9256}
+    .str1 {stroke:black;stroke-width:50.79;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:22.9256}
+    .fil0 {fill:none}
+    .fil1 {fill:#373435}
+    .fil4 {fill:black}
+    .fil2 {fill:#373435;fill-rule:nonzero}
+    .fil3 {fill:black;fill-rule:nonzero}
+   
+  </style>
+ </defs>
+ <path class="fil0 str0" d="M8223.25 8238.05l-52.92 0c-29.21,-0.01 -52.91,-23.71 -52.91,-52.93l0 -132.28c0,-29.21 23.7,-52.91 52.92,-52.91l423.32 0c29.22,0 52.92,23.7 52.92,52.92l0 132.28c0,29.21 -23.7,52.91 -52.92,52.91l-52.92 0.01"/>
+  <path class="fil0 str0" d="M8223.25 7999.93l0 -158.75c0.01,-14.61 11.86,-26.46 26.47,-26.46l264.56 0.01c14.61,-0.01 26.46,11.84 26.46,26.45l0 158.75"/>
+  <path class="fil0 str0" d="M8249.71 8132.22l264.57 0c14.61,-0.01 26.46,11.84 26.46,26.45l0 158.76c0,14.6 -11.85,26.45 -26.46,26.45l-264.57 0c-14.6,0 -26.45,-11.85 -26.45,-26.46l-0.01 -158.74c0.01,-14.62 11.86,-26.47 26.47,-26.47z"/>
+  <path class="fil0 str4" d="M8330.01 8207.4c36.69,0 73.38,0 91.72,0 18.35,0 18.35,0 18.35,0"/>
+  <path class="fil0 str4" d="M8330.01 8275.13c36.69,0 73.38,0 91.72,0 18.35,0 18.35,0 18.35,0"/>
+  </svg>

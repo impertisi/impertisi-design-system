@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="7426.59049 5564.37374 522.27902 681.75869"><defs>
+  <style type="text/css">
+   
+    .str6 {stroke:black;stroke-width:33.86;stroke-miterlimit:22.9256}
+    .str5 {stroke:black;stroke-width:42.33;stroke-miterlimit:22.9256}
+    .str4 {stroke:black;stroke-width:33.86;stroke-linecap:round;stroke-miterlimit:22.9256}
+    .str2 {stroke:#373435;stroke-width:33.86;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:22.9256}
+    .str3 {stroke:#373435;stroke-width:42.33;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:22.9256}
+    .str0 {stroke:black;stroke-width:42.33;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:22.9256}
+    .str1 {stroke:black;stroke-width:50.79;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:22.9256}
+    .fil0 {fill:none}
+    .fil1 {fill:#373435}
+    .fil4 {fill:black}
+    .fil2 {fill:#373435;fill-rule:nonzero}
+    .fil3 {fill:black;fill-rule:nonzero}
+   
+  </style>
+ </defs>
+ <g>
+   <path class="fil0 str2" d="M7782.34 5840.62c-6.09,91.88 -12.18,183.77 -18.27,275.65"/>
+   <path class="fil0 str2" d="M7687.73 6114.75c0,-91.88 0,-183.77 0,-275.65"/>
+   <path class="fil0 str2" d="M7596.55 5840.62c6.08,91.88 12.18,183.77 18.27,275.65"/>
+   <path class="fil0 str3" d="M7554.92 5687.06c13.95,-17.08 64.05,-56.35 71.4,-64.73 7.36,-8.38 8.16,-8.07 21.1,-7.9 12.96,0.15 38.07,0.15 40.3,0.15 2.24,0 27.36,0 40.32,-0.15 12.93,-0.17 13.73,-0.48 21.09,7.9 7.35,8.38 57.47,47.65 71.42,64.73m-304.33 68.86c10.15,146.71 20.29,293.42 25.37,366.78 5.46,78.85 -13.61,73.35 35.79,73.35 30.72,0 92.14,0 110.35,0 18.22,0 79.63,0 110.35,0 49.4,0 30.33,5.5 35.79,-73.35 5.08,-73.36 15.23,-220.07 25.38,-366.78m-344.18 -0.58c-38.08,0 -38.08,0 -38.33,-6.09 -0.25,-6.09 -0.76,-18.28 4.06,-29.45 4.82,-11.17 14.98,-21.32 23.61,-26.65 8.63,-5.33 15.74,-5.84 50.51,-6.09 88.42,-0.66 177.2,-0.66 265.62,0l0.01 0c34.76,0.25 41.87,0.76 50.5,6.09 8.63,5.33 18.79,15.48 23.61,26.65 4.82,11.17 4.31,23.36 4.06,29.45 -0.25,6.09 -0.25,6.09 -38.33,6.09l-22.07 0 -322.1 0 -1.15 0z"/>
+  </g>
+  </svg>

@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="750.44 11419.61 624.93 545.9"><defs>
+  <style type="text/css">
+   
+    .str6 {stroke:black;stroke-width:33.86;stroke-miterlimit:22.9256}
+    .str5 {stroke:black;stroke-width:42.33;stroke-miterlimit:22.9256}
+    .str4 {stroke:black;stroke-width:33.86;stroke-linecap:round;stroke-miterlimit:22.9256}
+    .str2 {stroke:#373435;stroke-width:33.86;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:22.9256}
+    .str3 {stroke:#373435;stroke-width:42.33;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:22.9256}
+    .str0 {stroke:black;stroke-width:42.33;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:22.9256}
+    .str1 {stroke:black;stroke-width:50.79;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:22.9256}
+    .fil0 {fill:none}
+    .fil1 {fill:#373435}
+    .fil4 {fill:black}
+    .fil2 {fill:#373435;fill-rule:nonzero}
+    .fil3 {fill:black;fill-rule:nonzero}
+   
+  </style>
+ </defs>
+ <g>
+   <circle class="fil0 str3" cx="998.62" cy="11593.47" r="123.86"/>
+   <path class="fil0 str3" d="M1196.81 11915.51c0,-109.44 -88.75,-198.19 -198.19,-198.19 -109.42,0 -198.18,88.75 -198.18,198.18"/>
+  </g>
+  <path class="fil0 str3" d="M1160.4 11696.57c9.16,3.39 19.07,5.26 29.42,5.26 46.79,0 84.72,-37.94 84.72,-84.72 0,-46.79 -37.93,-84.72 -84.72,-84.72m135.55 304.99c0,-74.85 -60.69,-135.55 -135.55,-135.55"/>
+  </svg>
