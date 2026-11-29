@@ -1,0 +1,37 @@
+{
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "node --test tests/ds-auth.test.cjs && mkdir -p public && touch public/.keep",
+  "outputDirectory": "public",
+  "functions": {
+    "api/ds.js": {
+      "includeFiles": "{index.html,componentes.html}"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/api/ds?view=home"
+    },
+    {
+      "source": "/index.html",
+      "destination": "/api/ds?view=home"
+    },
+    {
+      "source": "/componentes.html",
+      "destination": "/api/ds?view=components"
+    },
+    {
+      "source": "/login",
+      "destination": "/api/ds?view=login"
+    },
+    {
+      "source": "/logout",
+      "destination": "/api/ds?view=logout"
+    },
+    {
+      "source": "/((?!api/ds$).*)",
+      "destination": "/api/ds?view=missing"
+    }
+  ]
+}
