@@ -46,8 +46,11 @@ function getPassword(req) {
 module.exports=function handler(req,res) {
   headers(res);
   // No default password. Missing configuration fails closed.
-  const secret=process.env.DS_ACCESS_SECRET;
-  if(typeof secret!=='string'||secret.length<24||secret.length>256)return send(res,503,'Acesso ainda não configurado.','text/plain; charset=utf-8');
+  const accessPassword=process.env.DS_ACCESS_PASSWORD;
+  const signingKey=process.env.DS_SESSION_KEY;
+  if(typeof accessPassword!=='string'||accessPassword.length<8||accessPassword.length>256||typeof signingKey!=='string'||! /^[A-Za-z0-9_-]{43}$/.test(signingKey)||Buffer.from(signingKey,'base64url').length!==32)return send(res,503,'Acesso ainda não configurado.','text/plain; charset=utf-8');
+  // Domain-separated derivation: rotating either setting revokes existing sessions.
+  const secret=crypto.createHmac('sha256',Buffer.from(signingKey,'base64url')).update('impertisi-ds/password/v2:').update(accessPassword).digest();
   const view=req.query?.view;
   if(!['home','components','login','logout','missing'].includes(view))return send(res,404,'Não encontrado.','text/plain; charset=utf-8');
   const signed=authenticated(req,secret);
@@ -57,7 +60,7 @@ module.exports=function handler(req,res) {
     if(!sameOrigin(req))return send(res,403,'Acesso negado.','text/plain; charset=utf-8');
     if(!String(req.headers['content-type']||'').toLowerCase().startsWith('application/x-www-form-urlencoded'))return send(res,415,'Formato não permitido.','text/plain; charset=utf-8');
     const password=getPassword(req);
-    if(typeof password!=='string'||password.length>256||!equal(password,secret))return login(res,401,'Senha incorreta.');
+    if(typeof password!=='string'||password.length>256||!equal(password,accessPassword))return login(res,401,'Senha incorreta.');
     res.setHeader('Set-Cookie',cookie(issue(secret),TTL));return redirect(res,'/');
   }
   if(view==='logout'){
