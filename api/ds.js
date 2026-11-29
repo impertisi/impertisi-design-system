@@ -28,7 +28,8 @@ function headers(res) {
   res.setHeader('Vary','Cookie');
   res.setHeader('X-Content-Type-Options','nosniff');
   res.setHeader('X-Frame-Options','DENY');
-  res.setHeader('Referrer-Policy','no-referrer');
+  // Preserve Origin for same-origin HTML form POSTs, without leaking referrers externally.
+  res.setHeader('Referrer-Policy','same-origin');
   res.setHeader('X-Robots-Tag','noindex, nofollow, noarchive');
 }
 function send(res,code,body,type='text/html; charset=utf-8'){res.statusCode=code;res.setHeader('Content-Type',type);res.end(body);}
