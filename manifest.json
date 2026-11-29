@@ -1,0 +1,446 @@
+{
+  "version": "3.0.0",
+  "source": "impertisi-design-system-v3.html",
+  "icons": [
+    {
+      "id": "abandonar",
+      "file": "abandonar.svg",
+      "label": "Abandonar",
+      "cat": "Ações",
+      "fn": "Arquivar ou descartar um item (orçamento abandonado, arquivamento).",
+      "path": "icons/optimized/abandonar.svg"
+    },
+    {
+      "id": "abrir",
+      "file": "abrir.svg",
+      "label": "Abrir",
+      "cat": "Navegação",
+      "fn": "Abrir em nova tela ou link externo.",
+      "path": "icons/optimized/abrir.svg"
+    },
+    {
+      "id": "agenda",
+      "file": "agenda.svg",
+      "label": "Agenda",
+      "cat": "Gestão",
+      "fn": "Calendário de serviços e compromissos.",
+      "path": "icons/optimized/agenda.svg"
+    },
+    {
+      "id": "agendar",
+      "file": "agendar.svg",
+      "label": "Agendar",
+      "cat": "Gestão",
+      "fn": "Criar um novo agendamento.",
+      "path": "icons/optimized/agendar.svg"
+    },
+    {
+      "id": "controle2",
+      "file": "controle2.svg",
+      "label": "Controle",
+      "cat": "Gestão",
+      "fn": "Controles deslizantes, parâmetros e personalização.",
+      "path": "icons/optimized/controle2.svg"
+    },
+    {
+      "id": "app",
+      "file": "app.svg",
+      "label": "Aplicativo",
+      "cat": "Gestão",
+      "fn": "Aplicativo móvel, versão mobile, instalar app.",
+      "path": "icons/optimized/app.svg"
+    },
+    {
+      "id": "atualizar",
+      "file": "atualizar.svg",
+      "label": "Atualizar",
+      "cat": "Ações",
+      "fn": "Recarregar dados e sincronizar. Também usado como spinner de carregamento.",
+      "path": "icons/optimized/atualizar.svg"
+    },
+    {
+      "id": "aumentar_preço",
+      "file": "aumentar_preço.svg",
+      "label": "Aumentar preço",
+      "cat": "Financeiro",
+      "fn": "Acréscimo ou taxa adicional sobre um valor.",
+      "path": "icons/optimized/aumentar_preço.svg"
+    },
+    {
+      "id": "buscar",
+      "file": "buscar.svg",
+      "label": "Buscar",
+      "cat": "Ações",
+      "fn": "Pesquisar clientes, orçamentos e registros.",
+      "path": "icons/optimized/buscar.svg"
+    },
+    {
+      "id": "carrinho",
+      "file": "carrinho.svg",
+      "label": "Carrinho",
+      "cat": "Financeiro",
+      "fn": "Orçamento, itens do pedido e Impertisi Orçamento.",
+      "path": "icons/optimized/carrinho.svg"
+    },
+    {
+      "id": "carteira_financeiro",
+      "file": "carteira_financeiro.svg",
+      "label": "Carteira",
+      "cat": "Financeiro",
+      "fn": "Área financeira, saldo e faturamento.",
+      "path": "icons/optimized/carteira_financeiro.svg"
+    },
+    {
+      "id": "clube_impertisi",
+      "file": "clube_impertisi.svg",
+      "label": "Clube Impertisi",
+      "cat": "Financeiro",
+      "fn": "Programa de benefícios e marca do clube.",
+      "path": "icons/optimized/clube_impertisi.svg"
+    },
+    {
+      "id": "compartilhar",
+      "file": "compartilhar.svg",
+      "label": "Compartilhar",
+      "cat": "Ações",
+      "fn": "Enviar orçamento ou documento a outra pessoa.",
+      "path": "icons/optimized/compartilhar.svg"
+    },
+    {
+      "id": "configurações",
+      "file": "configurações.svg",
+      "label": "Configurações",
+      "cat": "Gestão",
+      "fn": "Ajustes e preferências do aplicativo.",
+      "path": "icons/optimized/configurações.svg"
+    },
+    {
+      "id": "copiar link",
+      "file": "copiar link.svg",
+      "label": "Copiar link",
+      "cat": "Ações",
+      "fn": "Copiar endereço para a área de transferência.",
+      "path": "icons/optimized/copiar link.svg"
+    },
+    {
+      "id": "cuidado_avaria",
+      "file": "cuidado_avaria.svg",
+      "label": "Cuidado / Avaria",
+      "cat": "Alertas",
+      "fn": "Aviso, atenção, erro ou avaria registrada.",
+      "path": "icons/optimized/cuidado_avaria.svg"
+    },
+    {
+      "id": "desconto",
+      "file": "desconto.svg",
+      "label": "Desconto",
+      "cat": "Financeiro",
+      "fn": "Abatimento sobre um valor.",
+      "path": "icons/optimized/desconto.svg"
+    },
+    {
+      "id": "desempenho",
+      "file": "desempenho.svg",
+      "label": "Desempenho",
+      "cat": "Gestão",
+      "fn": "Indicador de performance e velocidade.",
+      "path": "icons/optimized/desempenho.svg"
+    },
+    {
+      "id": "duplicar",
+      "file": "duplicar.svg",
+      "label": "Duplicar",
+      "cat": "Ações",
+      "fn": "Duplicar ou copiar item e conteúdo.",
+      "path": "icons/optimized/duplicar.svg"
+    },
+    {
+      "id": "editar",
+      "file": "editar.svg",
+      "label": "Editar",
+      "cat": "Ações",
+      "fn": "Editar um registro.",
+      "path": "icons/optimized/editar.svg"
+    },
+    {
+      "id": "em contato",
+      "file": "em contato.svg",
+      "label": "Em contato",
+      "cat": "Comunicação",
+      "fn": "Conversa em andamento com o cliente.",
+      "path": "icons/optimized/em contato.svg"
+    },
+    {
+      "id": "equipe",
+      "file": "equipe.svg",
+      "label": "Equipe",
+      "cat": "Pessoas",
+      "fn": "Equipe de campo e técnicos (Impertisi Equipe).",
+      "path": "icons/optimized/equipe.svg"
+    },
+    {
+      "id": "fechar",
+      "file": "fechar.svg",
+      "label": "Fechar",
+      "cat": "Ações",
+      "fn": "Fechar, cancelar ou remover.",
+      "path": "icons/optimized/fechar.svg"
+    },
+    {
+      "id": "filtro",
+      "file": "filtro.svg",
+      "label": "Filtro",
+      "cat": "Ações",
+      "fn": "Filtrar listas e resultados.",
+      "path": "icons/optimized/filtro.svg"
+    },
+    {
+      "id": "histórico",
+      "file": "histórico.svg",
+      "label": "Histórico",
+      "cat": "Gestão",
+      "fn": "Histórico, tempo de espera e prazos.",
+      "path": "icons/optimized/histórico.svg"
+    },
+    {
+      "id": "imagem",
+      "file": "imagem.svg",
+      "label": "Imagem",
+      "cat": "Gestão",
+      "fn": "Fotos e galeria (antes e depois).",
+      "path": "icons/optimized/imagem.svg"
+    },
+    {
+      "id": "play",
+      "file": "play.svg",
+      "label": "Iniciar",
+      "cat": "Ações",
+      "fn": "Iniciar serviço ou reproduzir mídia.",
+      "path": "icons/optimized/play.svg"
+    },
+    {
+      "id": "home_inicio",
+      "file": "home_inicio.svg",
+      "label": "Início",
+      "cat": "Navegação",
+      "fn": "Tela inicial (Impertisi Gestão).",
+      "path": "icons/optimized/home_inicio.svg"
+    },
+    {
+      "id": "ligar",
+      "file": "ligar.svg",
+      "label": "Ligar",
+      "cat": "Comunicação",
+      "fn": "Iniciar uma chamada telefônica.",
+      "path": "icons/optimized/ligar.svg"
+    },
+    {
+      "id": "rota_localização_mapa",
+      "file": "rota_localização_mapa.svg",
+      "label": "Localização",
+      "cat": "Navegação",
+      "fn": "Endereço, rota e mapa.",
+      "path": "icons/optimized/rota_localização_mapa.svg"
+    },
+    {
+      "id": "menu",
+      "file": "menu.svg",
+      "label": "Menu",
+      "cat": "Navegação",
+      "fn": "Menu de opções e ações contextuais.",
+      "path": "icons/optimized/menu.svg"
+    },
+    {
+      "id": "metrica",
+      "file": "metrica.svg",
+      "label": "Métrica",
+      "cat": "Gestão",
+      "fn": "Crescimento e tendência de indicadores.",
+      "path": "icons/optimized/metrica.svg"
+    },
+    {
+      "id": "olho_aberto",
+      "file": "olho_aberto.svg",
+      "label": "Mostrar",
+      "cat": "Ações",
+      "fn": "Exibir informação oculta, visualizar.",
+      "path": "icons/optimized/olho_aberto.svg"
+    },
+    {
+      "id": "notificações",
+      "file": "notificações.svg",
+      "label": "Notificações",
+      "cat": "Comunicação",
+      "fn": "Avisos e alertas do sistema.",
+      "path": "icons/optimized/notificações.svg"
+    },
+    {
+      "id": "novo_mais",
+      "file": "novo_mais.svg",
+      "label": "Novo",
+      "cat": "Ações",
+      "fn": "Adicionar ou criar um item.",
+      "path": "icons/optimized/novo_mais.svg"
+    },
+    {
+      "id": "novo_cliente",
+      "file": "novo_cliente.svg",
+      "label": "Novo cliente",
+      "cat": "Pessoas",
+      "fn": "Cadastrar um novo cliente.",
+      "path": "icons/optimized/novo_cliente.svg"
+    },
+    {
+      "id": "olho_fechado",
+      "file": "olho_fechado.svg",
+      "label": "Ocultar",
+      "cat": "Ações",
+      "fn": "Ocultar informação sensível.",
+      "path": "icons/optimized/olho_fechado.svg"
+    },
+    {
+      "id": "operacional",
+      "file": "operacional.svg",
+      "label": "Operacional",
+      "cat": "Gestão",
+      "fn": "Documentos, ordens de serviço e operação.",
+      "path": "icons/optimized/operacional.svg"
+    },
+    {
+      "id": "pagamentos",
+      "file": "pagamentos.svg",
+      "label": "Pagamentos",
+      "cat": "Financeiro",
+      "fn": "Cartão e formas de pagamento.",
+      "path": "icons/optimized/pagamentos.svg"
+    },
+    {
+      "id": "controle",
+      "file": "controle.svg",
+      "label": "Painel",
+      "cat": "Gestão",
+      "fn": "Painel de controle e visão geral em blocos.",
+      "path": "icons/optimized/controle.svg"
+    },
+    {
+      "id": "parceiros",
+      "file": "parceiros.svg",
+      "label": "Parceiros",
+      "cat": "Pessoas",
+      "fn": "Parcerias e acordos fechados.",
+      "path": "icons/optimized/parceiros.svg"
+    },
+    {
+      "id": "pausar",
+      "file": "pausar.svg",
+      "label": "Pausar",
+      "cat": "Ações",
+      "fn": "Pausar um processo ou mídia.",
+      "path": "icons/optimized/pausar.svg"
+    },
+    {
+      "id": "PDF",
+      "file": "PDF.svg",
+      "label": "PDF",
+      "cat": "Ações",
+      "fn": "Gerar ou baixar documento em PDF.",
+      "path": "icons/optimized/PDF.svg"
+    },
+    {
+      "id": "usuario_perfil",
+      "file": "usuario_perfil.svg",
+      "label": "Perfil",
+      "cat": "Pessoas",
+      "fn": "Conta e perfil do usuário.",
+      "path": "icons/optimized/usuario_perfil.svg"
+    },
+    {
+      "id": "promoções",
+      "file": "promoções.svg",
+      "label": "Promoções",
+      "cat": "Financeiro",
+      "fn": "Etiqueta de preço, ofertas e campanhas.",
+      "path": "icons/optimized/promoções.svg"
+    },
+    {
+      "id": "flashes",
+      "file": "flashes.svg",
+      "label": "Flash",
+      "cat": "Gestão",
+      "fn": "Ação rápida, destaque ou urgência.",
+      "path": "icons/optimized/flashes.svg"
+    },
+    {
+      "id": "relacionamento",
+      "file": "relacionamento.svg",
+      "label": "Relacionamento",
+      "cat": "Pessoas",
+      "fn": "Ficha de contato e CRM do cliente.",
+      "path": "icons/optimized/relacionamento.svg"
+    },
+    {
+      "id": "sair",
+      "file": "sair.svg",
+      "label": "Sair",
+      "cat": "Navegação",
+      "fn": "Encerrar sessão ou sair da tela.",
+      "path": "icons/optimized/sair.svg"
+    },
+    {
+      "id": "segurança_privacidade",
+      "file": "segurança_privacidade.svg",
+      "label": "Segurança",
+      "cat": "Alertas",
+      "fn": "Segurança, privacidade e proteção de dados.",
+      "path": "icons/optimized/segurança_privacidade.svg"
+    },
+    {
+      "id": "site",
+      "file": "site.svg",
+      "label": "Site",
+      "cat": "Navegação",
+      "fn": "Site institucional na web.",
+      "path": "icons/optimized/site.svg"
+    },
+    {
+      "id": "social_site",
+      "file": "social_site.svg",
+      "label": "Site (social)",
+      "cat": "Comunicação",
+      "fn": "Link do site em canais sociais. Idêntico a \"site\".",
+      "path": "icons/optimized/social_site.svg"
+    },
+    {
+      "id": "suporte",
+      "file": "suporte.svg",
+      "label": "Suporte",
+      "cat": "Comunicação",
+      "fn": "Atendimento e ajuda ao cliente.",
+      "path": "icons/optimized/suporte.svg"
+    },
+    {
+      "id": "vincular_cliente",
+      "file": "vincular_cliente.svg",
+      "label": "Vincular cliente",
+      "cat": "Pessoas",
+      "fn": "Associar um cliente a um registro.",
+      "path": "icons/optimized/vincular_cliente.svg"
+    },
+    {
+      "id": "voltar",
+      "file": "voltar.svg",
+      "label": "Voltar",
+      "cat": "Navegação",
+      "fn": "Voltar à tela anterior.",
+      "path": "icons/optimized/voltar.svg"
+    },
+    {
+      "id": "social_whatsapp",
+      "file": "social_whatsapp.svg",
+      "label": "WhatsApp",
+      "cat": "Comunicação",
+      "fn": "Contato via WhatsApp.",
+      "path": "icons/optimized/social_whatsapp.svg"
+    }
+  ]
+}
