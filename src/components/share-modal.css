@@ -1,0 +1,21 @@
+/* ShareModal — official universal sharing dialog. */
+.ids-share-dialog{box-sizing:border-box;width:calc(100% - 32px);max-width:355px;max-height:calc(100% - 32px);overflow:auto;margin:auto;padding:20px;border:0;border-radius:20px;background:white;color:#0D3950;font-family:var(--font-plus-jakarta-sans,"Plus Jakarta Sans",sans-serif);box-shadow:none}
+.ids-share-dialog::backdrop{background:#0D3950AA}
+.ids-share-dialog *{box-sizing:border-box}
+.ids-share-header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+.ids-share-header strong{font-size:16px;font-weight:700;line-height:1.4}
+.ids-share-close{display:flex;align-items:center;justify-content:center;flex:none;width:34px;height:34px;border:0;border-radius:9px;background:#F1F6F8;color:#315366;padding:8px;cursor:pointer}
+.ids-share-subtitle{font-size:11px;color:#647888;line-height:1.5;margin:0 0 17px}
+.ids-share-actions{display:grid;gap:7px}
+.ids-share-option{display:flex;align-items:center;gap:12px;text-align:left;width:100%;min-height:50px;padding:14px;border:0;border-radius:11px;background:#F1F7FA;color:#0D3950;font:700 12px/1.5 var(--font-plus-jakarta-sans,"Plus Jakarta Sans",sans-serif);cursor:pointer}
+.ids-share-option[data-mode=whatsapp]{background:#00759C;color:white}
+.ids-share-icon{display:block;flex:none;fill:none;stroke:currentColor;stroke-width:1.5;width:22px;height:22px;stroke-linecap:round;stroke-linejoin:round}
+.ids-share-close .ids-share-icon{width:18px;height:18px}
+.ids-share-dialog button:disabled{opacity:.55;cursor:wait}
+.ids-share-dialog button:focus-visible{outline:2px solid #00759C;outline-offset:2px}
+.ids-share-error{color:#C2414D;font-size:11px;margin:10px 0 0}
+.ids-share-error[hidden]{display:none}
+.ids-share-dialog[data-theme=dark]{background:#1D272C;color:#ECF7FB}
+.ids-share-dialog[data-theme=dark] .ids-share-subtitle{color:#B6CCD8}
+.ids-share-dialog[data-theme=dark] .ids-share-close,.ids-share-dialog[data-theme=dark] .ids-share-option:not([data-mode=whatsapp]){background:#2A383F;color:#EAF4F9}
+.ids-share-dialog[data-theme=dark] .ids-share-error{color:#FFB4BF}

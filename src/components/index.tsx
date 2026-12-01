@@ -39,3 +39,6 @@ export function Toast({message,eventId,theme,onDismiss}:ToastProps){
 
 export {ContextualActionCard} from "./ContextualActionCard";
 export type {ContextualAction,ContextualActionCardProps} from "./ContextualActionCard";
+
+export {ShareModal} from "./ShareModal";
+export type {ShareModalProps,ShareMode} from "./ShareModal";

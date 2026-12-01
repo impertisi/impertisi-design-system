@@ -3,3 +3,5 @@ Antes de editar interfaces, leia DESIGN-SYSTEM.md e manifest.json nesta pasta. U
 Consulte documentation/components.json e index.html#componentes antes de modificar componentes. Preserve variantes reais; itens pendentes não são padrões aprovados.
 
 A primeira galeria foi aprovada. Diferencie aprovação visual de integração; não recrie os SVGs.
+
+Regra oficial: todo botão Compartilhar deve abrir ShareModal antes de executar envio ou salvamento. Não implementar compartilhamento direto.

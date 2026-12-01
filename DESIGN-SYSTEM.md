@@ -37,3 +37,6 @@ Por aprovação do responsável, o único layout oficial é o de Simulações: v
 
 ## V3.3.3 — Ícones oficiais no card contextual
 O card e sua demonstração usam exclusivamente os SVGs da biblioteca oficial, IDs agendar, em contato, abandonar, compartilhar, editar, duplicar, rota_localização_mapa, ligar, social_whatsapp, abrir. Os SVGs históricos do Equipe permanecem apenas como referência; não são usados no card. Animação, geometria e pílulas V3.3.2 preservadas. Nenhum aplicativo alterado.
+
+## V3.3.4 — Pop-up universal de compartilhamento
+Regra global aprovada: toda ação Compartilhar abre ShareModal; não envia ou salva diretamente. Título e identificação configuráveis; opções Enviar no WhatsApp, Salvar imagem e Salvar PDF. SVGs oficiais social_whatsapp, imagem, PDF e fechar. Referência: TeamQuoteHistoryTools.tsx do Equipe. O card contextual abre o modal, com callbacks de ação por formato; demonstração fictícia sem envio real. A integração nos apps permanece pendente. Tema escuro adaptado aos tokens do DS.

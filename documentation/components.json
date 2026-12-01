@@ -1,5 +1,5 @@
 {
-  "version": "3.3.3",
+  "version": "3.3.4",
   "iconBase": "3.1.0",
   "sources": {
     "tsx": "https://github.com/impertisi/impertisi-equipe/blob/main/components/TeamNavigationV2.tsx",
@@ -167,6 +167,13 @@
       "status": "oficial",
       "component": "ContextualActionCard",
       "notes": "Animação de Simulações, pílula de Minhas OS em caixa alta. Variante visual Minhas OS descontinuada."
+    },
+    {
+      "category": "feedback",
+      "name": "Pop-up universal de compartilhamento",
+      "status": "oficial",
+      "component": "ShareModal",
+      "notes": "Obrigatório em todas as ações de compartilhar."
     }
   ],
   "catalog": [
@@ -351,6 +358,14 @@
         "whatsapp": "social_whatsapp",
         "abrir": "abrir"
       }
+    },
+    {
+      "name": "Pop-up universal de compartilhamento",
+      "category": "Feedback e estados",
+      "status": "oficial",
+      "source": "src/components/ShareModal.tsx",
+      "integration": "Padrão global; integração nos apps pendente",
+      "notes": "Qualquer ação Compartilhar abre ShareModal antes de enviar ou salvar. Opções WhatsApp, imagem e PDF; título e identificação configuráveis."
     }
   ]
 }
