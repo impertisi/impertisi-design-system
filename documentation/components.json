@@ -1,5 +1,5 @@
 {
-  "version": "3.3.2",
+  "version": "3.3.3",
   "iconBase": "3.1.0",
   "sources": {
     "tsx": "https://github.com/impertisi/impertisi-equipe/blob/main/components/TeamNavigationV2.tsx",
@@ -338,7 +338,19 @@
       "source": "src/components/ContextualActionCard.tsx",
       "integration": "Padrão único aprovado; integração nos aplicativos pendente",
       "sourceCommit": "d5e930865487f4a7eb1e2cbe1637698026bf32b0",
-      "notes": "Animação de Simulações, pílula de Minhas OS em caixa alta. Variante visual Minhas OS descontinuada."
+      "notes": "Animação de Simulações, pílula de Minhas OS em caixa alta. Variante visual Minhas OS descontinuada. Ícones referenciados exclusivamente pelos IDs oficiais da biblioteca.",
+      "iconIds": {
+        "agendar": "agendar",
+        "contato": "em contato",
+        "abandonar": "abandonar",
+        "share": "compartilhar",
+        "edit": "editar",
+        "duplicate": "duplicar",
+        "rota": "rota_localização_mapa",
+        "ligar": "ligar",
+        "whatsapp": "social_whatsapp",
+        "abrir": "abrir"
+      }
     }
   ]
 }

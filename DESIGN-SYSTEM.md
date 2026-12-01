@@ -34,3 +34,6 @@ Variantes Simulações e Minhas OS extraídas de Equipe commit `d5e930865487f4a7
 
 ## V3.3.2 — Padrão oficial único de card de ações contextuais
 Por aprovação do responsável, o único layout oficial é o de Simulações: vidro, desfoque, pop sequencial e retração horizontal de 51 px com ações laterais. O layout de Minhas OS da V3.3.1 foi descontinuado, preservado no histórico Git; as ações de OS podem ser fornecidas ao mesmo componente via primaryActions/secondaryActions. Pílulas de status adotam o modelo de Minhas OS: sempre caixa alta, 10 px, peso 800, raio 999 px, padding 4 × 10 px, sem ponto decorativo. Cores semânticas mantidas. A galeria tem 24 demonstrações. Nenhum aplicativo foi alterado; integração futura deve usar o padrão único. SVGs originais preservados.
+
+## V3.3.3 — Ícones oficiais no card contextual
+O card e sua demonstração usam exclusivamente os SVGs da biblioteca oficial, IDs agendar, em contato, abandonar, compartilhar, editar, duplicar, rota_localização_mapa, ligar, social_whatsapp, abrir. Os SVGs históricos do Equipe permanecem apenas como referência; não são usados no card. Animação, geometria e pílulas V3.3.2 preservadas. Nenhum aplicativo alterado.

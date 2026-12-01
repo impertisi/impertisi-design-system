@@ -508,3 +508,9 @@
 .ids-contextual[data-theme=dark] [data-imp-v57-operational-host="simulacoes"] :is(article[data-imp-v736-status="Agendado"],article[data-imp-v736-status="Concluído"],article[data-imp-v736-status="Concluída"]) .imp-v735-status{background:#224537!important;color:#A1EBC2!important;border-color:#457D60!important}
 .ids-contextual[data-theme=dark] [data-imp-v57-operational-host="simulacoes"] :is(article[data-imp-v736-status="Perdido"],article[data-imp-v736-status="Atrasada"],article[data-imp-v736-status="Atrasado"],article[data-imp-v736-status="Cancelado"]) .imp-v735-status{background:#482D34!important;color:#FFB4BF!important;border-color:#845058!important}
 .ids-contextual[data-theme=dark] [data-imp-v57-operational-host="simulacoes"] :is(article[data-imp-v736-status="Simulado"],article[data-imp-v736-status="Somente neste dispositivo"]) .imp-v735-status{background:#293A46!important;color:#CBD9E2!important;border-color:#50616B!important}
+
+/* V3.3.3 — SVGs da biblioteca oficial; cor herdada via currentColor. */
+.ids-contextual .ids-contextual-icon{display:block;flex:none;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;color:#00759C;filter:none!important}
+.ids-contextual [data-imp-v57-operational-host="simulacoes"] .imp-v738-back .imp-v737-official-action-icon{filter:none!important}
+.ids-contextual .imp-extra-side .ids-contextual-icon{width:22px;height:22px}
+.ids-contextual[data-theme=dark] .imp-extra-side .ids-contextual-icon{color:#AEE8F8}
