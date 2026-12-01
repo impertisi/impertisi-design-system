@@ -5,3 +5,5 @@ Consulte documentation/components.json e index.html#componentes antes de modific
 A primeira galeria foi aprovada. Diferencie aprovação visual de integração; não recrie os SVGs.
 
 Regra oficial: todo botão Compartilhar deve abrir ShareModal antes de executar envio ou salvamento. Não implementar compartilhamento direto.
+
+Regra oficial: usar RefreshButton para ações Atualizar; SVG atualizar corrigido no sentido horário, 600 ms por volta e completar a volta após atualização.

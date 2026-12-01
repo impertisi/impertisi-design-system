@@ -40,3 +40,6 @@ O card e sua demonstração usam exclusivamente os SVGs da biblioteca oficial, I
 
 ## V3.3.4 — Pop-up universal de compartilhamento
 Regra global aprovada: toda ação Compartilhar abre ShareModal; não envia ou salva diretamente. Título e identificação configuráveis; opções Enviar no WhatsApp, Salvar imagem e Salvar PDF. SVGs oficiais social_whatsapp, imagem, PDF e fechar. Referência: TeamQuoteHistoryTools.tsx do Equipe. O card contextual abre o modal, com callbacks de ação por formato; demonstração fictícia sem envio real. A integração nos apps permanece pendente. Tema escuro adaptado aos tokens do DS.
+
+## V3.3.5 — Atualizar: animação universal
+Ícone oficial `atualizar.svg` (ID preservado) espelhado horizontalmente na versão otimizada; o original histórico permanece arquivado. `RefreshButton` executa a atualização uma única vez, anima apenas o ícone no sentido horário, 360°/600 ms, e completa a última volta após conclusão ou erro; bloqueia cliques duplicados durante a operação. Respeita movimento reduzido. A aba Animações contém exemplos rápido e demorado. Cabeçalho secundário utiliza automaticamente RefreshButton para ação atualizar. Integração nos aplicativos pendente.

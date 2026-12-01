@@ -1,5 +1,5 @@
 {
-  "version": "3.3.4",
+  "version": "3.3.5",
   "source": "impertisi-design-system-v3.1.html",
   "icons": [
     {
@@ -55,7 +55,7 @@
       "file": "atualizar.svg",
       "label": "Atualizar",
       "cat": "Ações",
-      "fn": "Recarregar dados e sincronizar. Também usado como spinner de carregamento.",
+      "fn": "Recarregar dados e sincronizar. Rotação horária de 360° em 600 ms; continuar enquanto pendente e completar a última volta.",
       "path": "icons/optimized/atualizar.svg"
     },
     {

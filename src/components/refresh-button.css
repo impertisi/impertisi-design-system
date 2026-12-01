@@ -1,0 +1,4 @@
+.ids-refresh-button{display:inline-flex;align-items:center;justify-content:center;gap:8px;cursor:pointer}
+.ids-refresh-button:disabled{cursor:default}
+.ids-refresh-rotor{display:inline-flex;flex:none;align-items:center;justify-content:center;transform-origin:50% 50%}
+.ids-refresh-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
