@@ -1,5 +1,5 @@
 {
-  "version": "3.3.1",
+  "version": "3.3.2",
   "iconBase": "3.1.0",
   "sources": {
     "tsx": "https://github.com/impertisi/impertisi-equipe/blob/main/components/TeamNavigationV2.tsx",
@@ -129,7 +129,7 @@
       "category": "status",
       "name": "Pílulas de status",
       "status": "oficial",
-      "notes": "Aprovado na primeira galeria; verificar integração específica nos apps."
+      "notes": "Padrão visual de Minhas OS: caixa alta, 10 px, peso 800, raio pill, padding 4 × 10 px; cores semânticas por situação."
     },
     {
       "category": "animacoes",
@@ -160,6 +160,13 @@
       "name": "Regras técnicas",
       "status": "tokens",
       "notes": "SVGs oficiais, IDs preservados, OKC e rastreabilidade."
+    },
+    {
+      "category": "cards",
+      "name": "Card de ações contextuais",
+      "status": "oficial",
+      "component": "ContextualActionCard",
+      "notes": "Animação de Simulações, pílula de Minhas OS em caixa alta. Variante visual Minhas OS descontinuada."
     }
   ],
   "catalog": [
@@ -325,20 +332,13 @@
       "integration": "não verificada"
     },
     {
-      "name": "Card de ações contextuais — Simulações",
+      "name": "Card de ações contextuais",
       "category": "Cards e indicadores",
-      "status": "extraido",
+      "status": "oficial",
       "source": "src/components/ContextualActionCard.tsx",
-      "integration": "presente no Equipe; adaptação DS a validar visualmente",
-      "sourceCommit": "d5e930865487f4a7eb1e2cbe1637698026bf32b0"
-    },
-    {
-      "name": "Card de ações contextuais — Minhas OS",
-      "category": "Cards e indicadores",
-      "status": "extraido",
-      "source": "src/components/ContextualActionCard.tsx",
-      "integration": "presente no Equipe; adaptação DS a validar visualmente",
-      "sourceCommit": "d5e930865487f4a7eb1e2cbe1637698026bf32b0"
+      "integration": "Padrão único aprovado; integração nos aplicativos pendente",
+      "sourceCommit": "d5e930865487f4a7eb1e2cbe1637698026bf32b0",
+      "notes": "Animação de Simulações, pílula de Minhas OS em caixa alta. Variante visual Minhas OS descontinuada."
     }
   ]
 }

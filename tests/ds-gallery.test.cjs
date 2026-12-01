@@ -1,13 +1,13 @@
 const test=require('node:test');const assert=require('node:assert/strict');const fs=require('node:fs');const vm=require('node:vm');const h=fs.readFileSync('index.html','utf8');
 test('all gallery scripts compile',()=>{for(const m of h.matchAll(/<script>([\s\S]*?)<\/script>/g))new vm.Script(m[1]);});
-test('one catalogue with original and extracted demos',()=>{assert.match(h,/ds-original-grid/);assert.match(h,/function DSAdvanced/);assert.match(h,/function DSFilters/);assert.match(h,/location.hash==="#componentes"/);const d=JSON.parse(fs.readFileSync('documentation/components.json'));assert.equal(d.catalog.length,25);assert.equal(d.catalog.filter(x=>x.status==='oficial').length,15);assert.equal(JSON.parse(fs.readFileSync('manifest.json')).icons.length,91);});
+test('one catalogue with original and extracted demos',()=>{assert.match(h,/ds-original-grid/);assert.match(h,/function DSAdvanced/);assert.match(h,/function DSFilters/);assert.match(h,/location.hash==="#componentes"/);const d=JSON.parse(fs.readFileSync('documentation/components.json'));assert.equal(d.catalog.length,24);assert.equal(d.catalog.filter(x=>x.status==='oficial').length,16);assert.equal(JSON.parse(fs.readFileSync('manifest.json')).icons.length,91);});
 
 test('no separate library banner or navigation link',()=>{assert.doesNotMatch(h,/<a[^>]+href="componentes\.html"/);assert.match(h,/componentes:\(0,o\.jsx\)\(l3,/);assert.match(h,/\(0,o\.jsx\)\(DSAdvanced,\{\}\)/);assert.match(h,/function DSAdvanced\(\)/);});
 
-test('contextual card variants and exact animation parameters',()=>{const css=fs.readFileSync('src/components/contextual-action-card.css','utf8');assert.match(css,/blur\(5\.5px\)/);assert.match(css,/\.43s cubic-bezier\(\.18,1\.4,\.38,1\)/);assert.match(css,/transition-delay:\.33s/);assert.match(css,/calc\(100% - 51px\)/);assert.match(h,/data-ds-contextual/);assert.match(h,/ContextualActionCard\.tsx/);const d=JSON.parse(fs.readFileSync('documentation/components.json'));assert.equal(d.catalog.filter(x=>x.name.startsWith('Card de ações contextuais')).length,2);});
+test('single contextual card and original simulation animation parameters',()=>{const css=fs.readFileSync('src/components/contextual-action-card.css','utf8');assert.match(css,/blur\(5\.5px\)/);assert.match(css,/\.43s cubic-bezier\(\.18,1\.4,\.38,1\)/);assert.match(css,/transition-delay:\.27s/);assert.match(css,/text-transform:uppercase!important/);assert.doesNotMatch(css,/imp-v769-os-card|imp-v772-open-os/);assert.match(css,/calc\(100% - 51px\)/);assert.match(h,/data-ds-contextual/);assert.match(h,/ContextualActionCard\.tsx/);const d=JSON.parse(fs.readFileSync('documentation/components.json'));assert.equal(d.catalog.filter(x=>x.name.startsWith('Card de ações contextuais')).length,1);});
 
 
-test('advanced gallery mounts both contextual cards and handles clicks and status changes',()=>{
+test('advanced gallery mounts the official contextual card and handles clicks and status changes',()=>{
  const start=h.indexOf('function DSAdvanced(){'),end=h.indexOf('function DSFilters(){',start);
  assert.ok(start>=0&&end>start);
  function element(){
@@ -19,21 +19,22 @@ test('advanced gallery mounts both contextual cards and handles clicks and statu
    querySelector(s){if(!children.has(s))children.set(s,element());return children.get(s)},
    querySelectorAll(s){return []},replaceChildren(){}};
  }
- const sim=element(),os=element();sim.dataset.dsContextual='sim';os.dataset.dsContextual='os';
- sim.querySelector('[data-ds-status]').value='Simulado';os.querySelector('[data-ds-status]').value='Aberta';
- const root=element();root.querySelectorAll=s=>s==='[data-ds-contextual]'||s==='.ids-contextual'?[sim,os]:[];
+ const sim=element();sim.dataset.dsContextual='sim';
+ sim.querySelector('[data-ds-status]').value='Simulado';
+ const root=element();root.querySelectorAll=s=>s==='[data-ds-contextual]'||s==='.ids-contextual'?[sim]:[];
  const host=element();host.shadowRoot=root;
  const context={T:{useRef:()=>({current:host}),useLayoutEffect:fn=>fn()},o:{jsx:()=>null},
  document:{documentElement:{dataset:{theme:'light'}}},MutationObserver:class{observe(){} disconnect(){}},ct(){}};
  vm.runInNewContext(h.slice(start,end)+'\nDSAdvanced();',context);
- for(const item of [sim,os]){
+ for(const item of [sim]){
   const article=item.querySelector('article'),selector=item.querySelector('[data-ds-status]');
   const button=element();button.dataset.dsAction='test';article.querySelectorAll=()=>[button];
   assert.equal(typeof article.events.click,'function');
   article.events.click({target:element()});assert.equal(article.getAttribute('aria-expanded'),'true');assert.equal(button.tabIndex,0);
   article.events.click({target:element()});assert.equal(article.getAttribute('aria-expanded'),'false');assert.equal(button.tabIndex,-1);
-  selector.value=item===sim?'Perdido':'Concluída';selector.onchange();
-  if(item===sim)assert.equal(article.querySelector('.imp-extra-share').dataset.dsAction,'duplicate');
-  else{article.events.click({target:element()});assert.match(item.querySelector('[data-ds-result]').textContent,/Ver atendimento/);}
+  selector.value='Perdido';selector.onchange();
+  assert.equal(article.querySelector('.imp-extra-share').dataset.dsAction,'duplicate');assert.equal(article.querySelector('.imp-v735-status').textContent,'PERDIDO');
  }
 });
+
+test('only one official contextual layout and uppercase pills',()=>{const start=h.indexOf('  root.innerHTML='),end=h.indexOf(';\n  const sync=',start);const html=JSON.parse(h.slice(start+'  root.innerHTML='.length,end));assert.equal((html.match(/data-ds-contextual="/g)||[]).length,1);assert.doesNotMatch(html,/11 · Card de ações contextuais/);assert.match(html,/class="imp-v735-status">SIMULADO/);const component=fs.readFileSync('src/components/ContextualActionCard.tsx','utf8');assert.match(component,/toLocaleUpperCase/);assert.doesNotMatch(component,/variant:"simulacoes"\|"ordens"/);});

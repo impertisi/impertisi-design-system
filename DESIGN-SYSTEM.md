@@ -1,4 +1,4 @@
-# Impertisi Design System — V3.3.1
+# Impertisi Design System — V3.3.2
 
 Fonte oficial: index.html e manifest.json. Consulte ambos antes de implementar qualquer alteração visual.
 
@@ -31,3 +31,6 @@ A aba Componentes em `index.html#componentes` é o catálogo único. As 14 demon
 
 ## V3.3.1 — Card de ações contextuais
 Variantes Simulações e Minhas OS extraídas de Equipe commit `d5e930865487f4a7eb1e2cbe1637698026bf32b0`: `components/TeamNavigationV2.tsx` (772–985), `components/TeamQuoteHistoryTools.tsx` (81–220), `components/team-navigation-v2.css` (2416–2867 e 3137–3420), `app/equipe/page.tsx` (6190–6315). Animações de vidro 300 ms, blur 340 ms, pop 430 ms curva (.18,1.4,.38,1), delays 150/210/270 ms; abrir OS 330 ms. Simulações: redução lateral 51 px/240 ms, compartilhamento/edição e duplicação de Perdido. OS: 98 px externos, faixa de 49 px; Em andamento/Concluída abrem diretamente. SVGs de origem preservados em documentation/originals/equipe/ sem alterar a biblioteca de 91 ícones. `ContextualActionCard` usa callbacks (sem APIs de produção); adaptação DS isolada e dados fictícios. Validação visual em navegador e paridade final do tema escuro pendentes. Nenhum app modificado.
+
+## V3.3.2 — Padrão oficial único de card de ações contextuais
+Por aprovação do responsável, o único layout oficial é o de Simulações: vidro, desfoque, pop sequencial e retração horizontal de 51 px com ações laterais. O layout de Minhas OS da V3.3.1 foi descontinuado, preservado no histórico Git; as ações de OS podem ser fornecidas ao mesmo componente via primaryActions/secondaryActions. Pílulas de status adotam o modelo de Minhas OS: sempre caixa alta, 10 px, peso 800, raio 999 px, padding 4 × 10 px, sem ponto decorativo. Cores semânticas mantidas. A galeria tem 24 demonstrações. Nenhum aplicativo foi alterado; integração futura deve usar o padrão único. SVGs originais preservados.
