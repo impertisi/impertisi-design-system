@@ -1,0 +1,3 @@
+const test=require('node:test');const assert=require('node:assert/strict');const fs=require('node:fs');const vm=require('node:vm');const h=fs.readFileSync('index.html','utf8');
+test('all gallery scripts compile',()=>{for(const m of h.matchAll(/<script>([\s\S]*?)<\/script>/g))new vm.Script(m[1]);});
+test('one catalogue with original and extracted demos',()=>{assert.match(h,/ds-original-grid/);assert.match(h,/function DSAdvanced/);assert.match(h,/function DSFilters/);assert.match(h,/location.hash==="#componentes"/);const d=JSON.parse(fs.readFileSync('documentation/components.json'));assert.equal(d.catalog.length,23);assert.equal(d.catalog.filter(x=>x.status==='oficial').length,15);assert.equal(JSON.parse(fs.readFileSync('manifest.json')).icons.length,91);});

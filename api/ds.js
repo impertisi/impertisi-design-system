@@ -72,7 +72,8 @@ module.exports=function handler(req,res) {
   if(req.method!=='GET'&&req.method!=='HEAD')return send(res,405,'Método não permitido.','text/plain; charset=utf-8');
   if(view==='missing')return send(res,404,'Não encontrado.','text/plain; charset=utf-8');
   try {
-    const file=view==='home'?'index.html':'componentes.html';
+    if(view==='components')return redirect(res,'/#componentes');
+    const file='index.html';
     const html=fs.readFileSync(path.join(process.cwd(),file),'utf8').replace(/<body(?:\s[^>]*)?>/i,m=>m+logout);
     return send(res,200,req.method==='HEAD'?'':html);
   }catch{return send(res,503,'Biblioteca temporariamente indisponível.','text/plain; charset=utf-8');}

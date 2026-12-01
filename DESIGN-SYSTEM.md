@@ -1,4 +1,4 @@
-# Impertisi Design System — V3.2.2
+# Impertisi Design System — V3.3.0
 
 Fonte oficial: index.html e manifest.json. Consulte ambos antes de implementar qualquer alteração visual.
 
@@ -25,3 +25,6 @@ Consulte `componentes.html`, `documentation/components.json` e `src/components/i
 - Paleta clara #103849, escura #243C49, texto branco, raio 12 px, largura até 370 px, entrada 250 ms e saída 200 ms; respeita `prefers-reduced-motion`. Duração automática de 3 a 10 segundos (`2000 + 55 ms × caracteres`, limitada ao intervalo). Mensagens longas ou com ação obrigatória devem usar outro componente.
 - `role=status` / `aria-live=polite`. Use `theme` se o tema for definido em um contêiner e não no documento. Ex.: `<Toast message={message} eventId={notificationId} onDismiss={() => setMessage(null)} />`.
 - Padrão aprovado no DS; migração dos toasts existentes dos três apps e publicação ainda pendentes.
+
+## V3.3.0 — Biblioteca unificada
+A aba Componentes em `index.html#componentes` é o catálogo único. As 14 demonstrações da primeira galeria foram aprovadas, e as nove amostras adicionais preservam as respectivas variantes (a amostra de Gestão continua sinalizada como aproximação). O toast central V3.2.2 substitui as demonstrações antigas. A rota `componentes.html` redireciona ao catálogo. Pesquisa sem distinção de acentos e filtros por categoria. Tema compartilhado; estilos das amostras adicionais isolados. Código reutilizável das variantes extraídas em `src/components/index.tsx` e `src/components/components.css`; a primeira galeria foi preservada a partir de seu bundle original (fonte TSX original indisponível no repositório). Nenhum ícone nem aplicativo foi alterado. Logotipos originais adicionais e extração TSX dos componentes legados pendentes.

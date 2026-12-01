@@ -1,5 +1,5 @@
 {
-  "version": "3.2.2",
+  "version": "3.3.0",
   "iconBase": "3.1.0",
   "sources": {
     "tsx": "https://github.com/impertisi/impertisi-equipe/blob/main/components/TeamNavigationV2.tsx",
@@ -8,9 +8,10 @@
   "statusDefinitions": {
     "extraido": "geometria e comportamento de origem adaptados a API reutilizável; validar paridade no app",
     "tokens": "existente na base V3.1",
-    "referencia": "referência existente ou parcial",
+    "referencia": "Variante ainda a validar nos aplicativos ou aproximação documentada.",
     "pendente": "não implementado; fonte adicional necessária",
-    "implementado": "componente aprovado no DS, ainda não integrado em produção"
+    "implementado": "componente aprovado no DS, ainda não integrado em produção",
+    "oficial": "Demonstração aprovada pelo responsável do DS; integração nos apps é independente."
   },
   "components": [
     {
@@ -55,8 +56,8 @@
     {
       "category": "navegacao",
       "name": "Rodapé Liquid Glass do Gestão",
-      "status": "pendente",
-      "notes": "Código principal do Gestão não retornou conteúdo."
+      "status": "oficial",
+      "notes": "Demonstração da primeira galeria aprovada; paridade no app ainda não confirmada."
     },
     {
       "category": "navegacao",
@@ -81,8 +82,8 @@
     {
       "category": "componentes",
       "name": "Botões, campos e seletores",
-      "status": "referencia",
-      "notes": "Galeria existente; extrair variantes de produção antes de aprovar."
+      "status": "oficial",
+      "notes": "Aprovado na primeira galeria; verificar integração específica nos apps."
     },
     {
       "category": "cards",
@@ -127,8 +128,8 @@
     {
       "category": "status",
       "name": "Pílulas de status",
-      "status": "pendente",
-      "notes": "Sem tokens de produção confirmados para todas as situações."
+      "status": "oficial",
+      "notes": "Aprovado na primeira galeria; verificar integração específica nos apps."
     },
     {
       "category": "animacoes",
@@ -159,6 +160,169 @@
       "name": "Regras técnicas",
       "status": "tokens",
       "notes": "SVGs oficiais, IDs preservados, OKC e rastreabilidade."
+    }
+  ],
+  "catalog": [
+    {
+      "name": "Botões",
+      "category": "Formulários",
+      "status": "oficial",
+      "source": "index.html",
+      "integration": "não verificada"
+    },
+    {
+      "name": "Campos e erros",
+      "category": "Formulários",
+      "status": "oficial",
+      "source": "index.html",
+      "integration": "não verificada"
+    },
+    {
+      "name": "Listas e seleção",
+      "category": "Formulários",
+      "status": "oficial",
+      "source": "index.html",
+      "integration": "não verificada"
+    },
+    {
+      "name": "Toggle e checkbox",
+      "category": "Formulários",
+      "status": "oficial",
+      "source": "index.html",
+      "integration": "não verificada"
+    },
+    {
+      "name": "Cards expansíveis",
+      "category": "Cards e indicadores",
+      "status": "oficial",
+      "source": "index.html",
+      "integration": "não verificada"
+    },
+    {
+      "name": "Cards de indicadores",
+      "category": "Cards e indicadores",
+      "status": "oficial",
+      "source": "index.html",
+      "integration": "não verificada"
+    },
+    {
+      "name": "Cabeçalho e menu",
+      "category": "Navegação",
+      "status": "oficial",
+      "source": "index.html",
+      "integration": "não verificada"
+    },
+    {
+      "name": "Rodapé Liquid Glass",
+      "category": "Navegação",
+      "status": "oficial",
+      "source": "index.html",
+      "integration": "não verificada"
+    },
+    {
+      "name": "Pop-up de exclusão",
+      "category": "Feedback e estados",
+      "status": "oficial",
+      "source": "index.html",
+      "integration": "não verificada"
+    },
+    {
+      "name": "Progresso",
+      "category": "Feedback e estados",
+      "status": "oficial",
+      "source": "index.html",
+      "integration": "não verificada"
+    },
+    {
+      "name": "Carrossel",
+      "category": "Cards e indicadores",
+      "status": "oficial",
+      "source": "index.html",
+      "integration": "não verificada"
+    },
+    {
+      "name": "Filtros e estados vazios",
+      "category": "Feedback e estados",
+      "status": "oficial",
+      "source": "index.html",
+      "integration": "não verificada"
+    },
+    {
+      "name": "Carregamento",
+      "category": "Feedback e estados",
+      "status": "oficial",
+      "source": "index.html",
+      "integration": "não verificada"
+    },
+    {
+      "name": "Status",
+      "category": "Feedback e estados",
+      "status": "oficial",
+      "source": "index.html",
+      "integration": "não verificada"
+    },
+    {
+      "name": "Submenu horizontal — Gestão",
+      "category": "Navegação",
+      "status": "referencia",
+      "source": "src/components/index.tsx",
+      "integration": "não verificada"
+    },
+    {
+      "name": "Submenu horizontal — Equipe",
+      "category": "Navegação",
+      "status": "extraido",
+      "source": "src/components/index.tsx",
+      "integration": "não verificada"
+    },
+    {
+      "name": "Cabeçalho secundário",
+      "category": "Navegação",
+      "status": "extraido",
+      "source": "src/components/index.tsx",
+      "integration": "não verificada"
+    },
+    {
+      "name": "Busca expansível",
+      "category": "Navegação",
+      "status": "extraido",
+      "source": "src/components/index.tsx",
+      "integration": "não verificada"
+    },
+    {
+      "name": "Régua de indicadores",
+      "category": "Cards e indicadores",
+      "status": "extraido",
+      "source": "src/components/index.tsx",
+      "integration": "não verificada"
+    },
+    {
+      "name": "Régua de status",
+      "category": "Cards e indicadores",
+      "status": "extraido",
+      "source": "src/components/index.tsx",
+      "integration": "não verificada"
+    },
+    {
+      "name": "Filtro popover",
+      "category": "Navegação",
+      "status": "extraido",
+      "source": "src/components/index.tsx",
+      "integration": "não verificada"
+    },
+    {
+      "name": "Pop-up de confirmação",
+      "category": "Feedback e estados",
+      "status": "extraido",
+      "source": "src/components/index.tsx",
+      "integration": "não verificada"
+    },
+    {
+      "name": "Toast central",
+      "category": "Feedback e estados",
+      "status": "oficial",
+      "source": "src/components/index.tsx",
+      "integration": "não verificada"
     }
   ]
 }
