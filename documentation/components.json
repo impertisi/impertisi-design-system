@@ -1,5 +1,5 @@
 {
-  "version": "3.3.0",
+  "version": "3.3.1",
   "iconBase": "3.1.0",
   "sources": {
     "tsx": "https://github.com/impertisi/impertisi-equipe/blob/main/components/TeamNavigationV2.tsx",
@@ -323,6 +323,22 @@
       "status": "oficial",
       "source": "src/components/index.tsx",
       "integration": "não verificada"
+    },
+    {
+      "name": "Card de ações contextuais — Simulações",
+      "category": "Cards e indicadores",
+      "status": "extraido",
+      "source": "src/components/ContextualActionCard.tsx",
+      "integration": "presente no Equipe; adaptação DS a validar visualmente",
+      "sourceCommit": "d5e930865487f4a7eb1e2cbe1637698026bf32b0"
+    },
+    {
+      "name": "Card de ações contextuais — Minhas OS",
+      "category": "Cards e indicadores",
+      "status": "extraido",
+      "source": "src/components/ContextualActionCard.tsx",
+      "integration": "presente no Equipe; adaptação DS a validar visualmente",
+      "sourceCommit": "d5e930865487f4a7eb1e2cbe1637698026bf32b0"
     }
   ]
 }

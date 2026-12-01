@@ -36,3 +36,6 @@ export function Toast({message,eventId,theme,onDismiss}:ToastProps){
   if(!mounted)return null;
   return createPortal(<div className="ids-toast-layer" data-theme={theme} role="status" aria-live="polite" aria-atomic="true">{current&&<div key={current.key} className="ids-toast-message" data-phase={current.phase}>{current.message}</div>}</div>,document.body);
 }
+
+export {ContextualActionCard} from "./ContextualActionCard";
+export type {ContextualAction,ContextualActionCardProps} from "./ContextualActionCard";

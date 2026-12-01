@@ -1,4 +1,4 @@
-# Impertisi Design System — V3.3.0
+# Impertisi Design System — V3.3.1
 
 Fonte oficial: index.html e manifest.json. Consulte ambos antes de implementar qualquer alteração visual.
 
@@ -28,3 +28,6 @@ Consulte `componentes.html`, `documentation/components.json` e `src/components/i
 
 ## V3.3.0 — Biblioteca unificada
 A aba Componentes em `index.html#componentes` é o catálogo único. As 14 demonstrações da primeira galeria foram aprovadas, e as nove amostras adicionais preservam as respectivas variantes (a amostra de Gestão continua sinalizada como aproximação). O toast central V3.2.2 substitui as demonstrações antigas. A rota `componentes.html` redireciona ao catálogo. Pesquisa sem distinção de acentos e filtros por categoria. Tema compartilhado; estilos das amostras adicionais isolados. Código reutilizável das variantes extraídas em `src/components/index.tsx` e `src/components/components.css`; a primeira galeria foi preservada a partir de seu bundle original (fonte TSX original indisponível no repositório). Nenhum ícone nem aplicativo foi alterado. Logotipos originais adicionais e extração TSX dos componentes legados pendentes.
+
+## V3.3.1 — Card de ações contextuais
+Variantes Simulações e Minhas OS extraídas de Equipe commit `d5e930865487f4a7eb1e2cbe1637698026bf32b0`: `components/TeamNavigationV2.tsx` (772–985), `components/TeamQuoteHistoryTools.tsx` (81–220), `components/team-navigation-v2.css` (2416–2867 e 3137–3420), `app/equipe/page.tsx` (6190–6315). Animações de vidro 300 ms, blur 340 ms, pop 430 ms curva (.18,1.4,.38,1), delays 150/210/270 ms; abrir OS 330 ms. Simulações: redução lateral 51 px/240 ms, compartilhamento/edição e duplicação de Perdido. OS: 98 px externos, faixa de 49 px; Em andamento/Concluída abrem diretamente. SVGs de origem preservados em documentation/originals/equipe/ sem alterar a biblioteca de 91 ícones. `ContextualActionCard` usa callbacks (sem APIs de produção); adaptação DS isolada e dados fictícios. Validação visual em navegador e paridade final do tema escuro pendentes. Nenhum app modificado.
