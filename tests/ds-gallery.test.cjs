@@ -5,3 +5,35 @@ test('one catalogue with original and extracted demos',()=>{assert.match(h,/ds-o
 test('no separate library banner or navigation link',()=>{assert.doesNotMatch(h,/<a[^>]+href="componentes\.html"/);assert.match(h,/componentes:\(0,o\.jsx\)\(l3,/);assert.match(h,/\(0,o\.jsx\)\(DSAdvanced,\{\}\)/);assert.match(h,/function DSAdvanced\(\)/);});
 
 test('contextual card variants and exact animation parameters',()=>{const css=fs.readFileSync('src/components/contextual-action-card.css','utf8');assert.match(css,/blur\(5\.5px\)/);assert.match(css,/\.43s cubic-bezier\(\.18,1\.4,\.38,1\)/);assert.match(css,/transition-delay:\.33s/);assert.match(css,/calc\(100% - 51px\)/);assert.match(h,/data-ds-contextual/);assert.match(h,/ContextualActionCard\.tsx/);const d=JSON.parse(fs.readFileSync('documentation/components.json'));assert.equal(d.catalog.filter(x=>x.name.startsWith('Card de ações contextuais')).length,2);});
+
+
+test('advanced gallery mounts both contextual cards and handles clicks and status changes',()=>{
+ const start=h.indexOf('function DSAdvanced(){'),end=h.indexOf('function DSFilters(){',start);
+ assert.ok(start>=0&&end>start);
+ function element(){
+  const attrs=new Map(),classes=new Set(),events={},children=new Map();
+  return {dataset:{},style:{},events,children,disabled:false,value:'',textContent:'',
+   classList:{toggle(k,v){v?classes.add(k):classes.delete(k)},contains:k=>classes.has(k)},
+   setAttribute(k,v){attrs.set(k,String(v))},getAttribute:k=>attrs.get(k),removeAttribute:k=>attrs.delete(k),
+   addEventListener(k,v){events[k]=v},focus(){},closest(){return null},
+   querySelector(s){if(!children.has(s))children.set(s,element());return children.get(s)},
+   querySelectorAll(s){return []},replaceChildren(){}};
+ }
+ const sim=element(),os=element();sim.dataset.dsContextual='sim';os.dataset.dsContextual='os';
+ sim.querySelector('[data-ds-status]').value='Simulado';os.querySelector('[data-ds-status]').value='Aberta';
+ const root=element();root.querySelectorAll=s=>s==='[data-ds-contextual]'||s==='.ids-contextual'?[sim,os]:[];
+ const host=element();host.shadowRoot=root;
+ const context={T:{useRef:()=>({current:host}),useLayoutEffect:fn=>fn()},o:{jsx:()=>null},
+ document:{documentElement:{dataset:{theme:'light'}}},MutationObserver:class{observe(){} disconnect(){}},ct(){}};
+ vm.runInNewContext(h.slice(start,end)+'\nDSAdvanced();',context);
+ for(const item of [sim,os]){
+  const article=item.querySelector('article'),selector=item.querySelector('[data-ds-status]');
+  const button=element();button.dataset.dsAction='test';article.querySelectorAll=()=>[button];
+  assert.equal(typeof article.events.click,'function');
+  article.events.click({target:element()});assert.equal(article.getAttribute('aria-expanded'),'true');assert.equal(button.tabIndex,0);
+  article.events.click({target:element()});assert.equal(article.getAttribute('aria-expanded'),'false');assert.equal(button.tabIndex,-1);
+  selector.value=item===sim?'Perdido':'Concluída';selector.onchange();
+  if(item===sim)assert.equal(article.querySelector('.imp-extra-share').dataset.dsAction,'duplicate');
+  else{article.events.click({target:element()});assert.match(item.querySelector('[data-ds-result]').textContent,/Ver atendimento/);}
+ }
+});
