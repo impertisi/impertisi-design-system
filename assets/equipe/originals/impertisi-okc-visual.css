@@ -1,0 +1,242 @@
+/* OKC: ajustes exclusivamente visuais do Equipe — 18/11/2026.
+   O projeto já carrega Plus Jakarta Sans no layout. */
+
+/* 1. Produtos: mesmo corpo, peso e espaçamento em todas as quatro colunas.
+   Limita aos spans que exibem os nomes dos itens, sem afetar outros botões. */
+.imp-v63-quote-screen .imp-v63-quote-main .grid.grid-cols-4 > button > div:last-child > span,
+.imp-v63-quote-screen .imp-v63-quote-main .grid.grid-cols-4 > button > div:last-child > div > span,
+.impertisi-quote-root .grid.grid-cols-4 > button > div:last-child > span {
+  font-family: var(--font-impertisi-jakarta), "Plus Jakarta Sans", Arial, sans-serif !important;
+  font-size: 11px !important;
+  font-weight: 500 !important;
+  line-height: 1.2 !important;
+  letter-spacing: 0 !important;
+  white-space: normal !important;
+  overflow-wrap: normal;
+  hyphens: none;
+}
+
+/* 2. Indicadores de Minhas OS e Simulações: números +2px.
+   As legendas mantêm seu tamanho atual. */
+#imp-team-v2-shell [data-imp-v57-operational-host] .impertisi-os-filters button span:last-child {
+  font-size: 16px !important;
+  font-weight: 800 !important;
+}
+#imp-team-v2-shell .imp-v734-summary-item strong {
+  font-size: 16px !important;
+  font-weight: 800 !important;
+}
+
+/* 3. Calendário ilustrado: exceção expressa à Plus Jakarta Sans.
+   Montserrat Black 900 também no numeral, não apenas no mês. */
+body .imp-v73-calendar-shell .imp-v73-calendar-day,
+body .imp-v73-calendar-day {
+  font-family: var(--font-calendar-original), "Montserrat", Arial, sans-serif !important;
+  font-weight: 900 !important;
+  font-synthesis: none;
+  -webkit-text-stroke: .55px currentColor;
+  text-shadow: .18px 0 currentColor, -.18px 0 currentColor;
+}
+body .imp-v73-calendar-month {
+  font-family: var(--font-calendar-original), "Montserrat", Arial, sans-serif !important;
+  font-weight: 800 !important;
+}
+
+/* 4. MEU DIA: cartão cinza leve, duas linhas em cápsulas, azul só nos pontos
+   de atenção. Mantém a mesma API, valores reais e clique de agenda. */
+.imp-v74-home-block .imp-v718-daily-row {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr) !important;
+  align-items: stretch !important;
+  gap: 9px !important;
+  margin: 13px 0 22px !important;
+}
+.imp-v74-home-block .imp-v718-my-day {
+  display: flex !important;
+  align-items: stretch !important;
+  justify-content: center !important;
+  padding: 12px 9px !important;
+  gap: 8px !important;
+  border: 1px solid #E2E9ED;
+  border-radius: 18px;
+  background: linear-gradient(150deg,#F5F7F8,#ECEFF1);
+  box-shadow: 0 2px 5px rgba(26,56,71,.05);
+  min-width: 0;
+}
+.imp-v74-home-block .imp-v718-my-day h2 {
+  font-family: var(--font-impertisi-jakarta), "Plus Jakarta Sans", sans-serif !important;
+  font-size: 13px !important;
+  font-weight: 800 !important;
+  color: #193E52 !important;
+  margin: 0 0 1px !important;
+}
+.imp-v74-home-block .imp-v718-my-day .imp-v718-metric {
+  display: grid !important;
+  grid-template-columns: 1fr auto !important;
+  align-items: center !important;
+  width: 100% !important;
+  min-height: 46px;
+  gap: 3px !important;
+  padding: 7px 9px !important;
+  border: 1px solid #FFFFFF;
+  border-radius: 12px;
+  background: rgba(255,255,255,.84);
+  box-shadow: 0 1px 2px rgba(18,61,82,.05);
+}
+.imp-v74-home-block .imp-v718-my-day .imp-v718-metric span {
+  grid-column: 1 !important;
+  grid-row: 1 !important;
+  color: #4E6470 !important;
+  font-family: var(--font-impertisi-jakarta), "Plus Jakarta Sans",sans-serif !important;
+  font-size: 9.5px !important;
+  font-weight: 600 !important;
+  line-height: 1.25 !important;
+}
+.imp-v74-home-block .imp-v718-my-day .imp-v718-metric strong {
+  grid-column: 2 !important;
+  grid-row: 1 !important;
+  margin-left: auto !important;
+  font-family: var(--font-impertisi-jakarta), "Plus Jakarta Sans",sans-serif !important;
+  font-size: 21px !important;
+  font-weight: 800 !important;
+  color: #00759C !important;
+  letter-spacing: -.035em !important;
+  line-height: 1 !important;
+}
+.imp-v74-home-block .imp-v718-my-day .imp-v718-my-day-rule { display: none !important; }
+.imp-v74-home-block .imp-v718-my-day .imp-v718-agenda-link {
+  display: flex !important;
+  width: 100% !important;
+  justify-content: center !important;
+  min-height: 33px !important;
+  padding: 7px 5px !important;
+  border: 0 !important;
+  border-radius: 10px !important;
+  background: #00759C !important;
+  color: #FFFFFF !important;
+  font-size: 10px !important;
+  font-weight: 700 !important;
+  box-shadow: none !important;
+}
+/* O lembrete permanece funcional, mas seu amarelo é suavizado. */
+.imp-v74-home-block .imp-v718-daily-row .imp-v711-memo-stack {
+  align-self: center;
+  width: min(100%, 183px) !important;
+}
+.imp-v74-home-block .imp-v718-daily-row .imp-v76-sticky-art {
+  filter: saturate(.45) brightness(1.035) drop-shadow(0 3px 3px rgba(55,60,65,.09)) !important;
+}
+@media(max-width: 355px) {
+  .imp-v74-home-block .imp-v718-daily-row {gap:6px!important;}
+  .imp-v74-home-block .imp-v718-my-day {padding:9px 6px!important;}
+  .imp-v74-home-block .imp-v718-my-day .imp-v718-metric {padding:6px!important;}
+  .imp-v74-home-block .imp-v718-my-day .imp-v718-metric span {font-size:8.5px!important;}
+  .imp-v74-home-block .imp-v718-my-day .imp-v718-metric strong {font-size:19px!important;}
+}
+
+/* 5. Barra inferior: a curva azul se sobrepõe 3px à barra e usa exatamente
+   seu tom, eliminando a fissura causada por anti-aliasing na junção. */
+.imp-v2-navigation .imp-v2-bottom-bar {
+  background: #00759C !important;
+  border-top: 0 !important;
+  box-shadow: none !important;
+  isolation: isolate;
+}
+.imp-v2-navigation .imp-v2-bottom-bar::before {
+  top: -27px !important;
+  width: 148px !important;
+  height: 32px !important;
+  background: #00759C !important;
+  clip-path: path("M0 27 C35 27 38 24 53 13 C62 5 66 2 74 2 C82 2 86 5 95 13 C110 24 113 27 148 27 L148 32 L0 32 Z") !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  z-index: 0;
+}
+.imp-v2-navigation .imp-v2-fab { z-index: 3; }
+/* Conteúdo da barra não pode exibir uma linha de separação no topo. */
+.imp-v2-navigation .imp-v2-bottom-bar::after { border: 0 !important; }
+
+
+/* V7.39: Correções verificáveis e restritas aos componentes solicitados. */
+/* Todos os rótulos de ItemCard, incluindo nomes longos, no mesmo peso/tamanho. */
+.imp-v63-quote-screen .imp-v63-quote-main button[class*="grid-rows-"] > div:last-child > span,
+.impertisi-quote-root button[class*="grid-rows-"] > div:last-child > span {
+  font-family:var(--font-impertisi-jakarta),"Plus Jakarta Sans",Arial,sans-serif !important;
+  font-size:11px !important;
+  font-weight:500 !important;
+  line-height:1.2 !important;
+  letter-spacing:0 !important;
+  white-space:normal !important;
+  overflow-wrap:break-word !important;
+}
+/* A palavra Nova e demais seções da calculadora não voltam para fontes legadas. */
+.imp-v63-quote-screen .imp-v63-quote-header,
+.imp-v63-quote-screen .imp-v65-person-subnav,
+.imp-v63-quote-screen .imp-v63-quote-main,
+.imp-v63-quote-screen .imp-v63-quote-main button,
+.imp-v63-quote-screen .imp-v63-quote-main input,
+.imp-v63-quote-screen .imp-v63-quote-main select,
+.imp-v63-quote-screen .imp-v63-quote-main textarea {
+  font-family:var(--font-impertisi-jakarta),"Plus Jakarta Sans",Arial,sans-serif !important;
+}
+/* Na régua Minhas OS, o número é o último span e a legenda é o primeiro. */
+#imp-team-v2-shell [data-imp-v57-operational-host] .impertisi-os-filters button span:last-child,
+#imp-team-v2-shell .imp-v734-summary-strip .imp-v734-summary-item strong {
+  font-family:var(--font-impertisi-jakarta),"Plus Jakarta Sans",Arial,sans-serif !important;
+  font-size:16px !important;
+  font-weight:800 !important;
+  line-height:1.2 !important;
+}
+/* Ambos os blocos possuem a MESMA altura externa. Não dimensionar só a grade. */
+.imp-v74-home-block .imp-v718-daily-row {
+  align-items:stretch !important;
+  grid-template-columns:minmax(0,1fr) minmax(0,1.12fr) !important;
+}
+.imp-v74-home-block .imp-v718-daily-row .imp-v718-my-day,
+.imp-v74-home-block .imp-v718-daily-row .imp-v76-notes-row {
+  height:224px !important;
+  min-height:224px !important;
+  max-height:224px !important;
+  align-self:stretch !important;
+  box-sizing:border-box !important;
+}
+.imp-v74-home-block .imp-v718-daily-row .imp-v718-my-day {justify-content:space-between !important;}
+.imp-v74-home-block .imp-v718-daily-row .imp-v76-notes-row {
+  display:flex !important;
+  align-items:stretch !important;
+  justify-content:center !important;
+  overflow:visible !important;
+}
+.imp-v74-home-block .imp-v718-daily-row .imp-v711-memo-stack {
+  width:min(100%,183px) !important;
+  height:224px !important;
+  min-height:224px !important;
+  max-height:224px !important;
+  aspect-ratio:auto !important;
+  align-self:stretch !important;
+}
+.imp-v74-home-block .imp-v718-daily-row .imp-v711-memo-stack .imp-v76-sticky-trigger {
+  height:100% !important;
+}
+/* Curva contínua e de ombros longos; sobrepõe 5px à barra para não criar costura. */
+.imp-v2-navigation .imp-v2-bottom-bar,
+.imp-v2-navigation .imp-v2-bottom-bar::before {
+  background-color:#00759C !important;
+}
+.imp-v2-navigation .imp-v2-bottom-bar::before {
+  top:-27px !important;
+  left:50% !important;
+  width:148px !important;
+  height:32px !important;
+  transform:translateX(-50%) !important;
+  clip-path:path("M0 27 C35 27 38 24 53 13 C62 5 66 2 74 2 C82 2 86 5 95 13 C110 24 113 27 148 27 L148 32 L0 32 Z") !important;
+  border:0 !important;
+  box-shadow:none !important;
+  pointer-events:none;
+}
+@media(max-width:355px) {
+  .imp-v74-home-block .imp-v718-daily-row .imp-v718-my-day,
+  .imp-v74-home-block .imp-v718-daily-row .imp-v76-notes-row,
+  .imp-v74-home-block .imp-v718-daily-row .imp-v711-memo-stack {
+    height:214px !important;min-height:214px !important;max-height:214px !important;
+  }
+}

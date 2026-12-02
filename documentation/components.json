@@ -1,5 +1,5 @@
 {
-  "version": "3.3.5",
+  "version": "3.3.6",
   "iconBase": "3.1.0",
   "sources": {
     "tsx": "https://github.com/impertisi/impertisi-equipe/blob/main/components/TeamNavigationV2.tsx",
@@ -18,7 +18,7 @@
       "category": "identidade",
       "name": "Identidade visual",
       "status": "tokens",
-      "notes": "Cores e tipografia V3.1 preservadas; logotipos pendentes de inventário."
+      "notes": "Logos oficiais recuperados da prancheta enviada. Arquivos separados em assets/logos."
     },
     {
       "category": "iconografia",
@@ -181,6 +181,12 @@
       "status": "oficial",
       "component": "RefreshButton",
       "notes": "SVG atualizar espelhado horizontalmente. 360° horário, 600 ms por volta, rotação enquanto operação estiver pendente; finaliza volta completa. Movimento reduzido respeitado."
+    },
+    {
+      "category": "recursos",
+      "name": "Recursos oficiais",
+      "status": "oficial",
+      "notes": "Logos, etiqueta de serviços, pin agenda e ilustrações Equipe; código-fonte histórico em assets/equipe/originals."
     }
   ],
   "catalog": [
@@ -373,6 +379,78 @@
       "source": "src/components/ShareModal.tsx",
       "integration": "Padrão global; integração nos apps pendente",
       "notes": "Qualquer ação Compartilhar abre ShareModal antes de enviar ou salvar. Opções WhatsApp, imagem e PDF; título e identificação configuráveis."
+    }
+  ],
+  "assets": [
+    {
+      "id": "logo-principal",
+      "label": "Logo principal Impertisi",
+      "category": "Identidade visual",
+      "path": "assets/logos/impertisi-principal.svg",
+      "source": "logos(2).svg — elementos originais"
+    },
+    {
+      "id": "logo-apoio",
+      "label": "Logo de apoio",
+      "category": "Identidade visual",
+      "path": "assets/logos/impertisi-apoio.svg",
+      "source": "logos(2).svg — elementos originais"
+    },
+    {
+      "id": "etiqueta-servicos",
+      "label": "Etiqueta oficial de promoção",
+      "category": "Serviços e agenda",
+      "path": "assets/servicos/etiqueta-promo.svg",
+      "source": "pins(1).svg — etiqueta vermelha para serviços"
+    },
+    {
+      "id": "pin-agenda",
+      "label": "Pin oficial da agenda",
+      "category": "Serviços e agenda",
+      "path": "assets/agenda/pin-agenda.svg",
+      "source": "pins(1).svg — pin laranja"
+    },
+    {
+      "id": "calendario-vetor",
+      "label": "Calendário ilustrado — vetor base",
+      "category": "Ilustrações do Equipe",
+      "path": "assets/equipe/calendario.svg",
+      "source": "HomeAgendaPreview.tsx — SVG extraído, mês e dia dinâmicos no TSX"
+    },
+    {
+      "id": "bloco-notas-yellow",
+      "label": "Bloco de notas — Amarelo",
+      "category": "Ilustrações do Equipe",
+      "path": "assets/equipe/bloco-notas-yellow.svg",
+      "source": "StickyArt em HomeLandingExtras.tsx — papel original, sem texto"
+    },
+    {
+      "id": "bloco-notas-pink",
+      "label": "Bloco de notas — Rosa",
+      "category": "Ilustrações do Equipe",
+      "path": "assets/equipe/bloco-notas-pink.svg",
+      "source": "StickyArt em HomeLandingExtras.tsx — papel original, sem texto"
+    },
+    {
+      "id": "bloco-notas-blue",
+      "label": "Bloco de notas — Azul",
+      "category": "Ilustrações do Equipe",
+      "path": "assets/equipe/bloco-notas-blue.svg",
+      "source": "StickyArt em HomeLandingExtras.tsx — papel original, sem texto"
+    },
+    {
+      "id": "bloco-notas-green",
+      "label": "Bloco de notas — Verde",
+      "category": "Ilustrações do Equipe",
+      "path": "assets/equipe/bloco-notas-green.svg",
+      "source": "StickyArt em HomeLandingExtras.tsx — papel original, sem texto"
+    },
+    {
+      "id": "bloco-notas-lavender",
+      "label": "Bloco de notas — Lavanda",
+      "category": "Ilustrações do Equipe",
+      "path": "assets/equipe/bloco-notas-lavender.svg",
+      "source": "StickyArt em HomeLandingExtras.tsx — papel original, sem texto"
     }
   ]
 }

@@ -1,0 +1,3702 @@
+/* Barra inferior Impertisi Equipe V2 — identidade #00759C */
+.imp-v2-header {
+  position: sticky; top: 0; z-index: 75;
+  min-height: 72px; padding: calc(env(safe-area-inset-top) + 11px) 14px 11px;
+  background: #fff; border-bottom: 1px solid #e9f0f4;
+  display: flex; align-items: center; justify-content: space-between; gap: 9px;
+  font-family: var(--font-impertisi-montserrat), Montserrat, Arial, sans-serif;
+}
+.imp-v2-header-brand { display:flex; align-items:center; gap:7px; border:0; background:none; color:#00759C; font-size: 11px; letter-spacing:.05em; font-weight:800; min-width:0; }
+.imp-v2-header-brand small { display:block; font-size:8px; letter-spacing:.13em; text-align:left; font-weight:600; }
+.imp-v2-brand-mark { display:grid;place-items:center; height:32px; width:32px; border:2px solid #00759C; border-radius:10px; font-size:21px; }
+.imp-v2-header-actions { display:flex; align-items:center; gap:7px; min-width:0; }
+.imp-v2-header-action, .imp-v2-header-search { height:41px; border:0; background:#edf7fc; border-radius:15px; color:#00759C; display:flex; align-items:center; justify-content:center; }
+.imp-v2-header-action { width:41px; flex-shrink:0; }
+.imp-v2-header-search { min-width:0; max-width:210px; gap:8px; padding:0 11px; font-size:12px; font-weight:600; color:#8299a7; }
+.imp-v2-header-search span { overflow:hidden; white-space:nowrap; text-overflow:ellipsis; }
+.imp-v2-icon { height:35px; width:35px; display:block; object-fit:contain; filter:brightness(0) invert(1); }
+.imp-v2-header .imp-v2-icon { width:23px; height:23px; filter:brightness(0) saturate(100%) invert(38%) sepia(78%) saturate(1481%) hue-rotate(157deg) brightness(92%); }
+.imp-v2-navigation { position:fixed; bottom:0; left:0; right:0; z-index:85; width:100%; max-width:760px; margin:0 auto; font-family:var(--font-impertisi-montserrat),Montserrat,Arial,sans-serif; }
+.imp-v2-bottom-bar { height:68px; padding: 3px 10px calc(6px + env(safe-area-inset-bottom)); background:#007FA6; display:grid; grid-template-columns:1fr 1fr 1.22fr 1fr 1fr; align-items:center; box-shadow:0 -6px 16px rgba(0,88,122,.13); }
+.imp-v2-nav-item { cursor:pointer; height:54px; border:0; background:none; color:white; display:grid; place-items:center; position:relative; opacity:1; transition:transform .18s ease,opacity .18s ease; }
+.imp-v2-nav-item:active { transform:scale(.92); }
+.imp-v2-active { opacity:1; }
+.imp-v2-active::after { content:""; position:absolute; bottom:0px; width:4px; height:4px; border-radius:50%; background:#fff; }
+.imp-v2-center-space { pointer-events:none; }
+.imp-v2-calendar-day { background:#007FA6; height:18px; display:grid; place-items:center; position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); color:#fff; font-size:15px; font-weight:500; line-height:1; min-width:24px; text-align:center; }
+.imp-v2-calendar .imp-v2-icon { width:35px; height:35px; }
+.imp-v2-fab { position:absolute; z-index:3; left:50%; top:-19px; transform:translateX(-50%); border:0; border-radius:50%; width:78px; height:78px; background:#007FA6; padding:10px; cursor:pointer; display:grid;place-items:center; }
+.imp-v2-fab-inner { height:58px; width:58px; border-radius:50%; background:#fff; display:grid;place-items:center; }
+.imp-v2-fab .imp-v2-icon { width:38px; height:38px; filter:brightness(0) saturate(100%) invert(37%) sepia(87%) saturate(1586%) hue-rotate(156deg) brightness(94%); transition:transform 360ms cubic-bezier(.22,.8,.22,1); }
+.imp-v2-fab-open .imp-v2-icon { transform:rotate(135deg); }
+.imp-v2-fab:focus-visible,.imp-v2-nav-item:focus-visible,.imp-v2-header button:focus-visible,.imp-v2-shortcuts button:focus-visible { outline:3px solid #9fe4fb; outline-offset:2px; }
+.imp-v2-shortcuts { pointer-events:none; position:absolute; left:0; right:0; bottom:calc(100% + 12px); display:grid; grid-template-columns:1fr 1fr; align-items:center; column-gap:clamp(84px,20vw,140px); padding:0 12px; opacity:0; transform:translateY(14px) scale(.96); transition:opacity 240ms ease,transform 300ms cubic-bezier(.2,.8,.2,1); }
+.imp-v2-shortcuts-open { pointer-events:auto; opacity:1; transform:translateY(0) scale(1); }
+.imp-v2-shortcuts button { width:100%; min-height:49px; border:0; padding:9px 10px; border-radius:17px; background:#e8f5fb; color:#007FA6; font-size:clamp(10px,2.8vw,15px); line-height:1.1; font-weight:750; box-shadow:0 7px 20px rgba(0,74,109,.12); white-space:nowrap; }
+/* Não removemos os controles legados: a busca e as notificações ainda são reais e reaproveitadas. */
+.imp-team-v2-shell > main > header.sticky { display:none !important; }
+.imp-team-v2-shell > main > div.fixed.inset-x-0.bottom-4 { display:none; }
+body.imp-v2-search-open .imp-team-v2-shell > main > div.fixed.inset-x-0.bottom-4,
+body.imp-v2-bell-open .imp-team-v2-shell > main > div.fixed.inset-x-0.bottom-4 { display:block; position:fixed; bottom:calc(83px + env(safe-area-inset-bottom)); z-index:90; }
+body.imp-v2-search-open .imp-team-v2-shell > main > div.fixed.inset-x-0.bottom-4 > div > div:last-child { display:none; }
+body.imp-v2-bell-open .imp-team-v2-shell > main > div.fixed.inset-x-0.bottom-4 > div > div:first-child { visibility:hidden; pointer-events:none; }
+.imp-team-v2-shell > main { padding-bottom:calc(91px + env(safe-area-inset-bottom)); }
+html.impertisi-team-dark .imp-v2-header { background:#142b39; border-color:#2b4d60; }
+html.impertisi-team-dark .imp-v2-header-brand { color:#c6ebf7; }
+html.impertisi-team-dark .imp-v2-header-search,html.impertisi-team-dark .imp-v2-header-action { background:#264454; color:#d1e7f0; }
+@media(max-width:390px) { .imp-v2-header-brand { font-size:9px; }.imp-v2-brand-mark { width:27px;height:27px; }.imp-v2-header-search { padding:0 7px;max-width:142px;font-size:10px; }.imp-v2-header-action { width:36px;height:38px; }.imp-v2-header { padding-left:9px;padding-right:9px; } }
+@media(prefers-reduced-motion:reduce) { .imp-v2-fab .imp-v2-icon,.imp-v2-shortcuts,.imp-v2-nav-item { transition-duration:.01ms; } }
+
+/* V2.1 — barra fina, cinco icones proporcionais e tracos consistentes. */
+.imp-v2-bottom-bar { background:#007FA6; }
+.imp-v2-nav-item { opacity:1; }
+.imp-v2-nav-item .imp-v2-icon { width:35px; height:35px; }
+.imp-v2-calendar .imp-v2-icon { width:35px; height:35px; }
+.imp-v2-fab .imp-v2-icon { width:38px; height:38px; }
+.imp-v2-calendar-day { top:52%; font-weight:650; font-size:14px; height:19px; min-width:21px; }
+@media(max-width:359px) {
+  .imp-v2-nav-item .imp-v2-icon, .imp-v2-calendar .imp-v2-icon { width:32px; height:32px; }
+  .imp-v2-fab { width:74px; height:74px; }
+  .imp-v2-fab-inner { width:54px; height:54px; }
+}
+
+/* HEADER V2.2 — somente o logo original e três ícones lineares iguais. */
+.imp-v2-header {
+  min-height: 66px;
+  padding: calc(env(safe-area-inset-top) + 8px) 14px 8px;
+  gap: 12px;
+}
+.imp-v2-header-brand {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0;
+  min-width: 0;
+  flex: 1 1 auto;
+  cursor: pointer;
+}
+.imp-v2-brand-logo {
+  display: block;
+  width: min(142px, 35vw);
+  max-height: 42px;
+  height: auto;
+  object-fit: contain;
+  object-position: left center;
+}
+.imp-v2-header-actions {
+  display: flex;
+  align-items: center;
+  flex: 0 0 auto;
+  gap: 8px;
+}
+.imp-v2-header .imp-v2-header-action {
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+  padding: 0;
+  border-radius: 13px;
+  background: #edf7fc;
+  color: #00759c;
+  display: grid;
+  place-items: center;
+}
+.imp-v2-header .imp-v2-header-action .imp-v2-icon {
+  display: block;
+  width: 29px;
+  height: 29px;
+  object-fit: contain;
+  opacity: 1;
+  /* Mesmo tratamento para os três vetores originais. */
+  filter: brightness(0) saturate(100%) invert(34%) sepia(87%) saturate(1274%) hue-rotate(160deg) brightness(94%);
+}
+@media (max-width: 360px) {
+  .imp-v2-header { gap: 6px; padding-left: 9px; padding-right: 9px; }
+  .imp-v2-brand-logo { width: min(122px, 34vw); }
+  .imp-v2-header-actions { gap: 5px; }
+  .imp-v2-header .imp-v2-header-action { width: 36px; height: 36px; min-width: 36px; border-radius: 11px; }
+  .imp-v2-header .imp-v2-header-action .imp-v2-icon { width: 27px; height: 27px; }
+}
+html.impertisi-team-dark .imp-v2-brand-logo { filter: brightness(0) invert(1); }
+
+
+/* =============================================================
+ * V2.3 — barra com ressalto contínuo e header compacto
+ * Ícones exibem diretamente os caminhos ORIGINAIS de icones.svg.
+ * Nenhum SVG foi redesenhado.
+ * ============================================================= */
+:root { --imp-v23-blue: #007FA6; }
+.imp-v2-header {
+  min-height: 61px;
+  padding: calc(env(safe-area-inset-top) + 9px) 16px 9px;
+  background: #fff;
+  gap: 12px;
+}
+.imp-v2-header-brand { flex: 1 1 auto; min-width: 0; }
+.imp-v2-brand-logo {
+  width: min(144px, 36vw);
+  max-height: 40px;
+  height: auto;
+  object-fit: contain;
+  object-position: left center;
+}
+.imp-v2-header-actions { gap: 8px; flex-shrink: 0; }
+.imp-v2-header .imp-v2-header-action {
+  width: 37px; height: 40px; min-width: 37px;
+  background: transparent; border: 0; border-radius: 8px;
+  padding: 0; display: grid; place-items: center;
+  color: #00759C;
+}
+.imp-v2-header .imp-v2-header-action .imp-v2-icon {
+  width: 29px; height: 29px; max-width: none;
+  opacity: 1;
+  filter: brightness(0) saturate(100%) invert(30%) sepia(92%) saturate(1302%) hue-rotate(157deg) brightness(92%);
+}
+/* Barra baixa, sem cortar o círculo central. */
+.imp-v2-navigation { isolation: isolate; }
+.imp-v2-bottom-bar {
+  position: relative;
+  height: calc(63px + env(safe-area-inset-bottom));
+  padding: 1px 7px calc(3px + env(safe-area-inset-bottom));
+  background: var(--imp-v23-blue);
+  border-radius: 0;
+  overflow: visible;
+  box-shadow: none;
+  grid-template-columns: 1fr 1fr 1.12fr 1fr 1fr;
+}
+/* O ressalto é uma curva cúbica contínua, tangente à barra horizontal. */
+.imp-v2-bottom-bar::before {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  width: 124px;
+  height: 37px;
+  left: 50%;
+  top: -36px;
+  transform: translateX(-50%);
+  background-color: var(--imp-v23-blue);
+  clip-path: path("M0 37 C15 37 19 27 29 17 C38 7 48 0 62 0 C76 0 86 7 95 17 C105 27 109 37 124 37 Z");
+}
+.imp-v2-nav-item { height: 58px; opacity: 1; }
+.imp-v2-nav-item .imp-v2-icon,
+.imp-v2-calendar .imp-v2-icon {
+  width: 36px; height: 36px;
+  filter: brightness(0) invert(1) drop-shadow(0 0 .45px white);
+}
+.imp-v2-calendar-day {
+  font-weight: 680; font-size: 14px;
+  top: 52%; height: 18px; min-width: 21px;
+  background: var(--imp-v23-blue);
+}
+/* Botão central perfeitamente concêntrico ao arco e ao seu símbolo. */
+.imp-v2-fab {
+  top: -30px;
+  width: 74px; height: 74px;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  transform: translateX(-50%);
+}
+.imp-v2-fab-inner {
+  display: grid; place-items: center;
+  width: 64px; height: 64px;
+  padding: 0; margin: 0;
+  background: #fff;
+  border-radius: 50%;
+}
+.imp-v2-fab .imp-v2-icon {
+  display: block; width: 41px; height: 41px;
+  object-fit: contain; object-position: center;
+  filter: brightness(0) saturate(100%) invert(35%) sepia(91%) saturate(1174%) hue-rotate(157deg) brightness(92%);
+  transform-origin: center center;
+}
+.imp-v2-fab-open .imp-v2-icon { transform: rotate(135deg); }
+.imp-v2-shortcuts { bottom: calc(100% + 16px); }
+@media(max-width:359px) {
+  .imp-v2-header { padding-left: 9px; padding-right: 9px; gap: 4px; }
+  .imp-v2-brand-logo { width: min(120px, 33vw); }
+  .imp-v2-header-actions { gap: 2px; }
+  .imp-v2-header .imp-v2-header-action { width: 34px; min-width: 34px; }
+  .imp-v2-header .imp-v2-header-action .imp-v2-icon { width: 27px; height: 27px; }
+  .imp-v2-nav-item .imp-v2-icon,.imp-v2-calendar .imp-v2-icon { width: 33px; height: 33px; }
+}
+/* Icons never inherit translucent/washed-out styles in dark mode. */
+html.impertisi-team-dark .imp-v2-header .imp-v2-header-action { background: transparent; }
+html.impertisi-team-dark .imp-v2-header .imp-v2-header-action .imp-v2-icon {
+  filter: brightness(0) invert(1);
+}
+
+
+/* V2.4 — Ajustes finais aprovados (sem alterar os SVGs originais).
+ * A moldura do ícone central fica imóvel; apenas o + gira 135°.
+ * As imagens divididas foram derivadas, pixel a pixel, do SVG original.
+ */
+.imp-v2-header { min-height: 58px; padding: calc(env(safe-area-inset-top) + 7px) 14px 7px; gap: 10px; }
+.imp-v2-brand-logo { width: min(130px, 34vw); max-height: 37px; }
+.imp-v2-header-actions { gap: 12px; }
+.imp-v2-header .imp-v2-header-action {
+  width: 30px; min-width: 30px; height: 36px;
+  background: transparent; border: none; padding: 0;
+  display: grid; place-items: center;
+}
+.imp-v2-header .imp-v2-header-action .imp-v2-icon {
+  width: 26px; height: 26px; object-fit: contain;
+  filter: brightness(0) saturate(100%) invert(30%) sepia(92%) saturate(1302%) hue-rotate(157deg) brightness(92%) drop-shadow(0 0 .38px #00759C);
+}
+/* 5 posições igualmente espaçadas: 10%, 30%, 50%, 70% e 90%. */
+.imp-v2-bottom-bar { grid-template-columns: repeat(5,minmax(0,1fr)); padding-left: 0; padding-right: 0; }
+.imp-v2-nav-item { width: 100%; min-width: 0; display:grid; place-items:center; }
+.imp-v2-nav-item .imp-v2-icon { width: 36px; height:36px; }
+.imp-v2-calendar-day {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.025em;
+  min-width: 20px;
+  height: 17px;
+  top: 52%;
+  pointer-events: none;
+}
+/* Desliga a rotação anterior da imagem inteira. */
+.imp-v2-fab .imp-v2-icon, .imp-v2-fab-open .imp-v2-icon { transform: none; }
+.imp-v2-fab-symbol {
+  width: 43px; height: 43px; position: relative;
+  display: block; margin: auto;
+}
+.imp-v2-fab-frame, .imp-v2-fab-plus {
+  display: block; position: absolute; inset: 0;
+  width: 100%; height: 100%; object-fit: contain;
+  filter: brightness(0) saturate(100%) invert(35%) sepia(91%) saturate(1174%) hue-rotate(157deg) brightness(92%);
+}
+.imp-v2-fab-frame { transform: none !important; }
+.imp-v2-fab-plus {
+  transform: rotate(0deg); transform-origin: center center;
+  transition: transform 360ms cubic-bezier(.22,.8,.22,1);
+}
+.imp-v2-fab-open .imp-v2-fab-plus { transform: rotate(135deg); }
+@media(max-width:359px) {
+  .imp-v2-header { padding-left: 10px; padding-right: 10px; gap: 6px; }
+  .imp-v2-brand-logo { width: min(116px, 33vw); }
+  .imp-v2-header-actions { gap: 8px; }
+  .imp-v2-header .imp-v2-header-action { width: 28px; min-width: 28px; height: 34px; }
+  .imp-v2-header .imp-v2-header-action .imp-v2-icon { width: 25px; height: 25px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .imp-v2-fab-plus { transition-duration: .01ms; }
+}
+
+
+/* V2.5 — novo header e fundo branco. Sem trocar os SVGs aprovados. */
+:root { --imp-v25-header: #EAF5FB; }
+html, body, #imp-team-v2-shell { background-color: #FFFFFF; }
+#imp-team-v2-shell > main {
+  background-color: #FFFFFF !important;
+  min-height: 100dvh;
+}
+.imp-v2-header {
+  background-color: var(--imp-v25-header) !important;
+  position: sticky;
+  isolation: isolate;
+  overflow: visible;
+}
+html.impertisi-team-dark .imp-v2-header {
+  background-color: var(--imp-v25-header) !important;
+}
+/* Campo surge da direita e cresce rumo à esquerda, junto à lupa. */
+.imp-v2-header .imp-v2-expanding-search {
+  position: absolute;
+  right: 48px;
+  top: calc(50% + env(safe-area-inset-top) / 2);
+  transform: translateY(-50%);
+  height: 38px;
+  width: 0;
+  opacity: 0;
+  overflow: hidden;
+  border: 1.5px solid transparent;
+  border-radius: 13px;
+  background: #FFFFFF;
+  box-sizing: border-box;
+  pointer-events: none;
+  transition: width 360ms cubic-bezier(.2,.8,.2,1),
+              opacity 240ms ease, border-color 240ms ease;
+  z-index: 3;
+}
+.imp-v2-header .imp-v2-expanding-search-open {
+  width: min(235px, calc(100% - 184px));
+  opacity: 1;
+  border-color: #007FA6;
+  pointer-events: auto;
+}
+.imp-v2-header .imp-v2-expanding-search input {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  border: 0;
+  border-radius: inherit;
+  outline: 0;
+  background: transparent;
+  color: #1A536A;
+  font: 500 12px var(--font-impertisi-montserrat), Montserrat, Arial, sans-serif;
+  padding: 0 13px;
+}
+.imp-v2-header .imp-v2-expanding-search input::placeholder { color: #7A99AA; }
+.imp-v2-header .imp-v2-header-actions { position: relative; z-index: 4; }
+.imp-v2-header .imp-v2-header-actions-searching > .imp-v2-header-action:not(.imp-v2-search-toggle) {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 160ms ease;
+}
+.imp-v2-header .imp-v2-header-actions:not(.imp-v2-header-actions-searching) > .imp-v2-header-action {
+  transition: opacity 180ms ease;
+}
+.imp-v2-header .imp-v2-search-toggle { position: relative; z-index: 5; }
+@media(max-width:359px) {
+  .imp-v2-header .imp-v2-expanding-search { right: 42px; height: 35px; }
+  .imp-v2-header .imp-v2-expanding-search-open { width: calc(100% - 159px); }
+}
+@media(prefers-reduced-motion:reduce) {
+  .imp-v2-header .imp-v2-expanding-search { transition-duration: 1ms; }
+}
+
+
+/* V2.6 — busca sem sobrepor logo; fundo do campo idêntico ao header. */
+.imp-v2-header .imp-v2-expanding-search {
+  background-color: #EAF5FB !important;
+  box-shadow: none;
+}
+.imp-v2-header .imp-v2-expanding-search-open {
+  /* Reserva a largura da marca + respiro e mantém a expansão direita → esquerda. */
+  width: max(0px, min(205px, calc(100% - 210px)));
+}
+.imp-v2-header .imp-v2-expanding-search input {
+  background-color: #EAF5FB !important;
+  color: #1A536A;
+}
+@media (max-width: 359px) {
+  .imp-v2-header .imp-v2-expanding-search-open {
+    width: max(0px, calc(100% - 185px));
+  }
+}
+
+
+
+/* =============================================================
+   V2.8 — rodapé refinado conforme referência aprovada
+   - Mantém azul da barra e branco do círculo central.
+   - Retira apenas o antigo pseudo-fundo azul-claro do V2.7.
+   - Ícones laterais são máscaras dos SVGs originais, sem redesenho.
+   ============================================================= */
+:root {
+  --imp-v28-bar: #007FA6;
+  --imp-v28-icon: #EAF5FB;
+}
+.imp-v2-navigation {
+  isolation: isolate;
+}
+.imp-v2-bottom-bar {
+  height: calc(54px + env(safe-area-inset-bottom));
+  padding: 0 0 env(safe-area-inset-bottom);
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  background: var(--imp-v28-bar);
+  box-shadow: none;
+}
+/* Elevação mais discreta, contínua e proporcional à barra reduzida. */
+.imp-v2-bottom-bar::before {
+  width: 106px;
+  height: 25px;
+  top: -24px;
+  background: var(--imp-v28-bar);
+  clip-path: path("M0 25 C13 25 19 20 29 11 C38 3 45 0 53 0 C61 0 68 3 77 11 C87 20 93 25 106 25 Z");
+}
+.imp-v2-nav-item {
+  height: 51px;
+  min-height: 51px;
+  width: 100%;
+  color: var(--imp-v28-icon);
+  opacity: 1;
+  display: grid;
+  place-items: center;
+}
+/* O indicador ativo é um traço horizontal, nunca um ponto. */
+.imp-v2-nav-item.imp-v2-active::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 2px;
+  width: 19px;
+  height: 2px;
+  border-radius: 10px;
+  transform: translateX(-50%);
+  background: var(--imp-v28-icon);
+}
+.imp-v2-nav-item .imp-v2-icon.imp-v2-nav-mask {
+  display: block;
+  width: 33px;
+  height: 33px;
+  flex: none;
+  background: var(--imp-v28-icon);
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-position: center;
+  mask-position: center;
+  filter: none;
+}
+/* O dia fica leve e assume também a cor exata aprovada. */
+.imp-v2-calendar-day {
+  top: 50%;
+  background: var(--imp-v28-bar);
+  color: var(--imp-v28-icon);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1;
+  min-width: 18px;
+  height: 16px;
+}
+/* O botão permanece concêntrico ao arco; rotação apenas no sinal. */
+.imp-v2-fab {
+  width: 63px;
+  height: 63px;
+  top: -23px;
+  padding: 0;
+  background: transparent;
+  display: grid;
+  place-items: center;
+  transform: translateX(-50%);
+}
+.imp-v2-fab-inner {
+  width: 52px;
+  height: 52px;
+  margin: 0;
+  padding: 0;
+  border-radius: 50%;
+  background: #FFFFFF;
+  display: grid;
+  place-items: center;
+}
+.imp-v2-fab-symbol { width: 36px; height: 36px; }
+.imp-v2-fab-frame,
+.imp-v2-fab-plus { width: 100%; height: 100%; }
+.imp-v2-fab-frame { transform: none !important; }
+.imp-v2-fab-plus { transform-origin: 50% 50%; }
+.imp-v2-fab-open .imp-v2-fab-plus { transform: rotate(135deg); }
+/* Botões flutuantes permanecem acima da barra com espaço para o arco. */
+.imp-v2-shortcuts { bottom: calc(100% + 22px); }
+@media (max-width:359px) {
+  .imp-v2-nav-item .imp-v2-icon.imp-v2-nav-mask { width: 30px; height: 30px; }
+  .imp-v2-fab { width: 61px; height: 61px; }
+  .imp-v2-fab-inner { width: 50px; height: 50px; }
+  .imp-v2-fab-symbol { width: 34px; height: 34px; }
+}
+
+
+/* ==================================================================
+   V3.1 — SVG NATIVO: sem drop-shadow, sem feMorphology, sem borrado.
+   Ícones originais, viewBox ajustado e traço vetorial discreto.
+   ================================================================== */
+:root { --imp-nav-ink: #EAF5FB; --imp-nav-bar: #007FA6; }
+.imp-v2-navigation,
+.imp-v2-bottom-bar { background: var(--imp-nav-bar); }
+.imp-v2-bottom-bar {
+  display: grid;
+  grid-template-columns: repeat(5,minmax(0,1fr));
+  align-items: center;
+  height: calc(54px + env(safe-area-inset-bottom));
+  padding: 0 0 env(safe-area-inset-bottom);
+  background: var(--imp-nav-bar);
+}
+.imp-v2-bottom-bar > .imp-v2-nav-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+  width: 100%;
+  height: 54px;
+  min-height: 54px;
+  opacity: 1;
+  background: transparent;
+  color: var(--imp-nav-ink);
+}
+.imp-v2-nav-anchor {
+  display: grid;
+  place-items: center;
+  position: relative;
+  width: 40px;
+  height: 42px;
+  margin: 0 auto;
+  flex: 0 0 40px;
+}
+.imp-v2-bottom-bar .imp-v2-nav-anchor > .imp-v2-nav-mask {
+  display: block;
+  width: 33px;
+  height: 33px;
+  margin: 0;
+  flex: none;
+  background: var(--imp-nav-ink);
+  opacity: 1;
+  filter: none !important;
+  -webkit-filter: none !important;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-position: center center;
+  mask-position: center center;
+}
+/* Precisamente o mesmo centro dos ícones e do indicador ativo. */
+.imp-v2-bottom-bar > .imp-v2-nav-item.imp-v2-active::after { content: none !important; display: none !important; }
+.imp-v2-bottom-bar > .imp-v2-nav-item.imp-v2-active .imp-v2-nav-anchor::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  right: auto;
+  bottom: -4px;
+  width: 20px;
+  height: 2px;
+  border-radius: 99px;
+  background: var(--imp-nav-ink);
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+.imp-v2-bottom-bar .imp-v2-calendar .imp-v2-calendar-day {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%,-40%);
+  width: 21px;
+  min-width: 21px;
+  height: 19px;
+  padding: 0;
+  margin: 0;
+  background: var(--imp-nav-bar);
+  color: var(--imp-nav-ink);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.1;
+  text-align: center;
+  pointer-events: none;
+}
+.imp-v2-fab-inner { background: #EAF5FB !important; }
+.imp-v2-fab-frame,
+.imp-v2-fab-plus { filter: brightness(0) saturate(100%) invert(34%) sepia(92%) saturate(1450%) hue-rotate(158deg) brightness(90%); }
+.imp-v2-shortcuts { bottom: calc(100% + 22px); column-gap: clamp(72px,18vw,120px); }
+.imp-v2-shortcuts button {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 8px 10px;
+  background: #BDE3EE !important;
+  color: #00759C !important;
+  font-size: clamp(10px,2.65vw,13px);
+  font-weight: 700;
+  white-space: nowrap;
+}
+.imp-v2-shortcuts .imp-v2-shortcut-icon { display:block; width:19px; height:19px; min-width:19px; flex-shrink:0; }
+@media (max-width:359px) {
+ .imp-v2-bottom-bar .imp-v2-nav-anchor > .imp-v2-nav-mask { width: 31px; height: 31px; }
+ .imp-v2-shortcuts { column-gap:60px; padding-inline:8px; }
+ .imp-v2-shortcuts button { font-size:10px; gap:4px; padding-inline:6px; }
+ .imp-v2-shortcuts .imp-v2-shortcut-icon { width:16px; height:16px; min-width:16px; }
+}
+
+
+/* V3.3 — notificações abertas pelo sino no HEADER, não no rodapé.
+ * O conteúdo permanece o painel real que o app já utiliza.
+ */
+.imp-v2-header .imp-v2-bell-button { transform-origin: center; }
+.imp-v2-header .imp-v33-bell-shake,
+.imp-v2-header .imp-v33-bell-static { display: grid; place-items: center; }
+.imp-v2-header .imp-v33-bell-shake {
+  animation: imp-v33-notification-shake 660ms ease-in-out 1;
+  transform-origin: 50% 18%;
+}
+@keyframes imp-v33-notification-shake {
+  0%, 100% { transform: rotate(0deg); }
+  14% { transform: rotate(15deg); }
+  28% { transform: rotate(-13deg); }
+  42% { transform: rotate(10deg); }
+  56% { transform: rotate(-8deg); }
+  70% { transform: rotate(5deg); }
+  84% { transform: rotate(-3deg); }
+}
+/* Tornar acessível o painel legado e posicioná-lo sob o botão do sino. */
+body.imp-v2-bell-open #imp-team-v2-shell > main > div.fixed.inset-x-0.bottom-4 {
+  display: block !important;
+  z-index: 125 !important;
+  pointer-events: none;
+}
+body.imp-v2-bell-open #imp-team-v2-shell > main > div.fixed.inset-x-0.bottom-4 > div > div:last-child {
+  pointer-events: none;
+}
+body.imp-v2-bell-open .impertisi-notifications-panel {
+  position: fixed !important;
+  top: calc(env(safe-area-inset-top) + 62px) !important;
+  right: max(12px, calc((100vw - 760px) / 2 + 12px)) !important;
+  left: auto !important;
+  bottom: auto !important;
+  z-index: 135 !important;
+  max-width: calc(100vw - 24px) !important;
+  max-height: min(65dvh, 480px) !important;
+  overflow-y: auto !important;
+  pointer-events: auto !important;
+  animation: imp-v33-panel-show 210ms cubic-bezier(.2,.8,.2,1) both;
+  transform-origin: top right;
+}
+@keyframes imp-v33-panel-show {
+  from { opacity: 0; transform: translateY(-9px) scale(.975); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .imp-v2-header .imp-v33-bell-shake,
+  body.imp-v2-bell-open .impertisi-notifications-panel { animation: none !important; }
+}
+
+/* V3.4 — único cabeçalho de páginas internas. Não altera o header global. */
+.imp-v34-subpage-bar {
+  width: 100%;
+  height: 31px;
+  background: #007FA6;
+  color: #FFFFFF;
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr) 42px;
+  align-items: center;
+  position: relative;
+  z-index: 70;
+  padding: 0 max(4px, calc((100vw - 760px) / 2));
+}
+.imp-v34-page-title {
+  margin: 0;
+  font: 700 13px/1.1 var(--font-impertisi-montserrat), Montserrat, Arial, sans-serif;
+  text-align: center;
+  letter-spacing: .025em;
+  color: #FFF;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.imp-v34-edge-control, .imp-v34-edge-placeholder {
+  width: 42px;
+  height: 31px;
+  display: grid;
+  place-items: center;
+  background: transparent;
+  border: none;
+  padding: 0;
+}
+.imp-v34-edge-control img {
+  display: block;
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+}
+.imp-v34-edge-control:focus-visible {
+  outline: 2px solid #EAF5FB;
+  outline-offset: -2px;
+}
+#imp-team-v2-shell [data-imp-v34-old-heading="true"] {
+  display: none !important;
+}
+/* When the heading card is removed, do not preserve its original 16px top gap. */
+#imp-team-v2-shell [data-imp-v34-old-heading="true"] + * {
+  margin-top: 12px;
+}
+
+/* V3.5 — faixa única: ícones originais com peso e contraste consistentes. */
+.imp-v34-subpage-bar { min-height: 34px; height: 34px; }
+.imp-v34-edge-control, .imp-v34-edge-placeholder { height: 34px; }
+.imp-v34-edge-control img { width: 26px; height: 26px; object-fit: contain; }
+.imp-v34-edge-control { touch-action: manipulation; }
+/* Perfil redesenhado sem substituir dados nem permissões: hero compacto + grupos limpos. */
+#imp-team-v2-shell .imp-v35-profile-content { padding-top: 12px; }
+#imp-team-v2-shell .imp-v35-profile-content > section { border-radius: 18px; }
+#imp-team-v2-shell .imp-v35-profile-content > section:first-of-type {
+  background: linear-gradient(145deg, #eaf5fb 0%, #ffffff 92%);
+  border-color: #cfe8f3;
+  box-shadow: 0 8px 24px rgba(0,117,156,.055);
+}
+#imp-team-v2-shell .imp-v35-profile-content > section:first-of-type > div:first-child { height: 3px; }
+#imp-team-v2-shell .imp-v35-profile-content > section:first-of-type > div:nth-child(2) {
+  display: grid; grid-template-columns: 84px minmax(0, 1fr);
+  justify-items: start; align-items: center; text-align: left;
+  gap: 2px 15px; min-height: 120px; padding: 19px;
+}
+#imp-team-v2-shell .imp-v35-profile-content > section:first-of-type > div:nth-child(2) > div:first-child {
+  grid-row: 1 / 3; width: 80px; height: 80px; font-size: 24px;
+  box-shadow: none;
+}
+#imp-team-v2-shell .imp-v35-profile-content > section:first-of-type h2 {
+  margin: 0; font-size: clamp(15px,4vw,19px); line-height: 1.2; text-align: left;
+  overflow-wrap: anywhere;
+}
+#imp-team-v2-shell .imp-v35-profile-content > section:first-of-type > div:nth-child(2) > div:last-child {
+  margin: 3px 0 0; justify-self: start; font-size: 10px;
+}
+#imp-team-v2-shell .imp-v35-profile-content > section:not(:first-of-type) {
+  border-color: #e1edf4; box-shadow: none; padding: 16px;
+}
+#imp-team-v2-shell .imp-v35-profile-content > section:not(:first-of-type) h3 {
+  font-size: 13px; letter-spacing: -.01em; margin-bottom: 13px;
+}
+#imp-team-v2-shell .imp-v35-profile-content > section:not(:first-of-type) [class*="bg-[#F6FBFD]"] {
+  background: #ffffff; border-color: #e5eff4; border-radius: 12px;
+}
+/* Pull affordance only appears during a real pull gesture. */
+.imp-v35-pull-indicator { position: fixed; top: 85px; left: 50%; z-index: 500;
+  display: flex; align-items: center; gap: 8px; padding: 8px 12px;
+  background: #007fa6; color: #fff; border-radius: 99px; box-shadow: 0 4px 18px #123a4d33;
+  font: 600 11px/1.1 var(--font-impertisi-montserrat), Montserrat, Arial, sans-serif;
+  pointer-events: none;
+}
+.imp-v35-pull-indicator img { width: 17px; height: 17px; }
+@media (max-width: 350px) {
+  #imp-team-v2-shell .imp-v35-profile-content > section:first-of-type > div:nth-child(2) {
+    grid-template-columns: 70px minmax(0, 1fr); padding: 14px; column-gap: 10px;
+  }
+  #imp-team-v2-shell .imp-v35-profile-content > section:first-of-type > div:nth-child(2) > div:first-child { width: 66px; height: 66px; }
+}
+
+/* V3.6 — cabeçalho global SOMENTE no Início.
+   Nas páginas internas aparece apenas a faixa azul de título.
+   Não altera os caminhos dos SVGs originais nem os dados das páginas. */
+.imp-v34-subpage-bar {
+  position: sticky;
+  top: 0;
+  z-index: 76;
+}
+/* Controles da faixa ligeiramente menores, preservando os vetores reforçados. */
+.imp-v34-edge-control img {
+  width: 21px;
+  height: 21px;
+}
+/* Redução equilibrada dos quatro ícones laterais sem modificar seus traços. */
+.imp-v2-bottom-bar .imp-v2-nav-anchor > .imp-v2-nav-mask {
+  width: 28px;
+  height: 28px;
+}
+.imp-v2-bottom-bar .imp-v2-nav-anchor {
+  width: 40px;
+  height: 42px;
+}
+/* O indicador da página ativa mantém exatamente o centro do ícone. */
+.imp-v2-bottom-bar > .imp-v2-nav-item.imp-v2-active .imp-v2-nav-anchor::after {
+  left: 50%;
+  transform: translateX(-50%);
+}
+@media (max-width: 359px) {
+  .imp-v2-bottom-bar .imp-v2-nav-anchor > .imp-v2-nav-mask {
+    width: 27px;
+    height: 27px;
+  }
+  .imp-v34-edge-control img { width: 20px; height: 20px; }
+}
+
+/* V3.7 — calendário sem números fixos no SVG, só o número atualizado pelo React. */
+.imp-v2-bottom-bar .imp-v2-calendar .imp-v2-calendar-day {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  top: 52%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 18px;
+  min-width: 18px;
+  height: 17px;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1;
+  background: #007FA6;
+  color: #EAF5FB;
+}
+/* Os dois controles usam vetores reforçados e ficam totalmente visíveis. */
+.imp-v34-edge-control img {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+}
+.imp-v37-refreshing img { animation: impV37Refreshing 650ms ease-in-out; }
+@keyframes impV37Refreshing { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .imp-v37-refreshing img { animation: none; }
+}
+
+/* V4.6: geometria vetorial original, sem filtros de espessura, blur ou drop-shadow. */
+.imp-v2-nav-anchor .imp-v2-icon { object-fit: contain; filter: none !important; }
+.imp-v2-shortcut-icon { display: block; width: 19px; height: 19px; object-fit: contain; filter: none !important; flex-shrink:0; }
+.imp-v2-calendar .imp-v2-calendar-day { background: #00759C; color:#EAF5FB; position:absolute; z-index:2; line-height:1; padding:2px 1px; font-weight:400; }
+
+/* V4.8: as cores fazem parte dos arquivos SVG, sem filtros que distorcem a cor. */
+.imp-v2-header .imp-v2-header-action .imp-v2-icon,
+.imp-v2-nav-anchor .imp-v2-icon,
+.imp-v2-shortcut-icon,
+.imp-v2-fab-frame,
+.imp-v2-fab-plus,
+.imp-v34-edge-control img { filter: none !important; -webkit-filter: none !important; }
+.imp-v2-bottom-bar { background-color: #00759C !important; }
+.imp-v2-shortcuts button { background-color: #BDE3EE !important; color: #00759C !important; }
+.imp-v2-calendar .imp-v2-calendar-day { background: #00759C; color: #EAF5FB; }
+
+/* V4.9 — Os simbolos originais da faixa interna sao brancos.
+   A troca foi feita nos dois SVGs especificos da faixa; nao usamos filtros CSS. */
+.imp-v34-subpage-bar .imp-v34-edge-control img {
+  filter:none !important;
+  -webkit-filter:none !important;
+}
+
+/* V5.4 — filtro no cabeçalho compartilhado, apenas onde necessário. */
+.imp-v34-subpage-bar.imp-v54-extract-header {
+  grid-template-columns: 82px minmax(0,1fr) 82px;
+  padding-left: 0;
+  padding-right: 0;
+}
+.imp-v54-extract-header > .imp-v34-edge-control:first-child { justify-self:start; }
+.imp-v54-extract-header .imp-v34-page-title { font-size:12px; }
+.imp-v54-header-actions { display:flex;justify-content:flex-end;align-items:center;width:82px;height:100%; }
+.imp-v54-header-actions .imp-v34-edge-control { width:40px; height:34px; flex:0 0 40px; }
+.imp-v54-header-actions .imp-v34-edge-control img { width:22px; height:22px; object-fit:contain; filter:none !important; }
+.imp-v54-header-filter.imp-v54-filter-active { background:rgba(255,255,255,.15); border-radius:6px; }
+@media(max-width:350px){
+  .imp-v34-subpage-bar.imp-v54-extract-header { grid-template-columns:76px minmax(0,1fr) 76px; }
+  .imp-v54-header-actions { width:76px; }
+  .imp-v54-header-actions .imp-v34-edge-control { width:37px;flex-basis:37px; }
+  .imp-v54-extract-header .imp-v34-page-title { font-size:11px; }
+}
+
+/* V5.5: filtro suspenso no header, sem alterar o fluxo do Extrato. */
+.imp-v54-header-actions {position:relative;}
+.imp-v55-filter-popover {
+  position:absolute; right:2px; top:calc(100% + 9px); width:min(235px,calc(100vw - 32px));
+  z-index:150; background:#FFFFFF; color:#153D51;
+  padding:9px; border:1px solid #DCE9F2; border-radius:15px;
+  box-shadow:0 12px 35px rgba(0,56,79,.19); display:flex; flex-direction:column;
+  animation:imp-v55-menu-in .16s ease-out;
+}
+.imp-v55-filter-popover::before {content:"";position:absolute;right:11px;top:-5px;width:9px;height:9px;background:#fff;border-left:1px solid #DCE9F2;border-top:1px solid #DCE9F2;transform:rotate(45deg);}
+.imp-v55-filter-title {font-size:10px;color:#7C9AA8;font-weight:750;padding:6px 9px 8px;}
+.imp-v55-filter-option {display:flex;align-items:center;justify-content:space-between;width:100%;min-height:39px;padding:9px 11px;border:0;border-radius:9px;background:transparent;color:#194156;font-size:11px;font-weight:650;text-align:left;}
+.imp-v55-filter-option+.imp-v55-filter-option {margin-top:2px;}
+.imp-v55-filter-option.selected {color:#00759C;background:#EAF5FB;font-weight:800;}
+.imp-v55-filter-option-arrow {font-size:15px;color:#00759C;}
+@keyframes imp-v55-menu-in {from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.imp-v55-filter-popover{animation:none;}}
+
+
+/* V5.7: Operacional integrado. Sem recriar lógica das OS nem Simulações. */
+.imp-v34-subpage-bar:has(.imp-v57-header-actions){grid-template-columns:82px minmax(0,1fr) 82px;}
+.imp-v57-header-actions{position:relative;}
+.imp-v57-operational-anchor{display:block;width:100%;}
+.imp-v57-tabs{display:grid;grid-template-columns:1fr 1fr;margin:3px 0 15px;border-radius:15px 15px 0 0;background:#00759C;overflow:hidden;min-height:50px;}
+.imp-v57-tabs button{border:0;background:transparent;color:#d3edf6;font:700 12px/1.25 var(--font-impertisi-montserrat),Montserrat,Arial,sans-serif;position:relative;min-width:0;padding:13px 8px;cursor:pointer;}
+.imp-v57-tabs button.active{color:#fff;}
+.imp-v57-tabs button.active:after{content:"";position:absolute;left:20%;right:20%;bottom:6px;height:2px;border-radius:5px;background:#fff;}
+.imp-v57-tabs button:focus-visible{outline:2px solid #fff;outline-offset:-4px;}
+#imp-team-v2-shell [data-imp-v57-operational-host] article[hidden]{display:none!important;}
+#imp-team-v2-shell [data-imp-v57-operational-host] > .imp-v57-operational-anchor + [data-imp-v34-old-heading="true"]{display:none!important;}
+@media(max-width:350px){.imp-v34-subpage-bar:has(.imp-v57-header-actions){grid-template-columns:76px minmax(0,1fr) 76px;}.imp-v57-tabs button{font-size:11px;}}
+
+
+/* V5.8 — Submenu operacional acoplado ao header (efeito de descer da faixa).
+   Ocupa a largura inteira do aplicativo e não herda as margens do conteúdo. */
+.imp-v58-header-submenu {
+  position: sticky;
+  top: 34px; /* altura do header interno já aprovado */
+  z-index: 75;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #8CC8D5;
+  border: 0;
+  border-radius: 0 0 12px 12px;
+  box-shadow: 0 4px 10px rgba(0,85,120,.09);
+  transform-origin: top center;
+  animation: imp-v58-dropdown .28s cubic-bezier(.2,.83,.26,1) both;
+}
+.imp-v58-header-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  width: 100%;
+  margin: 0;
+  padding: 0 10px;
+  min-height: 39px;
+}
+.imp-v58-header-tabs button {
+  position: relative;
+  min-width: 0;
+  min-height: 39px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #16516C;
+  font: 700 11px/1.2 var(--font-impertisi-montserrat),Montserrat,Arial,sans-serif;
+  text-align: center;
+  cursor: pointer;
+  padding: 9px 6px 11px;
+  transition: background .18s ease, color .18s ease;
+}
+.imp-v58-header-tabs button.active { color: #FFFFFF; background: rgba(0,117,156,.16); }
+.imp-v58-header-tabs button.active::after {
+  content: "";
+  position: absolute;
+  left: 23%; right: 23%; bottom: 5px;
+  height: 2px; background: #FFFFFF; border-radius: 4px;
+}
+.imp-v58-header-tabs button:focus-visible { outline: 2px solid #FFFFFF; outline-offset: -3px; }
+@keyframes imp-v58-dropdown {
+  from { opacity: .48; clip-path: inset(0 0 100% 0); transform: translateY(-7px); }
+  to { opacity: 1; clip-path: inset(0 0 0 0); transform: translateY(0); }
+}
+/* Elimina padding vertical excedente herdado de seções antigas. */
+#imp-team-v2-shell [data-imp-v57-operational-host] { padding-top: 12px !important; }
+#imp-team-v2-shell [data-imp-v57-operational-host] > .imp-v57-operational-anchor { display: none; }
+@media (prefers-reduced-motion: reduce) { .imp-v58-header-submenu { animation: none; } }
+@media (max-width: 355px) { .imp-v58-header-tabs button { font-size: 10px; } }
+
+
+/* V5.9 — Extensão do cabeçalho com margens laterais e sem aba escurecida. */
+.imp-v58-header-submenu {
+  width: calc(100% - 34px);
+  margin: -1px auto 0;
+  top: 33px;
+  border-radius: 0 0 13px 13px;
+  background: #8CC8D5;
+  box-shadow: 0 5px 11px rgba(0,85,120,.12);
+  overflow: hidden;
+}
+.imp-v58-header-tabs {padding: 0 6px; min-height: 39px;}
+.imp-v58-header-tabs button,
+.imp-v58-header-tabs button.active {
+  color: #115876;
+  background: transparent !important;
+  text-transform: none;
+  transition: none;
+}
+.imp-v58-header-tabs button.active::after {
+  background: #FFFFFF;left:19%;right:19%;bottom:5px;height:2px;
+}
+
+/* V7.28 — réplica das medidas e cores de .imp-v66-review > section.grid.grid-cols-3.
+   Referência: Revisão do orçamento — mesmo contorno, radius, divisões e tipografia.
+   Mantém apenas três status e a seleção clicável. */
+#imp-team-v2-shell [data-imp-v57-operational-host] .impertisi-os-filters {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 0 !important;
+  margin: 16px 0 2px !important;
+  padding: 0 !important;
+  min-height: 60px !important;
+  border: 1px solid #E3EBEF !important;
+  border-radius: 14px !important;
+  background: #FFFFFF !important;
+  box-shadow: none !important;
+  overflow: hidden !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host] .impertisi-os-filters button,
+#imp-team-v2-shell [data-imp-v57-operational-host] .impertisi-os-filters button[aria-pressed="true"] {
+  display: flex !important;
+  flex-direction: column-reverse !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 5px !important;
+  min-width: 0 !important;
+  min-height: 60px !important;
+  margin: 0 !important;
+  padding: 10px 5px !important;
+  background: #FFFFFF !important;
+  border: none !important;
+  border-right: 1px solid #E9EFF2 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  text-align: center !important;
+  line-height: 1.2 !important;
+  cursor: pointer;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host] .impertisi-os-filters button:nth-child(3) {
+  border-right: none !important;
+}
+/* A quarta opção continua disponível internamente ao histórico, mas nunca na régua. */
+#imp-team-v2-shell [data-imp-v57-operational-host] .impertisi-os-filters button:nth-child(n+4) {
+  display: none !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host] .impertisi-os-filters button span:first-child {
+  font-size: 9px !important;
+  font-weight: 400 !important;
+  line-height: 1.45 !important;
+  color: #8A9DAB !important;
+  letter-spacing: normal !important;
+  white-space: normal !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host] .impertisi-os-filters button span:last-child {
+  display: block !important;
+  min-width: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: #214F66 !important;
+  font-size: 12px !important;
+  font-weight: 800 !important;
+  line-height: 1.45 !important;
+  font-variant-numeric: tabular-nums !important;
+}
+/* V7.29: seleção desenhada por sombra interna, sem acrescentar borda nem
+   margens negativas. Preserva as larguras e as linhas divisórias da régua. */
+#imp-team-v2-shell [data-imp-v57-operational-host] .impertisi-os-filters button[aria-pressed="true"] {
+  margin: 0 !important;
+  border: 0 !important;
+  border-right: 1px solid #E9EFF2 !important;
+  border-radius: 13px !important;
+  background: #FFFFFF !important;
+  box-shadow: inset 0 0 0 1px #E3EBEF !important;
+  position: relative !important;
+  z-index: 1 !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host] .impertisi-os-filters button:nth-child(3)[aria-pressed="true"] {
+  border-right: 0 !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host] .impertisi-os-filters button:focus-visible {
+  outline: 2px solid #00759C !important;
+  outline-offset: -3px !important;
+}
+.imp-v57-history-control { color: #FFFFFF !important; }
+.imp-v57-history-control .imp-v57-history-icon {
+  display: block;
+  width: 21px;
+  height: 21px;
+  object-fit: contain;
+}
+.imp-v57-history-control-active { background: rgba(255,255,255,0.12) !important; }
+
+/* V6.3: orçamento aberto dentro da mesma tela do Equipe (sem redirect). */
+.imp-v63-quote-screen {
+  position: fixed; inset: 0; z-index: 2147482600;
+  display: flex; flex-direction: column;
+  background: #f9fcfe; color: #183e53;
+  font-family: var(--font-impertisi-montserrat), Montserrat, sans-serif;
+  animation: imp-v63-enter .22s ease-out both;
+}
+.imp-v63-quote-header {
+  position: relative; z-index: 2; flex: 0 0 auto;
+  min-height: calc(54px + env(safe-area-inset-top, 0px));
+  padding: env(safe-area-inset-top, 0px) 14px 0;
+  display: grid; grid-template-columns: 48px 1fr 48px; align-items: center;
+  background: #00759c; color: white;
+  box-shadow: 0 3px 10px rgba(0, 63, 99, .13);
+}
+.imp-v63-quote-header h2 { margin: 0; } /* Tipografia herdada de .imp-v34-page-title, igual às outras subpáginas. */
+.imp-v63-quote-back { width: 42px; height: 48px; padding:12px; border:0; border-radius:10px; background:transparent; cursor:pointer; }
+.imp-v63-quote-back img { width:21px; height:21px; display:block; }
+.imp-v63-quote-main { flex: 1 1 auto; min-height:0; overflow-y:auto; overscroll-behavior:contain; -webkit-overflow-scrolling:touch; }
+.imp-v63-quote-main > * { min-height:100%; }
+.imp-v63-quote-screen button:focus-visible { outline: 2px solid #a5eaff; outline-offset: 2px; }
+@keyframes imp-v63-enter { from{opacity:.65;transform:translateY(14px)}to{opacity:1;transform:translateY(0)} }
+@media(prefers-reduced-motion:reduce){.imp-v63-quote-screen{animation:none}}
+
+/* V6.5: interface profissional de orçamento dentro do Equipe */
+.imp-v65-person-subnav {width:calc(100% - 30px);margin:0 auto;flex:0 0 auto;display:grid;grid-template-columns:1fr 1fr;background:#8CC8D5;border-radius:0 0 13px 13px;min-height:39px;box-shadow:0 4px 12px rgba(0,80,113,.09);}
+.imp-v65-person-subnav button {border:0;background:transparent;color:#125A75;font-size:11px;font-weight:650;position:relative;min-height:39px;font-family:inherit;}
+.imp-v65-person-subnav i {position:absolute;bottom:4px;left:23%;right:23%;height:2px;background:transparent;border-radius:3px;}
+.imp-v65-person-subnav i.is-current {background:#FFFFFF;}
+.imp-v65-cart-button{position:relative;width:43px;height:47px;padding:8px 9px;border:0;background:transparent;display:flex;align-items:center;justify-content:center;}
+.imp-v65-cart-button img {width:25px;height:25px;object-fit:contain;filter:brightness(0) invert(1);}
+.imp-v65-cart-button span {position:absolute;top:2px;right:0;min-width:17px;height:17px;padding:1px 4px;border-radius:12px;background:#fff;color:#00759C;font-size:10px;font-weight:800;text-align:center;}
+.imp-v65-cart-pulse img {animation:imp-v65-pulse .55s ease;}
+@keyframes imp-v65-pulse {0%,100%{transform:scale(1)}40%{transform:scale(1.24)}}
+.imp-v63-quote-main .imp-v65-embedded {background:#fff;min-height:100%;}
+.imp-v63-quote-main .imp-v65-embedded > div:first-child {box-shadow:none;}
+.imp-v65-embedded > div > div > div > .mb-5.flex.rounded-\[20px\] {display:none !important;}
+.imp-v65-embedded a[href*="wa.me/"] {display:none;}
+.imp-v65-client-section {padding:12px 16px 30px;border-top:1px solid #e6edf1;background:#fff;display:grid;gap:13px;}
+.imp-v65-client-section h2{font-size:14px;font-weight:800;color:#183e53;margin:0;}
+.imp-v65-help{color:#718695;font-size:11px;line-height:1.6;}
+.imp-v65-client-section label {display:flex;flex-direction:column;gap:7px;font-size:11px;font-weight:650;color:#496476;}
+.imp-v65-client-section input {height:45px;border:1px solid #dce8ed;border-radius:11px;padding:0 12px;font-size:12px;background:white;color:#21495e;outline-color:#00759c;}
+.imp-v65-client-results {display:grid;max-height:185px;overflow:auto;gap:4px;border:1px solid #dce8ed;border-radius:12px;background:white;padding:5px;}
+.imp-v65-client-results button {display:flex;flex-direction:column;gap:4px;text-align:left;border:0;border-radius:9px;background:#f5f9fb;padding:10px;}
+.imp-v65-client-results strong {font-size:11px;color:#28526a;}
+.imp-v65-client-results small {font-size:10px;color:#7b929f;}
+.imp-v65-error {font-size:11px;color:#a93636;}
+.imp-v65-next {border:0;background:#00759c;border-radius:12px;color:white;min-height:47px;font-size:12px;font-weight:700;}
+.imp-v65-next:disabled{background:#d5e0e5;cursor:not-allowed;}
+.imp-v65-cart-fly{position:fixed;right:16px;top:82px;z-index:9999;pointer-events:none;display:flex;gap:6px;align-items:center;border-radius:28px;background:#e9f7fb;border:1px solid #c6e8f3;box-shadow:0 5px 18px rgba(0,100,142,.1);padding:7px 11px;color:#00759c;animation:imp-v65-fly .65s ease-in forwards;}
+.imp-v65-cart-fly span{font-size:18px;font-weight:800;}.imp-v65-cart-fly small{font-size:10px;white-space:nowrap;}
+@keyframes imp-v65-fly{0%{opacity:0;transform:translate(-90px,135px) scale(1.3)}35%{opacity:1}100%{opacity:0;transform:translate(0,0) scale(.55)}}
+@media(prefers-reduced-motion:reduce){.imp-v65-cart-fly,.imp-v65-cart-pulse img{animation:none}}
+
+.imp-v65-segment{display:flex;align-items:center;gap:10px;margin:12px 16px 3px;padding:10px 11px;background:#f5f9fb;border:1px solid #e2edf2;border-radius:12px;}
+.imp-v65-segment label{flex-shrink:0;color:#5c7785;font-size:10px;font-weight:700;}
+.imp-v65-segment select{min-width:0;width:100%;border:0;outline:0;background:transparent;color:#125a78;font-size:11px;font-family:inherit;font-weight:650;}
+
+
+/* V6.6 — carrinho suspenso, rodapé visível e interface comercial minimalista */
+.imp-v63-quote-screen { bottom:calc(68px + env(safe-area-inset-bottom,0px)); }
+.imp-v65-cart-button span { background:#FF761D; color:#FFFFFF; }
+.imp-v66-client-section { background:#FFFFFF; padding:20px 16px 28px; display:grid; gap:15px; border-top:1px solid #E8EEF2; }
+.imp-v66-section-heading {color:#587992; font-size:10px; font-weight:800; letter-spacing:.1em; text-transform:uppercase; }
+.imp-v66-client-actions {display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.imp-v66-client-actions button {min-height:78px;padding:12px 7px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;border:1px solid #DCE7ED;border-radius:13px;background:#FFF;color:#315E75;font-family:inherit;font-size:11px;font-weight:650;}
+.imp-v66-client-actions svg {width:23px;height:23px;color:#00759C;}
+.imp-v66-client-fields {display:grid;gap:12px;}
+.imp-v66-client-fields label,.imp-v66-modal label {display:grid;gap:7px;font-size:11px;font-weight:650;color:#496476;}
+.imp-v66-client-fields input,.imp-v66-modal input {width:100%;height:46px;border:1px solid #DCE7ED;border-radius:12px;background:#FFF;padding:0 12px;color:#1E4459;font-size:12px;outline-color:#00759C;}
+.imp-v66-linked {display:grid;gap:5px;border:1px solid #DCE7ED;border-radius:12px;background:#F8FAFB;padding:12px;}
+.imp-v66-linked span{font-size:9px;text-transform:uppercase;letter-spacing:.08em;color:#7A96A5;}
+.imp-v66-linked strong{color:#183E53;font-size:12px;}
+.imp-v66-linked small{font-size:11px;color:#7890A0;}
+.imp-v66-linked button{justify-self:start;background:transparent;border:0;padding:3px 0;color:#00759C;font-size:11px;font-weight:750;}
+.imp-v66-modal-backdrop,.imp-v66-cart-overlay{position:fixed;inset:0;z-index:1000;background:rgba(6,35,53,.26);display:flex;align-items:center;justify-content:center;padding:18px;}
+.imp-v66-modal {width:min(100%,400px);max-height:75dvh;overflow:auto;background:#FFF;border-radius:19px;padding:17px;box-shadow:0 18px 54px rgba(12,49,69,.2);display:grid;gap:14px;}
+.imp-v66-modal-header{display:flex;align-items:center;justify-content:space-between;gap:12px;}
+.imp-v66-modal-header strong{color:#1A4258;font-size:13px;}
+.imp-v66-modal-header small{font-size:11px;color:#7894A5;font-weight:500;}
+.imp-v66-modal-header button{width:30px;height:30px;display:flex;align-items:center;justify-content:center;flex:0 0 30px;padding:0;border:0;background:#F2F6F8;border-radius:10px;color:#597585;line-height:1;cursor:pointer;}
+.imp-v66-modal-header button svg{display:block;width:15px;height:15px;flex:none;}
+.imp-v66-cart-overlay{background:rgba(6,35,53,.12);align-items:flex-start;justify-content:flex-end;padding:64px 13px 10px;}
+.imp-v66-cart-popover{width:min(100%,350px);max-height:70dvh;overflow-y:auto;background:#FFF;border-radius:17px;box-shadow:0 10px 35px rgba(13,53,75,.2);border:1px solid #D9E7EF;padding:16px;display:grid;gap:13px;}
+.imp-v66-cart-list{display:grid;gap:9px;max-height:35dvh;overflow:auto;}
+.imp-v66-cart-list article {display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:1px solid #EEF2F4;padding:7px 0 12px;}
+.imp-v66-cart-list article div{display:grid;gap:3px;}
+.imp-v66-cart-list article strong{font-size:11px;color:#284E62;}
+.imp-v66-cart-list article small{font-size:10px;color:#8498A4;}
+.imp-v66-cart-list article button,.imp-v66-cart-more{border:0;background:transparent;color:#00759C;font-size:10px;font-weight:700;padding:7px;}
+.imp-v66-review{background:#FFF;}
+.imp-v66-review > div:first-child h2{font-size:15px;color:#1B4357;}
+.imp-v66-review > div:first-child > p{display:none;}
+.imp-v66-review > section{border:1px solid #E3EBEF !important;border-radius:14px !important;box-shadow:none !important;background:#FFF !important;padding:13px !important;}
+.imp-v66-review > section.grid.grid-cols-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;padding:0 !important;overflow:hidden;}
+.imp-v66-review > section.grid.grid-cols-3 > article{min-height:60px !important;background:#FFF !important;padding:10px 5px !important;border-right:1px solid #E9EFF2;text-align:center;}
+.imp-v66-review > section.grid.grid-cols-3 > article:last-child{border-right:0;}
+.imp-v66-review > section.grid.grid-cols-3 > article > span{display:none;}
+.imp-v66-review > section.grid.grid-cols-3 > article > p:nth-of-type(1){margin:0;color:#214F66 !important;font-size:12px !important;}
+.imp-v66-review > section.grid.grid-cols-3 > article > p:nth-of-type(2){color:#8A9DAB !important;font-size:9px !important;}
+.imp-v66-review section h3{font-size:12px !important;color:#244B60 !important;}
+.imp-v66-review section p{line-height:1.45;}
+.imp-v66-review section button{box-shadow:none !important;}
+.imp-v66-review section .bg-\[\#EAF8F4\],.imp-v66-review section .bg-\[\#FFF0EA\],.imp-v66-review section .bg-\[\#EAF5FB\]{background:#F7F9FA !important;}
+
+/* V6.7 — Fluxo profissional consolidado */
+.imp-v63-quote-main{scroll-padding-bottom:115px;}
+.imp-v63-quote-main .imp-v65-embedded{padding-bottom:max(115px,env(safe-area-inset-bottom));}
+.imp-v66-client-actions img{width:29px;height:29px;object-fit:contain;}
+.imp-v66-cart-popover{max-height:min(76dvh,620px);overflow:hidden;display:flex;flex-direction:column;padding:17px;gap:14px;}
+.imp-v66-cart-list{display:flex;flex-direction:column;flex:none;height:min(39dvh,300px);min-height:min(39dvh,300px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;gap:0;}
+.imp-v66-cart-list article{display:flex;align-items:center;gap:12px;min-height:74px;padding:10px 2px;}
+.imp-v66-cart-list article .imp-v67-cart-icon{display:flex;width:38px;height:38px;flex-shrink:0;align-items:center;justify-content:center;border:1px solid #E0EDF4;border-radius:10px;}
+.imp-v66-cart-list article .imp-v67-cart-description{flex:1;min-width:0;}
+.imp-v66-cart-list article .imp-v67-trash{border:0;background:transparent;color:#00759C;display:grid;place-items:center;width:34px;height:34px;flex-shrink:0;}
+.imp-v67-trash svg{width:19px;height:19px;}
+.imp-v67-accordion{box-shadow:none!important;}
+.imp-v67-accordion-top{display:flex;align-items:center;gap:6px;}
+.imp-v67-accordion-title{flex:1;display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:5px;padding:3px 0;border:0;background:transparent;min-width:0;}
+.imp-v67-accordion-title strong{font-size:12px;color:#244B60;}
+.imp-v67-accordion-title small{font-size:10px;font-weight:450;color:#8A9DAB;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%;}
+.imp-v67-pencil,.imp-v67-chevron{flex-shrink:0;width:30px;height:34px;border:0;background:transparent;display:grid;place-items:center;color:#678394;font-size:19px;}
+.imp-v67-pencil img{width:25px;height:25px;object-fit:contain;}
+.imp-v67-accordion-content{display:grid;gap:8px;margin-top:12px;padding-top:11px;border-top:1px solid #EBF0F3;}
+.imp-v67-review-line{display:flex;align-items:center;gap:9px;padding:11px;border-radius:11px;background:#F6F8F9;min-width:0;}
+.imp-v67-quantity{background:white;border-radius:8px;padding:8px;color:#00759C;font-size:10px;font-weight:800;}
+.imp-v67-review-line>div{display:grid;gap:4px;flex:1;min-width:0;}
+.imp-v67-review-line strong{font-size:11px;color:#294C60;}
+.imp-v67-review-line small{font-size:10px;color:#90A1AD;}
+.imp-v67-review-line b{font-size:10px;white-space:nowrap;color:#315873;}
+.imp-v67-location-details{display:flex;flex-direction:column;gap:5px;border-top:1px solid #EBF0F3;padding-top:12px;margin-top:9px;font-size:11px;color:#254B5D;}
+.imp-v67-location-details small{font-size:10px;color:#92A5B1;}
+.imp-v67-adjustments{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.imp-v67-adjustment-button{min-height:89px;background:white;border:1px solid #E1EBF0;border-radius:14px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:6px;padding:10px;color:#24516C;font-size:11px;}
+.imp-v67-adjustment-button img{width:30px;height:30px;object-fit:contain;}
+.imp-v67-adjustment-button small{font-size:10px;color:#7293A3;}
+.imp-v67-modal-backdrop{position:fixed;inset:0;z-index:1500;background:rgba(7,38,57,.29);display:flex;justify-content:center;align-items:center;padding:16px;}
+.imp-v67-adjustment-modal{width:min(100%,380px);max-height:80dvh;overflow-y:auto;display:grid;gap:15px;background:white;border-radius:18px;border:1px solid #DDE9EE;padding:17px;box-shadow:0 18px 50px rgba(0,40,67,.18);}
+.imp-v67-modal-heading{display:flex;align-items:center;justify-content:space-between;}
+.imp-v67-modal-heading strong{font-size:14px;color:#184B68;}
+.imp-v67-modal-heading button{border:0;background:#F3F6F8;border-radius:9px;width:32px;height:32px;font-size:21px;color:#7591A1;}
+.imp-v67-adjustment-modal>p{font-size:10px;color:#8197A6;margin:0;}
+.imp-v67-adjustment-options{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;}
+.imp-v67-adjustment-options button{border:1px solid #DDE9EE;border-radius:9px;background:#fff;padding:10px 4px;font-size:10px;color:#617C8B;}
+.imp-v67-adjustment-options button.selected{border-color:#7EC4DB;background:#F0F9FC;color:#00759C;font-weight:700;}
+.imp-v67-adjustment-entry,.imp-v67-authorization label{display:grid;gap:7px;color:#527587;font-size:11px;font-weight:600;}
+.imp-v67-adjustment-entry input,.imp-v67-authorization input,.imp-v67-authorization select{width:100%;height:44px;border:1px solid #DCE7EC;border-radius:10px;padding:0 11px;background:white;outline-color:#00759C;color:#274F64;}
+.imp-v67-authorization{display:grid;gap:12px;padding:12px;border-radius:12px;background:#F8FAFC;}
+.imp-v67-authorization>strong{font-size:11px;color:#1C506C;}
+.imp-v67-modal-apply{height:44px;border-radius:11px;background:#00759C;color:white;font-size:12px;font-weight:750;border:0;}
+.imp-v67-modal-apply:disabled{background:#D3DFE4;}
+.imp-v67-payment{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px;}
+.imp-v67-payment>div,.imp-v67-payment label{display:grid;gap:5px;min-width:0;font-size:10px;color:#79929E;}
+.imp-v67-payment>div strong{font-size:12px;color:#28546D;}
+.imp-v67-payment select,.imp-v67-payment input{height:36px;min-height:36px;box-sizing:border-box;border:1px solid #DFE9EE;border-radius:10px;background:#F9FBFC;padding:0 10px;color:#23506B;font-size:13px;width:100%;font-family:inherit;}
+.imp-v67-payment select{appearance:auto;line-height:normal;}
+.imp-v67-payment .imp-v67-payment-mode,.imp-v67-payment .imp-v67-card-rate{gap:5px;}
+.imp-v67-payment .imp-v67-payment-mode,.imp-v67-payment .imp-v67-card-rate,.imp-v67-payment .imp-v67-payment-result{grid-column:span 2;}
+.imp-v67-payment .imp-v67-card-rate small{font-size:10px;line-height:1.5;color:#8094A2;}
+.imp-v67-payment .imp-v67-payment-result{display:flex;align-items:center;justify-content:space-between;gap:9px;border-top:1px solid #EBF0F3;padding-top:11px;flex-wrap:wrap;}
+.imp-v67-payment .imp-v67-payment-result span,.imp-v67-payment .imp-v67-payment-result strong{font-size:11px;color:#24516D;}
+
+
+/* V6.8 — o orçamento pertence ao Equipe e convive com o rodapé FUNCIONAL. */
+body.imp-v68-quote-active .imp-v2-navigation {
+  z-index: 2147482800 !important;
+  pointer-events: auto;
+}
+body.imp-v68-quote-active .imp-v2-bottom-bar,
+body.imp-v68-quote-active .imp-v2-fab { pointer-events:auto; }
+body.imp-v68-quote-active .imp-v2-shortcuts { display:none !important; }
+/* Ao manter a tela em altura total, o centro elevado do rodapé não corta os produtos. */
+.imp-v63-quote-screen { bottom:0 !important; height:100dvh; max-height:100dvh; overflow:hidden; }
+.imp-v63-quote-main {
+  min-height:0;
+  flex:1 1 0%;
+  overflow-y:auto !important;
+  overflow-x:hidden;
+  scroll-padding-bottom:140px;
+  overscroll-behavior:contain;
+  -webkit-overflow-scrolling:touch;
+}
+.imp-v63-quote-main .imp-v65-embedded {
+  min-height:0 !important;
+  padding-bottom:0 !important;
+}
+.imp-v68-scroll-clearance {display:block;width:100%;height:calc(150px + env(safe-area-inset-bottom,0px));flex-shrink:0;pointer-events:none;}
+/* A confirmação fica acima da barra e não desmonta o orçamento em progresso. */
+.imp-v68-confirm-backdrop{position:fixed;inset:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;background:rgba(11,34,46,.46);padding:18px;backdrop-filter:blur(2px);}
+.imp-v68-confirm-dialog{background:#fff;width:min(100%,365px);padding:24px 20px 19px;border-radius:19px;box-shadow:0 20px 65px rgba(7,37,55,.25);display:flex;flex-direction:column;gap:12px;font-family:var(--font-impertisi-montserrat),Montserrat,sans-serif;color:#20485D;text-align:center;}
+.imp-v68-confirm-symbol{color:#00759C;background:#EAF6FA;border-radius:50%;height:44px;width:44px;margin:0 auto 3px;display:grid;place-items:center;}
+.imp-v68-confirm-dialog h2{margin:0;font-size:15px;font-weight:800;color:#183F56;}
+.imp-v68-confirm-dialog p{margin:0 0 6px;font-size:11px;line-height:1.7;color:#718C9B;}
+.imp-v68-confirm-dialog button{min-height:45px;border-radius:11px;border:0;font:700 11px var(--font-impertisi-montserrat),Montserrat,sans-serif;cursor:pointer;}
+.imp-v68-confirm-stay{background:#00759C;color:#fff;}
+.imp-v68-confirm-leave{background:#F1F5F7;color:#527084;}
+
+/* V6.9 — acórdions: lápis discreto, único controle à direita */
+.imp-v67-accordion-top .imp-v67-pencil{width:28px;height:30px;margin-left:auto;}
+.imp-v67-accordion-top .imp-v67-pencil img{width:16px;height:16px;object-fit:contain;}
+
+
+/* V7.0 — área de orçamento totalmente branca e sem vazios do layout legado. */
+.imp-v63-quote-main {background:#FFFFFF !important;}
+.imp-v63-quote-main > .imp-v70-quote-root {
+  min-height:0 !important;
+  height:auto !important;
+  background:#FFFFFF !important;
+  padding:0 !important;
+  margin:0 !important;
+  border:0 !important;
+  box-shadow:none !important;
+}
+.imp-v63-quote-main .imp-v70-quote-content {
+  min-height:0 !important;
+  height:auto !important;
+  background:#FFFFFF !important;
+  padding-bottom:0 !important;
+  border:0 !important;
+  box-shadow:none !important;
+}
+.imp-v63-quote-main .imp-v68-scroll-clearance {background:#FFFFFF !important;}
+/* O rodapé continua acima do orçamento, enquanto o espaço rolável é branco. */
+.imp-v67-trash,.imp-v66-cart-list article .imp-v67-trash {color:#DC3D43 !important;}
+.imp-v67-trash:hover,.imp-v67-trash:focus-visible {background:#FFF0F0 !important;border-radius:10px;}
+/* Novo cliente abre exclusivamente como diálogo suspenso. */
+.imp-v70-new-client-modal {max-width:380px;gap:14px;}
+.imp-v70-new-client-modal .imp-v70-new-client-description {font-size:11px;line-height:1.6;color:#7B94A4;margin:0;}
+.imp-v70-new-client-modal .imp-v65-next {width:100%;min-height:45px;border:0;border-radius:11px;background:#00759C;color:#FFF;font-size:12px;font-weight:750;}
+.imp-v70-new-client-modal .imp-v65-next:disabled {background:#CAD6DC;color:#FFF;}
+
+
+/* V7.1 — Layout do orçamento: apenas a altura REAL do conteúdo, sem página artificial. */
+.imp-v63-quote-screen {background:#FFFFFF !important;}
+.imp-v63-quote-main {
+  margin-bottom:calc(65px + env(safe-area-inset-bottom,0px));
+  background:#FFFFFF !important;
+  padding:0 !important;
+  scroll-padding-bottom:12px !important;
+}
+/* Impede que a folha ou o antigo espaçador ocupem sozinhos uma tela inteira. */
+.imp-v63-quote-main > * {min-height:0 !important;}
+.imp-v63-quote-main .imp-v70-quote-root,
+.imp-v63-quote-main .imp-v70-quote-content,
+.imp-v63-quote-main .imp-v65-embedded {
+  min-height:0 !important;
+  height:auto !important;
+  padding-bottom:0 !important;
+  background:#FFFFFF !important;
+}
+.imp-v68-scroll-clearance {display:none !important;}
+/* As laterais do submenu pertencem ao mesmo plano branco do orçamento. */
+.imp-v65-person-subnav {
+  background:#8CC8D5;
+  box-shadow:none;
+  margin:0 auto;
+  border-radius:0 0 13px 13px;
+}
+/* Carrinho flexível com até quatro itens, depois rolagem somente da lista. */
+.imp-v66-cart-popover {height:auto !important;max-height:min(78dvh,650px);}
+.imp-v66-cart-list {
+  height:auto !important;
+  min-height:0 !important;
+  max-height:296px !important;
+  overflow-y:auto;
+  overflow-x:hidden;
+  flex:0 1 auto !important;
+}
+.imp-v71-cart-actions {display:grid;grid-template-columns:46px minmax(0,1fr);gap:10px;align-items:stretch;}
+.imp-v71-cart-actions .imp-v65-next {min-width:0;width:100%;margin:0;}
+.imp-v71-cart-add {
+  width:46px;min-height:46px;border:1px solid #D8E7EE;
+  background:#F6FAFC;color:#00759C;border-radius:12px;
+  display:grid;place-items:center;cursor:pointer;
+}
+.imp-v71-cart-add:hover,.imp-v71-cart-add:focus-visible {background:#EAF5FB;border-color:#99CBDD;}
+
+
+/* V7.2 — agenda dinâmica da tela inicial; não modifica a Agenda principal. */
+.imp-v72-calendar-host { width: 100%; margin: 0 0 15px; }
+.imp-v72-home-calendar {
+  width: 100%; min-height: 100px; display: flex; align-items: center;
+  gap: 13px; padding: 8px 11px 8px 6px; text-align: left;
+  border: 0; background: transparent; cursor: pointer;
+  color: #16435B; font-family: var(--font-impertisi-montserrat), Montserrat, Arial, sans-serif;
+}
+.imp-v72-calendar-art {position: relative; flex: 0 0 98px; width: 98px; height: 102px; display: block;}
+.imp-v72-calendar-svg {width: 100%; height: 100%; display: block; overflow: visible;}
+.imp-v72-month {position: absolute; top: 25px; left: 0; width: 100%; font-size: 11px; font-weight: 800; color: #fff; letter-spacing: .04em; text-align: center; line-height: 1;}
+.imp-v72-day {position: absolute; top: 50px; left: 0; width: 100%; color: #0B1720; font-size: 39px; font-weight: 850; line-height: 1; text-align: center; font-variant-numeric: tabular-nums;}
+.imp-v72-calendar-note { display: flex; flex: 1 1 auto; min-width: 0; min-height: 68px; flex-direction: column; justify-content: center; gap: 5px; padding: 12px 14px; background: #EAF5FB; border-radius: 15px; }
+.imp-v72-calendar-note strong { color: #16435B; font-size: 12px; font-weight: 750; text-transform: capitalize; line-height: 1.35; }
+.imp-v72-calendar-note small { color: #688C9E; font-size: 10px; line-height: 1.45; }
+.imp-v72-home-calendar:focus-visible { outline: 2px solid #00759C; outline-offset: 2px; border-radius: 14px; }
+@media (max-width: 370px) {
+ .imp-v72-home-calendar { gap: 8px; padding-inline: 1px; }
+ .imp-v72-calendar-art { flex-basis: 84px; width: 84px; height: 90px; }
+ .imp-v72-month {top: 22px; font-size: 10px;}
+ .imp-v72-day {top: 43px; font-size: 33px;}
+ .imp-v72-calendar-note {padding: 10px;}
+}
+html.impertisi-team-dark .imp-v72-calendar-note { background: #203E4D; }
+html.impertisi-team-dark .imp-v72-calendar-note strong { color: #D5EAF4; }
+html.impertisi-team-dark .imp-v72-calendar-note small { color: #A7C9D6; }
+
+
+/* V7.3 — pensamento do dia integrado com calendário dinâmico sobreposto. */
+.imp-v73-home-greeting-hidden {display:none !important;}
+.imp-v73-calendar-host {width:100%; margin:4px 0 16px;}
+.imp-v73-thought-wrap {position:relative; height:154px; width:100%; isolation:isolate;}
+.imp-v73-thought-card {
+  position:absolute; z-index:0; left:67px; right:0; top:25px; bottom:10px;
+  display:flex; flex-direction:column; justify-content:center;
+  padding:15px 14px 15px 66px; border-radius:22px;
+  background:#EAF5FB; color:#133D56; box-sizing:border-box;
+}
+.imp-v73-thought-card h2 {
+  margin:0 0 9px; color:#103C55; font-family:var(--font-impertisi-montserrat),Montserrat,Arial,sans-serif;
+  font-size:12px; font-weight:800; line-height:1.35;
+}
+.imp-v73-thought-card p {
+  margin:0; color:#34566B; font-family:var(--font-impertisi-montserrat),Montserrat,Arial,sans-serif;
+  font-size:10px; line-height:1.6; font-style:italic; overflow-wrap:anywhere;
+  display:-webkit-box; -webkit-line-clamp:4; -webkit-box-orient:vertical; overflow:hidden;
+}
+.imp-v73-calendar-button {
+  position:absolute; z-index:2; top:0; left:0; width:132px; height:147px;
+  background:transparent; border:0; padding:0; cursor:pointer;
+  transform:rotate(-9deg); transform-origin:58% 54%;
+  transition:transform 160ms ease;
+}
+.imp-v73-calendar-button:active {transform:rotate(-5deg) scale(.97);}
+.imp-v73-calendar-button:focus-visible {outline:2px solid #00759C; outline-offset:2px; border-radius:14px;}
+.imp-v73-calendar-shell {position:relative; width:100%; height:100%; display:block; filter:drop-shadow(1px 4px 4px rgba(22,55,70,.13));}
+.imp-v73-calendar-svg {width:100%; height:100%; display:block;}
+.imp-v73-calendar-month {
+  position:absolute; top:38px; left:0; width:100%; text-align:center;
+  color:#FFFFFF; font-size:17px; font-weight:850; line-height:1;
+  font-family:var(--font-impertisi-montserrat),Montserrat,Arial,sans-serif;
+}
+.imp-v73-calendar-day {
+  position:absolute; top:79px; left:0; width:100%; text-align:center;
+  color:#0E1215; font-size:54px; font-weight:900; line-height:1;
+  font-family:var(--font-impertisi-montserrat),Montserrat,Arial,sans-serif;
+  font-variant-numeric:tabular-nums;
+}
+@media (max-width:370px) {
+  .imp-v73-thought-wrap {height:149px;}
+  .imp-v73-thought-card {left:58px; padding-left:65px; padding-right:10px;}
+  .imp-v73-calendar-button {width:122px; height:139px;}
+  .imp-v73-calendar-month {top:35px;font-size:15px;}
+  .imp-v73-calendar-day {top:75px;font-size:49px;}
+  .imp-v73-thought-card h2 {font-size:11px;}
+  .imp-v73-thought-card p {font-size:9px;}
+}
+html.impertisi-team-dark .imp-v73-thought-card {background:#203E4D;}
+html.impertisi-team-dark .imp-v73-thought-card h2 {color:#E8F5FA;}
+html.impertisi-team-dark .imp-v73-thought-card p {color:#C1DCE8;}
+
+
+/* V7.4 — Calendário compacto, stories de demonstração e aceite ilustrativo. */
+.imp-v74-home-block{width:100%;min-width:0;}
+.imp-v74-home-block .imp-v73-calendar-host{margin:0;}
+.imp-v74-home-block .imp-v73-thought-wrap{height:113px;}
+.imp-v74-home-block .imp-v73-thought-card{left:42px;right:0;top:16px;bottom:8px;padding:9px 12px 9px 62px;border-radius:19px;}
+.imp-v74-home-block .imp-v73-thought-card h2{font-size:11px;margin-bottom:4px;}
+.imp-v74-home-block .imp-v73-thought-card p{font-size:9px;line-height:1.4;-webkit-line-clamp:3;}
+.imp-v74-home-block .imp-v73-calendar-button{width:96px;height:108px;left:0;top:0;transform:rotate(-9deg);}
+.imp-v74-home-block .imp-v73-calendar-button:active{transform:rotate(-5deg) scale(.97);}
+.imp-v74-home-block .imp-v73-calendar-month{top:28px;font-size:12px;}
+.imp-v74-home-block .imp-v73-calendar-day{top:57px;font-size:38px;}
+.imp-v74-stories{margin:13px 0 15px;min-width:0;}
+.imp-v74-stories h2{color:#173F54;font-size:12px;font-weight:750;margin:0 0 11px;text-transform:lowercase;}
+.imp-v74-stories-track{display:flex;gap:12px;overflow-x:auto;scrollbar-width:none;padding:0 2px 3px;overscroll-behavior-x:contain;}
+.imp-v74-stories-track::-webkit-scrollbar{display:none;}
+.imp-v74-story{display:flex;flex-direction:column;align-items:center;flex:0 0 68px;gap:5px;border:0;background:transparent;padding:0;color:#2A5063;cursor:pointer;}
+.imp-v74-story-ring{width:62px;height:62px;border-radius:50%;padding:3px;border:2px solid #00759C;display:grid;place-items:center;}
+.imp-v74-story.is-seen .imp-v74-story-ring{border-color:#BFCBD2;}
+.imp-v74-story-circle{width:100%;height:100%;display:grid;place-items:center;border-radius:50%;background:#EEF7FB;}
+.imp-v74-story-circle svg{width:25px;height:25px;color:#00759C;}
+.imp-v74-story-label{font-size:9px;font-weight:650;line-height:1.2;white-space:normal;max-width:68px;text-align:center;}
+.imp-v74-offer{border:1px solid #D7E9F1;border-radius:17px;padding:13px;background:#FFF;display:flex;flex-direction:column;gap:9px;margin-top:4px;}
+.imp-v74-offer-top{display:flex;justify-content:space-between;align-items:center;gap:8px;}
+.imp-v74-offer-top strong{font-size:12px;color:#173F54;}
+.imp-v74-offer-top span,.imp-v74-demo-tag{font-size:8px;letter-spacing:.06em;background:#F2F5F6;border-radius:999px;padding:5px 7px;color:#6A7F8A;font-weight:800;white-space:nowrap;}
+.imp-v74-offer-product{font-size:11px;font-weight:750;color:#254E63;}
+.imp-v74-offer-meta{display:flex;gap:12px;color:#748E9C;font-size:10px;}
+.imp-v74-offer button,.imp-v74-demo-dialog button{border:0;border-radius:11px;background:#00759C;color:#FFF;font-weight:700;font-size:11px;min-height:39px;cursor:pointer;}
+.imp-v74-overlay{position:fixed;inset:0;z-index:100200;background:rgba(13,35,49,.64);display:flex;justify-content:center;align-items:center;padding:20px;}
+.imp-v74-story-dialog{position:relative;width:min(100%,370px);min-height:385px;background:#FFFFFF;border-radius:22px;padding:18px 18px 20px;display:flex;flex-direction:column;align-items:center;box-shadow:0 18px 60px #0A293E33;}
+.imp-v74-progress{width:100%;display:flex;gap:4px;height:4px;}
+.imp-v74-progress span{flex:1;background:#DCE7ED;border-radius:999px;}
+.imp-v74-progress span.done{background:#98B9C9;}.imp-v74-progress span.current{background:#00759C;}
+.imp-v74-story-dialog-top{margin-top:13px;width:100%;display:flex;justify-content:space-between;align-items:center;font-size:10px;color:#67808D;}
+.imp-v74-story-dialog-top button{font-size:23px;line-height:1;background:#F1F6F8;border:none;border-radius:9px;width:31px;height:31px;color:#375D70;cursor:pointer;}
+.imp-v74-story-detail-icon{width:83px;height:83px;border-radius:25px;background:#EAF5FB;display:grid;place-items:center;color:#00759C;margin-top:35px;}
+.imp-v74-story-detail-icon svg{width:43px;height:43px;}
+.imp-v74-story-subtitle{font-size:10px;color:#6B90A1;margin-top:20px;text-align:center;}
+.imp-v74-story-dialog h3{font-size:20px;color:#103D54;font-weight:800;margin:3px 0 12px;text-align:center;}
+.imp-v74-story-description{color:#527181;text-align:center;font-size:12px;line-height:1.65;margin:0 2px auto;}
+.imp-v74-story-actions{display:flex;width:100%;gap:10px;margin-top:25px;}
+.imp-v74-story-actions button{flex:1;border:1px solid #D9E8EF;background:white;color:#00759C;border-radius:11px;min-height:41px;font-weight:700;font-size:11px;cursor:pointer;}
+.imp-v74-story-actions button:last-child{background:#00759C;color:white;border-color:#00759C;}.imp-v74-story-actions button:disabled{opacity:.4;cursor:default;}
+.imp-v74-demo-dialog{width:min(100%,360px);background:white;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:12px;}
+.imp-v74-demo-dialog h3{font-size:16px;color:#123C52;font-weight:800;}.imp-v74-demo-tag{align-self:flex-start;}
+.imp-v74-demo-dialog p{margin:0;font-size:12px;color:#537181;line-height:1.5;}
+.imp-v74-demo-note{border-radius:11px;background:#F3F8FA;padding:12px;}
+@media(max-width:360px){.imp-v74-home-block .imp-v73-thought-card{padding-left:56px;}.imp-v74-home-block .imp-v73-thought-card p{font-size:8.5px;}}
+html.impertisi-team-dark .imp-v74-stories h2,html.impertisi-team-dark .imp-v74-offer-top strong{color:#DFEFF5;}
+html.impertisi-team-dark .imp-v74-offer{background:#1D3744;border-color:#375668;}
+html.impertisi-team-dark .imp-v74-offer-product{color:#D9EDF7;}
+
+/* V7.5 — Flashes: visualizador full-screen e aceite de serviço em laranja. */
+.imp-v74-offer { border-color:#F5D1A8; background:#FFF9F2; }
+.imp-v74-offer-top strong { color:#A74D00; }
+.imp-v74-offer button { background:#E57B18; }
+.imp-v74-offer button:hover { background:#C96A11; }
+.imp-v75-flash-overlay { position:fixed; inset:0; z-index:2147483000; background:#0C283A; }
+.imp-v75-flash-screen { position:relative; width:100%; height:100dvh; min-height:100%; display:flex; flex-direction:column; overflow:hidden; color:#FFFFFF; background:radial-gradient(ellipse at 20% 20%,#146B90 0%,#06415F 47%,#092D45 100%); touch-action:pan-y; user-select:none; -webkit-user-select:none; }
+.imp-v75-flash-progress { display:flex; gap:4px; position:absolute; left:12px; right:12px; top:calc(env(safe-area-inset-top,0px) + 12px); height:3px; z-index:5; }
+.imp-v75-flash-progress-track { flex:1; min-width:0; overflow:hidden; background:rgba(255,255,255,.32); border-radius:8px; }
+.imp-v75-flash-progress-track>span { display:block; height:100%; background:#FFFFFF; border-radius:8px; transition:width 75ms linear; }
+.imp-v75-flash-header { display:flex; gap:10px; align-items:center; padding:calc(env(safe-area-inset-top,0px) + 25px) 17px 14px; position:relative; z-index:4; }
+.imp-v75-flash-avatar { width:34px; height:34px; border:1px solid #FFFFFF88; border-radius:50%; display:grid; place-items:center; background:#FFFFFF22; }
+.imp-v75-flash-avatar svg { width:20px; height:20px; }
+.imp-v75-flash-brand { font-size:12px; font-weight:800; flex:1; display:flex; flex-direction:column; gap:2px; }
+.imp-v75-flash-brand small { font-size:9px; font-weight:500; opacity:.7; }
+.imp-v75-flash-close { border:none; background:transparent; color:white; font-size:30px; width:38px; height:38px; line-height:1; cursor:pointer; }
+.imp-v75-flash-content { flex:1; min-height:0; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:26px 26px 35px; text-align:center; }
+.imp-v75-flash-main-icon { height:100px; width:100px; border-radius:28px; display:grid; place-items:center; background:#FFFFFF1F; box-shadow:0 8px 35px #00152633; margin-bottom:28px; }
+.imp-v75-flash-main-icon svg { width:55px; height:55px; }
+.imp-v75-flash-type { font-size:10px; letter-spacing:.22em; font-weight:750; opacity:.7; margin-bottom:12px; }
+.imp-v75-flash-content h3 { color:#FFFFFF; font-size:clamp(24px,6vw,33px); line-height:1.14; font-weight:850; margin:0 0 16px; }
+.imp-v75-flash-content p { font-size:14px; line-height:1.7; max-width:340px; color:#E0F3FA; margin:0; }
+.imp-v75-flash-action { margin-top:32px; background:#FFFFFF; color:#07516F; border:0; min-height:49px; padding:12px 22px; font-size:12px; font-weight:800; border-radius:14px; cursor:pointer; max-width:100%; }
+.imp-v75-flash-action:disabled { color:#215D55; background:#D5F3E6; cursor:default; }
+.imp-v75-flash-hint { padding:12px 14px calc(env(safe-area-inset-bottom,0px) + 18px); text-align:center; font-size:10px; color:#FFFFFFA9; position:relative; z-index:4; }
+.imp-v75-flash-overlay.is-image .imp-v75-flash-screen { background:#1D3147; }
+.imp-v75-flash-overlay.is-image .imp-v75-flash-content { padding:0 14px 8px; }
+.imp-v75-flash-poster { position:relative; width:min(100%,420px); flex:1; max-height:calc(100dvh - 175px); min-height:280px; border-radius:17px; overflow:hidden; padding:26px 20px 18px; display:flex; flex-direction:column; justify-content:space-between; align-items:center; color:#FFFFFF; background:radial-gradient(circle at 20% 90%,#FECE76 0%,#FA912F 22%,#E65D2A 55%,#963A6F 100%); box-shadow:0 12px 38px #0003; }
+.imp-v75-flash-poster::after { content:""; width:75%; aspect-ratio:1; border:22px solid #FFFFFF25; border-radius:50%; position:absolute; top:28%; left:50%; transform:translateX(-50%); pointer-events:none; }
+.imp-v75-flash-poster-stars { font-size:20px; opacity:.7; }
+.imp-v75-flash-poster-mark { letter-spacing:.2em; font-weight:900; font-size:12px; z-index:1; }
+.imp-v75-flash-poster strong { font-size:clamp(32px,10vw,53px); font-weight:950; line-height:.98; text-shadow:0 4px 10px #7C224055; z-index:1; }
+.imp-v75-flash-poster-ornament { font-size:80px; color:#FFEEB4; line-height:1; z-index:1; }
+.imp-v75-flash-poster>span { font-weight:750; font-size:14px; max-width:240px; z-index:1; }
+.imp-v75-flash-poster small { font-size:9px; opacity:.72; z-index:1; }
+html.impertisi-team-dark .imp-v74-offer { background:#45301D; border-color:#A7642E; }
+html.impertisi-team-dark .imp-v74-offer-top strong { color:#FFC17B; }
+html.impertisi-team-dark .imp-v75-flash-screen { color:#FFFFFF; }
+@media (min-width:650px){ .imp-v75-flash-screen{max-width:480px;margin:0 auto;box-shadow:0 0 0 100vw #0007;} }
+
+
+/* V7.6 — Flashes imersivos, pensamento legível e Não esquecer. */
+.imp-v74-home-block .imp-v73-thought-wrap {height:auto;min-height:122px;padding-bottom:10px;}
+.imp-v74-home-block .imp-v73-thought-card {position:relative;left:auto;right:auto;top:auto;bottom:auto;margin:15px 0 0 38px;min-height:96px;height:auto;padding:12px 13px 13px 64px;overflow:visible;}
+.imp-v74-home-block .imp-v73-thought-card h2{font-size:12px;line-height:1.35;margin-bottom:5px;}
+.imp-v74-home-block .imp-v73-thought-card p{font-size:13px;line-height:1.45;display:block;overflow:visible;-webkit-line-clamp:unset;}
+.imp-v74-home-block .imp-v73-calendar-button{width:91px;height:103px;left:0;top:4px;}
+.imp-v74-home-block .imp-v73-calendar-month{top:27px;font-size:11px;}
+.imp-v74-home-block .imp-v73-calendar-day{top:55px;font-size:36px;}
+@media(max-width:360px){.imp-v74-home-block .imp-v73-thought-card{padding-left:56px;padding-right:10px;}.imp-v74-home-block .imp-v73-thought-card p{font-size:12px;}}
+.imp-v75-flash-screen{width:100vw;max-width:none!important;margin:0!important;box-shadow:none!important;}
+.imp-v75-flash-overlay.is-image .imp-v75-flash-screen{background:radial-gradient(circle at 20% 85%,#FECA76,#F8872A 35%,#E76032 65%,#93375F 100%);}
+.imp-v76-flash-image-bg{position:absolute;inset:0;z-index:0;background:radial-gradient(circle at 18% 90%,#FFD484 0%,#FA8A2A 29%,#DF5636 66%,#89355D 100%);pointer-events:none;}
+.imp-v75-flash-progress,.imp-v75-flash-header{z-index:5;}
+.imp-v75-flash-overlay.is-image .imp-v75-flash-content{position:relative;z-index:1;padding:0;}
+.imp-v75-flash-poster{width:100%;max-width:none;height:100%;max-height:none;min-height:0;flex:1;border-radius:0;padding:18px 20px calc(env(safe-area-inset-bottom,0px) + 28px);box-shadow:none;background:transparent;}
+.imp-v75-flash-hint{display:none!important;}
+.imp-v76-notes-row{display:flex;justify-content:flex-end;margin:11px 0 9px;}
+.imp-v76-sticky-trigger{position:relative;display:block;width:170px;height:160px;border:0;background:transparent;padding:0;cursor:pointer;color:#243A40;text-align:center;transform:rotate(3deg);transition:transform 150ms ease;}
+.imp-v76-sticky-trigger:active{transform:rotate(0deg) scale(.98);}
+.imp-v76-sticky-art{width:100%;height:100%;display:block;filter:drop-shadow(0 4px 5px #53492430);}
+.imp-v76-sticky-content{position:absolute;top:59px;left:25px;right:21px;bottom:17px;display:flex;flex-direction:column;gap:6px;align-items:center;justify-content:center;pointer-events:none;}
+.imp-v76-sticky-content strong{font-size:13px;line-height:1.1;color:#514315;font-weight:850;}
+.imp-v76-sticky-content>span{font-size:11px;line-height:1.3;color:#635524;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere;}
+.imp-v76-sticky-content small{font-size:9px;color:#8A7133;}
+.imp-v76-memo-overlay{position:fixed;inset:0;z-index:2147483100;background:#0C2537B8;display:flex;align-items:center;justify-content:center;padding:15px;}
+.imp-v76-memo-dialog{width:min(100%,430px);max-height:min(92dvh,850px);overflow:auto;background:#FFFDF4;color:#173C4D;border-radius:20px;padding:18px;box-shadow:0 12px 60px #0005;display:flex;flex-direction:column;gap:14px;font-family:var(--font-impertisi-montserrat),Montserrat,Arial,sans-serif;}
+.imp-v76-memo-dialog header{display:flex;align-items:start;justify-content:space-between;gap:10px;}
+.imp-v76-memo-dialog header div{display:flex;flex-direction:column;gap:4px;}
+.imp-v76-memo-dialog header strong{font-size:17px;color:#37431A;}
+.imp-v76-memo-dialog header small{font-size:10px;color:#6D7966;}
+.imp-v76-memo-dialog header button{background:transparent;border:0;font-size:27px;color:#52625B;cursor:pointer;}
+.imp-v76-memo-form{display:flex;flex-direction:column;gap:9px;}
+.imp-v76-memo-form label{display:flex;flex-direction:column;gap:4px;font-size:11px;font-weight:700;}
+.imp-v76-memo-form input,.imp-v76-memo-form textarea{width:100%;border:1px solid #CCD8D5;background:white;border-radius:10px;padding:11px;font:inherit;font-size:12px;color:#193848;resize:vertical;}
+.imp-v76-memo-buttons{display:flex;gap:8px;}
+.imp-v76-memo-buttons button{background:#00759C;color:white;border:0;border-radius:10px;padding:11px 14px;font-weight:750;font-size:11px;cursor:pointer;}
+.imp-v76-memo-buttons button+button{background:#E9EFF1;color:#355B6C;}
+.imp-v76-memo-items{border-top:1px solid #E8E8D8;padding-top:10px;display:flex;flex-direction:column;gap:9px;}
+.imp-v76-memo-items h4{font-size:12px;font-weight:800;margin:0;}
+.imp-v76-memo-items>p{font-size:11px;color:#83909B;}
+.imp-v76-memo-items article{border:1px solid #EBEBD7;border-radius:11px;padding:10px;display:flex;flex-direction:column;gap:9px;background:white;}
+.imp-v76-memo-items article.is-done{opacity:.6;}
+.imp-v76-memo-items article>label{display:flex;align-items:flex-start;gap:10px;}
+.imp-v76-memo-items article>label input{width:17px;height:17px;accent-color:#00759C;flex:none;}
+.imp-v76-memo-items article>label span{display:flex;flex-direction:column;gap:3px;min-width:0;overflow-wrap:anywhere;}
+.imp-v76-memo-items article>label strong{font-size:12px;}
+.imp-v76-memo-items article.is-done strong{text-decoration:line-through;}
+.imp-v76-memo-items article>label small{font-size:10px;color:#647B83;}
+.imp-v76-memo-items article>div{display:flex;justify-content:flex-end;gap:10px;}
+.imp-v76-memo-items article>div button{border:0;background:transparent;color:#00759C;font-size:10px;font-weight:750;cursor:pointer;}
+.imp-v76-memo-items article>div button:last-child{color:#BE5A3B;}
+
+/* V7.7 — Capas dos Flashes como miniatura do conteúdo (sem SVG genérico) */
+.imp-v77-flash-cover{width:100%;height:100%;border-radius:50%;overflow:hidden;display:flex;align-items:center;justify-content:center;position:relative;isolation:isolate;}
+.imp-v77-cover-image{background:linear-gradient(155deg,#913B68 2%,#E6583D 49%,#FF9B2D 100%);color:white;}
+.imp-v77-cover-promo{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2px;width:100%;height:100%;font-weight:800;text-align:center;color:#fff;}
+.imp-v77-cover-promo small{font-size:5px;letter-spacing:1px;font-style:normal;}
+.imp-v77-cover-promo strong{font-size:10px;line-height:1;letter-spacing:-.4px;}
+.imp-v77-cover-promo i{font-size:11px;line-height:1;font-style:normal;}
+.imp-v77-cover-reading{background:linear-gradient(155deg,#E3F3FC,#93CBE1);color:#0B405B;}
+.imp-v77-cover-interactive{background:linear-gradient(150deg,#075878,#04A2BB);color:white;}
+.imp-v77-cover-card{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:3px;text-align:center;width:100%;height:100%;padding:5px 4px;overflow:hidden;}
+.imp-v77-cover-card small{font-size:4.7px;letter-spacing:.6px;font-weight:800;line-height:1.1;}
+.imp-v77-cover-card strong{font-size:7px;line-height:1.06;font-weight:850;max-height:22px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;}
+.imp-v77-cover-card em{font-size:4.4px;line-height:1.1;max-height:16px;font-style:normal;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;opacity:.8;}
+.imp-v77-cover-action{font-size:4.8px;max-width:100%;background:#fff;color:#08637A;border-radius:3px;padding:2px 3px;line-height:1;white-space:nowrap;overflow:hidden;}
+/* O papel é o próprio card informativo, não um botão de cadastro. */
+.imp-v76-sticky-trigger{cursor:default;transform:rotate(2deg);}
+.imp-v76-sticky-trigger:active{transform:rotate(2deg);}
+.imp-v76-sticky-content{pointer-events:none;top:55px;left:25px;right:25px;bottom:21px;}
+.imp-v76-sticky-content>span{-webkit-line-clamp:4;font-size:11px;line-height:1.25;}
+.imp-v77-memo-edit{position:absolute;right:17px;bottom:15px;z-index:2;border:1px solid #D7BD61;background:#FFF3B1;color:#6B5B31;width:25px;height:25px;border-radius:50%;display:grid;place-items:center;cursor:pointer;box-shadow:0 1px 3px #79631F24;}
+.imp-v77-memo-edit svg{width:13px;height:13px;}
+.imp-v77-memo-edit:focus-visible{outline:2px solid #00759C;outline-offset:2px;}
+
+/* V7.8 — Arte ORIGINAL do post-it, ampliada, com o texto sobre o próprio papel. */
+.imp-v76-notes-row{display:flex;justify-content:flex-end;margin:5px 0 13px;width:100%;padding-right:3px;}
+.imp-v76-sticky-trigger{width:min(78vw,290px);height:auto;aspect-ratio:776/907;transform:rotate(1.5deg);cursor:default;flex-shrink:0;position:relative;isolation:isolate;}
+.imp-v76-sticky-trigger:active{transform:rotate(1.5deg) !important;}
+.imp-v76-sticky-art{position:absolute;inset:0;display:block;width:100%;height:100%;background-image:url('/images/nao-esquecer-original.png');background-repeat:no-repeat;background-position:center;background-size:contain;filter:drop-shadow(0 5px 5px #68561c20);}
+.imp-v76-sticky-content{position:absolute;top:36%;left:10%;right:10%;bottom:12%;display:flex;flex-direction:column;justify-content:flex-start;align-items:center;gap:12px;pointer-events:none;text-align:center;}
+.imp-v76-sticky-content strong{font-size:17px;line-height:1.25;font-weight:850;color:#5B4916;letter-spacing:-.25px;}
+.imp-v76-sticky-content>span{font-size:14px;line-height:1.38;color:#51451E;-webkit-line-clamp:5;}
+.imp-v76-sticky-content small{font-size:11px;line-height:1.25;color:#665628;}
+.imp-v77-memo-edit{right:12%;bottom:13%;width:30px;height:30px;box-shadow:0 1px 4px #79631F25;}
+.imp-v77-memo-edit svg{width:15px;height:15px;}
+@media(max-width:380px){.imp-v76-sticky-trigger{width:min(78vw,270px)}.imp-v76-sticky-content strong{font-size:15px}.imp-v76-sticky-content>span{font-size:12.5px}}
+
+/* V7.9 — Post-it vetorial com clipe, tamanho equilibrado, lápis no topo direito. */
+.imp-v76-notes-row{display:flex;justify-content:flex-end;width:100%;margin:6px 0 11px;padding-right:9px;}
+.imp-v76-sticky-trigger{position:relative;display:block;flex:none;width:min(57vw,218px);height:auto;aspect-ratio:218/224;background:transparent;transform:rotate(1.5deg);isolation:isolate;cursor:default;}
+.imp-v76-sticky-trigger:active{transform:rotate(1.5deg)!important;}
+.imp-v76-sticky-art{position:absolute;inset:0;width:100%;height:100%;display:block;background:none!important;filter:none!important;overflow:visible;}
+.imp-v76-sticky-content{position:absolute;top:38%;left:12%;right:12%;bottom:9%;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:8px;text-align:center;pointer-events:none;}
+.imp-v76-sticky-content strong{font-size:13px;line-height:1.2;font-weight:850;color:#554112;}
+.imp-v76-sticky-content>span{font-size:11.4px;line-height:1.32;color:#574B24;-webkit-line-clamp:4;overflow-wrap:anywhere;}
+.imp-v76-sticky-content small{font-size:9.5px;color:#765F2A;line-height:1.2;}
+.imp-v77-memo-edit{position:absolute;top:22%;right:7%;bottom:auto;width:28px;height:28px;display:grid;place-items:center;color:#6B551A;background:#FFF5BE;border:1px solid #E4C76B;border-radius:50%;box-shadow:0 1px 4px #78602B20;z-index:3;cursor:pointer;}
+.imp-v77-memo-edit svg{width:14px;height:14px;}
+@media(max-width:380px){.imp-v76-sticky-trigger{width:min(57vw,199px)}.imp-v76-sticky-content strong{font-size:12.5px}.imp-v76-sticky-content>span{font-size:10.5px}}
+
+/* V7.11 — Post-its empilhados, sem clipe, título manuscrito e descarte animado */
+.imp-v76-notes-row{padding-right:10px;margin:9px 0 20px;overflow:visible;min-height:224px;}
+.imp-v711-memo-stack{position:relative;width:min(57vw,218px);height:224px;flex:none;isolation:isolate;}
+.imp-v711-note-back{position:absolute;inset:0;width:100%;height:100%;transform-origin:center;filter:drop-shadow(0 5px 4px #33445432);pointer-events:none;}
+.imp-v711-note-back.is-second{transform:translate(-7px,8px) rotate(-4deg);z-index:1;}
+.imp-v711-note-back.is-third{transform:translate(-13px,14px) rotate(-7deg);z-index:0;}
+.imp-v711-note-back .imp-v76-sticky-art{position:static;width:100%;height:100%;}
+.imp-v711-memo-stack .imp-v76-sticky-trigger{width:100%;height:224px;aspect-ratio:218/224;z-index:2;transform:rotate(1.5deg);touch-action:pan-y;cursor:grab;filter:drop-shadow(0 5px 4px #33445446);transition:transform .24s ease,filter .24s ease,opacity .24s ease;user-select:none;}
+.imp-v711-memo-stack .imp-v76-sticky-trigger:active{transform:rotate(1.5deg);}
+.imp-v711-memo-stack .imp-v76-sticky-art{filter:none!important;}
+.imp-v711-memo-stack .imp-v76-sticky-content{top:22%;left:13%;right:13%;bottom:9%;gap:9px;justify-content:flex-start;}
+.imp-v711-hand-title{font-family:'Segoe Print','Comic Sans MS',cursive!important;font-size:15px!important;font-style:italic;font-weight:700!important;letter-spacing:-.6px;color:#075C9E!important;border:2px solid #075C9E;border-radius:52% 48% 49% 51% / 43% 56% 44% 57%;padding:4px 10px 3px;transform:rotate(-5deg);white-space:nowrap;line-height:1.15!important;}
+.imp-v711-memo-stack .imp-v76-sticky-content>span{color:#40505B;font-size:12px;line-height:1.36;-webkit-line-clamp:5;}
+.imp-v711-memo-stack .imp-v76-sticky-content small{color:#555C54;font-size:9px;}
+.imp-v711-memo-stack .imp-v77-memo-edit{top:10%;right:7%;bottom:auto;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;color:#145C89;width:26px;height:27px;padding:4px;display:grid;place-items:center;}
+.imp-v711-memo-stack .imp-v77-memo-edit svg{width:19px;height:19px;}
+.imp-v711-memo-stack .imp-v76-sticky-trigger.is-ripping{animation:imp-v711-rip .34s ease-in forwards;pointer-events:none;}
+.imp-v711-memo-stack .imp-v76-sticky-trigger.is-crumpling{animation:imp-v711-crumple .65s ease-in forwards;pointer-events:none;}
+@keyframes imp-v711-rip{from{transform:translateX(-85px) rotate(-8deg)}to{transform:translateX(-125px) rotate(-24deg)}}
+@keyframes imp-v711-crumple{0%{transform:translateX(-125px) rotate(-24deg) scale(1);border-radius:0;opacity:1}45%{transform:translate(-148px,20px) rotate(-90deg) scale(.47,.7);filter:brightness(.84) drop-shadow(0 3px 2px #0003)}80%{transform:translate(-173px,84px) rotate(-210deg) scale(.17,.21);opacity:1}100%{transform:translate(-177px,130px) rotate(-310deg) scale(.07);opacity:0}}
+.imp-v711-trash{position:absolute;bottom:-42px;left:-3px;width:39px;height:42px;color:#62717B;background:#EAF0F3;border-radius:9px;display:grid;place-items:center;z-index:4;animation:imp-v711-trash-enter .24s ease-out both;box-shadow:0 3px 8px #12273620;}
+.imp-v711-trash svg{width:29px;height:29px;}
+.imp-v711-trash.is-dropping{animation:imp-v711-trash-pulse .45s ease-in-out .26s both;}
+@keyframes imp-v711-trash-enter{from{opacity:0;transform:translateY(13px) scale(.8)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes imp-v711-trash-pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.15)}}
+.imp-v711-color-picker{margin:1px 0 4px;border:0;padding:0;}
+.imp-v711-color-picker legend{font-size:11px;font-weight:700;margin-bottom:7px;}
+.imp-v711-color-picker>div{display:flex;align-items:center;gap:12px;}
+.imp-v711-color-picker button{width:33px;height:33px;border-radius:10px;border:2px solid #0002;display:grid;place-items:center;font-weight:900;font-size:18px;color:#075B85;cursor:pointer;}
+.imp-v711-color-picker button.is-selected{outline:2px solid #00759C;outline-offset:2px;}
+@media(max-width:380px){.imp-v711-memo-stack{width:min(57vw,199px);height:204px}.imp-v711-memo-stack .imp-v76-sticky-trigger{height:204px}.imp-v76-notes-row{min-height:204px}.imp-v711-hand-title{font-size:13px!important}}
+@media(prefers-reduced-motion:reduce){.imp-v711-memo-stack .imp-v76-sticky-trigger.is-ripping,.imp-v711-memo-stack .imp-v76-sticky-trigger.is-crumpling{animation-duration:.01ms}}
+
+/* V7.12 — Quina de papel viva: 2 segundos levantada, 5 segundos plana. */
+.imp-v711-memo-stack .imp-v76-sticky-trigger.imp-v712-paper{touch-action:auto;cursor:default;overflow:visible;}
+.imp-v712-corner-fold{position:absolute;right:4.7%;bottom:5.8%;width:27%;height:26%;z-index:3;transform-origin:100% 100%;pointer-events:none;filter:drop-shadow(-2px 2px 2px #5c4f3830);animation:imp-v712-corner-breathe 7s ease-in-out infinite;}
+.imp-v712-corner-fold svg{width:100%;height:100%;display:block;}
+@keyframes imp-v712-corner-breathe{0%,3%{transform:rotateY(0) translateY(0);opacity:.05}8%,26%{transform:rotateY(-35deg) translate(-3px,-5px);opacity:1}31%,100%{transform:rotateY(0) translateY(0);opacity:.05}}
+.imp-v712-paper:has(.imp-v712-peel-handle.is-peeling) .imp-v712-corner-fold{animation:none;transform:translate(var(--peel-x),var(--peel-y)) rotate(-22deg) skew(-8deg,6deg);opacity:1;}
+.imp-v712-peel-handle{position:absolute;right:0;bottom:0;width:32%;height:33%;border:0;background:transparent;color:transparent;border-radius:0;z-index:7;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;}
+.imp-v712-peel-handle:active{cursor:grabbing;}
+.imp-v712-peel-handle.is-peeling{transform:translate(calc(var(--peel-x) * .25),calc(var(--peel-y) * .25));}
+.imp-v711-memo-stack .imp-v76-sticky-trigger.imp-v712-paper.is-ripping{animation:imp-v712-rip .34s cubic-bezier(.28,.1,.7,.99) both!important;pointer-events:none;}
+@keyframes imp-v712-rip{0%{transform:rotate(1.5deg) translate(0,0) skew(0,0);opacity:1}35%{transform:translate(-25px,-32px) rotate(-14deg) skew(-4deg,2deg) scale(.96);opacity:1}100%{transform:translate(-70px,-88px) rotate(-23deg) skew(-8deg,4deg) scale(.82);opacity:0}}
+.imp-v711-memo-stack .imp-v76-sticky-trigger.imp-v712-paper.is-paper-gone{opacity:0!important;visibility:hidden;}
+.imp-v712-discard-stage{position:absolute;z-index:6;top:4px;left:4px;width:210px;height:200px;pointer-events:none;}
+.imp-v712-fold-paper{position:absolute;top:-68px;left:-58px;width:160px;height:160px;overflow:visible;transform-origin:50% 50%;opacity:0;}
+.imp-v712-discard-stage.is-fold .imp-v712-fold-paper{opacity:1;animation:imp-v712-paper-compress .62s cubic-bezier(.4,0,.7,1) both;}
+@keyframes imp-v712-paper-compress{0%{transform:rotate(-20deg) scale(1.12);clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}27%{transform:rotate(28deg) scale(.87,.7);clip-path:polygon(10% 0,92% 12%,100% 79%,8% 95%)}58%{transform:rotate(-50deg) scale(.58,.55);clip-path:polygon(22% 5%,91% 18%,80% 98%,12% 78%)}80%{transform:rotate(72deg) scale(.35,.33);clip-path:polygon(12% 26%,68% 7%,98% 72%,41% 97%)}100%{transform:rotate(145deg) scale(.24);opacity:0;clip-path:polygon(20% 14%,84% 9%,98% 70%,43% 99%,5% 57%)}}
+.imp-v712-fold-paper .imp-v712-fold-left,.imp-v712-fold-paper .imp-v712-fold-right,.imp-v712-fold-paper .imp-v712-fold-bottom{transform-origin:center;}
+.imp-v712-discard-stage.is-fold .imp-v712-fold-left{animation:imp-v712-fold-left .42s both;}
+.imp-v712-discard-stage.is-fold .imp-v712-fold-right{animation:imp-v712-fold-right .48s .08s both;}
+.imp-v712-discard-stage.is-fold .imp-v712-fold-bottom{animation:imp-v712-fold-bottom .48s .12s both;}
+@keyframes imp-v712-fold-left{to{transform:translate(25px,13px) rotate(14deg)}}
+@keyframes imp-v712-fold-right{to{transform:translate(-22px,15px) rotate(-21deg)}}
+@keyframes imp-v712-fold-bottom{to{transform:translate(4px,-25px) rotate(22deg)}}
+.imp-v712-paper-ball{position:absolute;width:49px;height:49px;top:-12px;left:-19px;opacity:0;filter:drop-shadow(1px 4px 3px #26323c40);}
+.imp-v712-discard-stage.is-ball .imp-v712-paper-ball{opacity:1;animation:imp-v712-ball-settle .28s both;}
+@keyframes imp-v712-ball-settle{from{transform:scale(.64) rotate(60deg)}to{transform:scale(1) rotate(-24deg)}}
+.imp-v712-discard-stage.is-drop .imp-v712-paper-ball{opacity:1;animation:imp-v712-ball-drop .62s cubic-bezier(.36,.12,.71,.97) both;}
+@keyframes imp-v712-ball-drop{0%{transform:translate(0,0) rotate(-24deg) scale(1);opacity:1}55%{transform:translate(-16px,74px) rotate(75deg) scale(.92);opacity:1}78%{transform:translate(-34px,162px) rotate(190deg) scale(.71);opacity:1}100%{transform:translate(-39px,185px) rotate(280deg) scale(.34);opacity:0}}
+.imp-v711-trash.imp-v712-trash{left:-47px;bottom:-43px;z-index:5;animation:imp-v711-trash-enter .28s both;}
+.imp-v711-trash.imp-v712-trash.is-drop{animation:imp-v712-trash-catch .62s ease-in-out both;}
+@keyframes imp-v712-trash-catch{0%,100%{transform:scale(1)}78%{transform:scale(1.13)}90%{transform:scale(.94)}}
+@media(prefers-reduced-motion:reduce){.imp-v712-corner-fold{animation:none;opacity:.28}.imp-v712-discard-stage.is-fold .imp-v712-fold-paper,.imp-v712-discard-stage.is-drop .imp-v712-paper-ball{animation-duration:.02ms}}
+
+/* V7.13 — Amassamento orgânico de papel inspirado na gravação de referência.
+   Três etapas visíveis: folha deformando, bola irregular, queda no lixo. */
+.imp-v712-discard-stage.is-fold .imp-v713-crumple-sheet{
+  opacity:1;
+  animation:imp-v713-sheet-crumple .89s cubic-bezier(.31,.04,.72,.93) both;
+}
+.imp-v713-crumple-sheet{left:-42px;top:-53px;width:150px;height:160px;filter:drop-shadow(1px 4px 3px #463b2940);}
+@keyframes imp-v713-sheet-crumple{
+  0%{transform:translate(0,0) rotate(-19deg) scale(1.12,1.06);clip-path:polygon(0 0,100% 0,100% 100%,0 100%);opacity:1}
+  18%{transform:translate(-3px,2px) rotate(-9deg) scale(.97,.99);clip-path:polygon(4% 6%,93% 0,100% 88%,93% 100%,4% 95%,0 52%)}
+  38%{transform:translate(-8px,-5px) rotate(15deg) scale(.83,.74);clip-path:polygon(19% 0,77% 8%,100% 26%,91% 77%,76% 100%,17% 89%,0 67%,9% 27%)}
+  58%{transform:translate(-10px,3px) rotate(-19deg) scale(.69,.60);clip-path:polygon(18% 17%,36% 1%,72% 7%,90% 26%,100% 61%,82% 88%,57% 99%,23% 84%,3% 64%,0 32%)}
+  76%{transform:translate(-18px,2px) rotate(34deg) scale(.48,.45);clip-path:polygon(21% 8%,53% 1%,78% 11%,99% 41%,88% 72%,64% 98%,27% 92%,3% 67%,8% 30%)}
+  100%{transform:translate(-23px,1px) rotate(-34deg) scale(.36,.34);clip-path:polygon(19% 12%,42% 1%,75% 10%,96% 36%,91% 67%,67% 96%,37% 91%,7% 72%,2% 39%);opacity:.45}
+}
+.imp-v713-crumple-sheet .imp-v713-crease-lines{opacity:.24;animation:imp-v713-creases .89s ease-in both;}
+.imp-v713-crumple-sheet .imp-v713-paper-pleats{opacity:.32;animation:imp-v713-creases .89s ease-in both;}
+@keyframes imp-v713-creases{0%,12%{opacity:.09}35%{opacity:.45}70%,100%{opacity:1}}
+.imp-v712-discard-stage.is-ball .imp-v713-paper-ball{opacity:1;animation:imp-v713-ball-pop .22s cubic-bezier(.25,.1,.46,1.4) both;}
+.imp-v713-paper-ball{width:55px;height:55px;top:0;left:-16px;filter:drop-shadow(0 5px 4px #3d332e45);}
+@keyframes imp-v713-ball-pop{0%{transform:rotate(-34deg) scale(.7);opacity:.5}100%{transform:rotate(14deg) scale(1);opacity:1}}
+.imp-v712-discard-stage.is-drop .imp-v713-paper-ball{opacity:1;animation:imp-v713-ball-fall .7s cubic-bezier(.32,.14,.67,.98) both;}
+@keyframes imp-v713-ball-fall{
+  0%{transform:translate(-1px,0) rotate(14deg) scale(1);opacity:1}
+  45%{transform:translate(-15px,44px) rotate(115deg) scale(.92);opacity:1}
+  75%{transform:translate(-36px,137px) rotate(240deg) scale(.76);opacity:1}
+  100%{transform:translate(-47px,176px) rotate(330deg) scale(.35);opacity:0}
+}
+@media(prefers-reduced-motion:reduce){
+ .imp-v712-discard-stage.is-fold .imp-v713-crumple-sheet,
+ .imp-v712-discard-stage.is-drop .imp-v713-paper-ball{animation-duration:.01ms!important}
+}
+
+
+/* V7.14 — Post-it inteiro, descarte físico sem amassar: descolar, deslizar, lixeira. */
+.imp-v711-memo-stack .imp-v76-sticky-trigger.imp-v714-paper{
+  transition:transform .16s ease-out,filter .2s ease-out,opacity .15s ease;
+  transform-origin:14% 16%;
+  overflow:visible;
+  opacity:1;visibility:visible;
+}
+.imp-v711-memo-stack .imp-v714-paper .imp-v76-sticky-art{filter:none!important;}
+/* A quina é somente a área de captura do gesto; o papel repousa inteiramente plano. */
+.imp-v714-paper .imp-v712-corner-fold{display:none!important;animation:none!important;}
+.imp-v714-paper .imp-v712-peel-handle{right:0;bottom:0;width:34%;height:35%;touch-action:none;}
+.imp-v711-memo-stack .imp-v76-sticky-trigger.imp-v714-paper.is-v714-rip{
+  animation:imp-v714-peel .32s cubic-bezier(.23,.68,.42,1) both!important;pointer-events:none;
+}
+.imp-v711-memo-stack .imp-v76-sticky-trigger.imp-v714-paper.is-v714-slide{
+  animation:imp-v714-glide .36s cubic-bezier(.35,.08,.75,.85) both!important;pointer-events:none;
+}
+.imp-v711-memo-stack .imp-v76-sticky-trigger.imp-v714-paper.is-v714-drop{
+  animation:imp-v714-into-bin .64s cubic-bezier(.37,.13,.7,1) both!important;pointer-events:none;
+}
+@keyframes imp-v714-peel{
+  from{transform:translate(-20px,-16px) rotate(-9deg) scale(1);filter:drop-shadow(0 10px 9px #33445450);opacity:1}
+  to{transform:translate(-63px,-69px) rotate(-17deg) scale(.94);filter:drop-shadow(0 16px 10px #33445433);opacity:1}
+}
+@keyframes imp-v714-glide{
+  from{transform:translate(-63px,-69px) rotate(-17deg) scale(.94);opacity:1}
+  to{transform:translate(-138px,40px) rotate(-32deg) scale(.7);opacity:1}
+}
+@keyframes imp-v714-into-bin{
+  0%{transform:translate(-138px,40px) rotate(-32deg) scale(.7);opacity:1}
+  65%{transform:translate(-165px,157px) rotate(-55deg) scale(.35);opacity:1}
+  100%{transform:translate(-173px,185px) rotate(-62deg) scale(.13);opacity:0}
+}
+.imp-v711-trash.imp-v712-trash.imp-v714-trash{left:-45px;bottom:-37px;z-index:8;width:45px;height:43px;
+  background:#EEF3F5;border:1px solid #DCE7ED;box-shadow:0 3px 10px #12273620;
+  animation:imp-v714-bin-show .25s ease-out both!important;}
+.imp-v711-trash.imp-v712-trash.imp-v714-trash.is-drop{animation:imp-v714-bin-bounce .65s ease-in-out both!important;}
+@keyframes imp-v714-bin-show{from{opacity:0;transform:translateY(16px) scale(.83)}to{opacity:1;transform:none}}
+@keyframes imp-v714-bin-bounce{0%{opacity:1;transform:none}69%{transform:scale(1.07) rotate(3deg)}85%{transform:scale(.97) rotate(-2deg)}100%{transform:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){
+  .imp-v711-memo-stack .imp-v76-sticky-trigger.imp-v714-paper.is-v714-rip,
+  .imp-v711-memo-stack .imp-v76-sticky-trigger.imp-v714-paper.is-v714-slide,
+  .imp-v711-memo-stack .imp-v76-sticky-trigger.imp-v714-paper.is-v714-drop{animation-duration:.01ms!important;}
+}
+
+/* V7.15 — Papel totalmente plano e título manuscrito mais alto. */
+.imp-v711-memo-stack .imp-v76-sticky-content{top:10.5%!important;gap:15px!important;}
+.imp-v711-memo-stack .imp-v711-hand-title{align-self:center;margin-top:0;}
+.imp-v711-memo-stack .imp-v77-memo-edit{top:5.5%!important;right:5.5%!important;}
+.imp-v711-memo-stack .imp-v76-sticky-trigger.imp-v714-paper .imp-v712-corner-fold{display:none!important;}
+
+/* V7.16 — sombra flat, lápis no tom do papel e exclusão simples para a direita. */
+.imp-v711-memo-stack .imp-v76-sticky-trigger.imp-v716-swipe-paper {
+  transform:translateX(var(--imp-swipe-x, 0px)) rotate(1.5deg)!important;
+  filter:none!important;
+  box-shadow:0 3px 6px rgba(50,64,72,.16)!important;
+  border-radius:11px;
+  touch-action:pan-y;
+  cursor:grab;
+  transition:transform .22s ease-out,opacity .22s ease-out!important;
+}
+.imp-v711-memo-stack .imp-v76-sticky-trigger.imp-v716-swipe-paper:active{cursor:grabbing;}
+.imp-v711-memo-stack .imp-v76-sticky-trigger.imp-v716-swipe-paper.is-v716-exiting{
+  transform:translateX(calc(110vw + var(--imp-swipe-x, 0px))) rotate(1.5deg)!important;
+  opacity:0!important;
+  transition:transform .42s cubic-bezier(.25,.1,.4,1),opacity .12s linear .30s!important;
+  pointer-events:none!important;
+}
+.imp-v711-memo-stack .imp-v716-swipe-paper .imp-v77-memo-edit{
+  color:var(--imp-pencil-color)!important;
+  box-shadow:none!important;
+  background:transparent!important;
+  border:0!important;
+}
+.imp-v711-memo-stack .imp-v711-note-back{filter:none!important;}
+@media(prefers-reduced-motion:reduce){
+ .imp-v711-memo-stack .imp-v76-sticky-trigger.imp-v716-swipe-paper.is-v716-exiting{transition-duration:.01ms!important;}
+}
+
+/* V7.17 — pilha alinhada e sombra aplicada ao papel, não ao contêiner. */
+.imp-v711-memo-stack {
+  isolation:isolate;
+  overflow:visible;
+}
+/* As folhas de trás não giram. Apenas bordas finas das cores ficam visíveis. */
+.imp-v711-memo-stack .imp-v711-note-back,
+.imp-v711-memo-stack .imp-v711-note-back.is-second,
+.imp-v711-memo-stack .imp-v711-note-back.is-third {
+  filter:none!important;
+  box-shadow:none!important;
+  transform-origin:center center;
+  border:none!important;
+  background:transparent!important;
+}
+.imp-v711-memo-stack .imp-v711-note-back.is-second {
+  transform:translate(-4px,4px)!important;
+}
+.imp-v711-memo-stack .imp-v711-note-back.is-third {
+  transform:translate(-8px,8px)!important;
+}
+.imp-v711-memo-stack .imp-v76-sticky-trigger.imp-v716-swipe-paper {
+  border:0!important;
+  outline:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  border-radius:0!important;
+  filter:none!important;
+  transform:translate3d(var(--imp-swipe-x, 0px),0,0)!important;
+  will-change:transform;
+}
+/* A sombra acompanha somente a geometria SVG do papel. */
+.imp-v711-memo-stack .imp-v76-sticky-trigger.imp-v716-swipe-paper > .imp-v76-sticky-art {
+  filter:drop-shadow(0px 3px 3px rgba(40,50,62,.16))!important;
+}
+.imp-v711-memo-stack .imp-v711-note-back .imp-v76-sticky-art {
+  filter:none!important;
+}
+.imp-v711-memo-stack .imp-v76-sticky-trigger.imp-v716-swipe-paper.is-v716-exiting {
+  transform:translate3d(calc(110vw + var(--imp-swipe-x, 0px)),0,0)!important;
+}
+
+
+/* V7.18 — Home enxuta: Meu dia ao lado da pilha orgânica de lembretes. */
+.imp-v718-home-legacy-hidden{display:none!important;}
+.imp-v718-daily-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.22fr);align-items:center;gap:12px;margin:15px 0 24px;width:100%;min-width:0;}
+.imp-v718-daily-row .imp-v76-notes-row{padding:0;margin:0;min-height:0;justify-content:flex-end;min-width:0;overflow:visible;}
+.imp-v718-daily-row .imp-v711-memo-stack{width:min(100%,218px);height:auto;aspect-ratio:218/224;}
+.imp-v718-daily-row .imp-v711-memo-stack .imp-v76-sticky-trigger{height:100%;min-height:0;}
+.imp-v718-daily-row .imp-v711-memo-stack .imp-v711-note-back.is-second{transform:translate(-4px,4px) rotate(-2.2deg)!important;}
+.imp-v718-daily-row .imp-v711-memo-stack .imp-v711-note-back.is-third{transform:translate(-8px,7px) rotate(2.9deg)!important;}
+.imp-v718-daily-row .imp-v711-memo-stack .imp-v711-note-back .imp-v76-sticky-art{filter:none!important;}
+.imp-v718-daily-row .imp-v711-memo-stack .imp-v76-sticky-trigger.imp-v716-swipe-paper{filter:none!important;}
+.imp-v718-my-day{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:11px;min-width:0;padding:4px 0 4px 2px;}
+.imp-v718-my-day h2{font-family:Montserrat,sans-serif;font-size:13px;line-height:1.3;font-weight:800;color:#123F55;margin:0 0 2px;}
+.imp-v718-metric{display:flex;align-items:center;gap:8px;min-width:0;width:100%;}
+.imp-v718-metric strong{font-family:Montserrat,sans-serif;font-size:25px;line-height:1;font-weight:800;letter-spacing:-.8px;color:#00759C;font-variant-numeric:tabular-nums;}
+.imp-v718-metric span{font-family:Montserrat,sans-serif;font-size:10px;line-height:1.3;font-weight:500;color:#587483;}
+.imp-v718-my-day-rule{height:1px;width:100%;max-width:125px;background:#E2EBF0;}
+.imp-v718-agenda-link{border:0;background:transparent;color:#00759C;font-family:Montserrat,sans-serif;font-weight:750;font-size:10.5px;padding:3px 0;cursor:pointer;}
+.imp-v718-agenda-link span{font-size:16px;vertical-align:-1px;}
+@media(max-width:390px){.imp-v718-daily-row{grid-template-columns:minmax(0,1fr) minmax(0,1.14fr);gap:7px}.imp-v718-metric strong{font-size:22px}.imp-v718-metric span{font-size:9px}.imp-v718-my-day h2{font-size:12px}.imp-v718-daily-row .imp-v711-hand-title{font-size:12px!important;}}
+html.impertisi-team-dark .imp-v718-my-day h2{color:#E2F3F8;}
+html.impertisi-team-dark .imp-v718-metric span{color:#B6D2DE;}
+html.impertisi-team-dark .imp-v718-my-day-rule{background:#385567;}
+
+/* V7.19 — Resumo do dia discreto e bloco compacto, sem vazio abaixo. */
+.imp-v718-daily-row{
+  grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);
+  align-items:center;
+  column-gap:10px;
+  margin:7px 0 6px;
+  padding:0 1px;
+}
+.imp-v718-daily-row .imp-v76-notes-row{align-items:center;justify-content:flex-end;}
+.imp-v718-daily-row .imp-v711-memo-stack{
+  width:min(100%,174px);
+  height:auto;
+  aspect-ratio:218/224;
+}
+.imp-v718-daily-row .imp-v711-memo-stack .imp-v76-sticky-trigger{
+  height:100%;
+}
+.imp-v718-my-day{
+  justify-content:center;
+  gap:6px;
+  padding:0 0 0 3px;
+}
+.imp-v718-my-day h2{font-size:11.5px;line-height:1.2;font-weight:750;margin:0 0 3px;}
+.imp-v718-metric{gap:6px;}
+.imp-v718-metric strong{font-size:19px;letter-spacing:-.45px;font-weight:750;}
+.imp-v718-metric span{font-size:9px;line-height:1.25;}
+.imp-v718-my-day-rule{max-width:92px;opacity:.75;}
+.imp-v718-agenda-link{font-size:9.5px;font-weight:700;padding:3px 0 0;}
+.imp-v718-agenda-link span{font-size:13px;}
+.imp-v718-daily-row .imp-v711-memo-stack .imp-v711-note-back.is-second{
+  transform:translate(-3px,3px) rotate(-1.4deg)!important;
+}
+.imp-v718-daily-row .imp-v711-memo-stack .imp-v711-note-back.is-third{
+  transform:translate(-5px,5px) rotate(2.1deg)!important;
+}
+.imp-v718-daily-row .imp-v711-memo-stack .imp-v711-hand-title{font-size:12px!important;}
+.imp-v718-daily-row .imp-v711-memo-stack .imp-v76-sticky-content>span{font-size:10.5px;}
+.imp-v718-daily-row .imp-v711-memo-stack .imp-v76-sticky-content small{font-size:8px;}
+.imp-v718-daily-row .imp-v711-memo-stack .imp-v77-memo-edit svg{width:17px;height:17px;}
+@media(max-width:390px){
+ .imp-v718-daily-row{grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);column-gap:8px;margin:6px 0 5px;}
+ .imp-v718-metric strong{font-size:18px;}
+ .imp-v718-metric span{font-size:8.5px;}
+ .imp-v718-my-day h2{font-size:11px;}
+ .imp-v718-daily-row .imp-v711-memo-stack{width:min(100%,162px);}
+}
+
+/* V7.20 — Home sem rolagem artificial; divisões discretas e Meu dia minimalista. */
+body.imp-v720-home-active #imp-team-v2-shell > main {
+  padding-bottom:calc(64px + env(safe-area-inset-bottom))!important;
+  overflow-x:clip;
+}
+/* A rolagem vertical permanece automaticamente disponível em telas menores. */
+.imp-v74-home-block .imp-v74-stories { margin-bottom:9px; }
+.imp-v720-home-divider {
+  display:block;
+  height:1px;
+  width:76%;
+  margin:8px auto 12px;
+  background:#E1E5E8;
+  border:0;
+  opacity:.82;
+}
+.imp-v720-home-divider.is-before-day {margin:12px auto 10px;}
+.imp-v74-home-block .imp-v74-offer{margin-top:0;}
+.imp-v74-home-block .imp-v718-daily-row{margin-top:0;margin-bottom:0;}
+.imp-v74-home-block .imp-v718-my-day{gap:6px;}
+.imp-v74-home-block .imp-v718-my-day h2{
+  font-size:12px!important;
+  font-weight:750!important;
+  line-height:1.2!important;
+  margin:0 0 6px!important;
+  text-transform:none;
+}
+.imp-v74-home-block .imp-v718-metric strong{
+  color:#88959D!important;
+  font-size:19px!important;
+  font-weight:700;
+  letter-spacing:0!important;
+  min-width:12px;
+}
+.imp-v74-home-block .imp-v718-metric strong.has-appointments{
+  color:#00759C!important;
+}
+.imp-v74-home-block .imp-v718-agenda-link{
+  background:none!important;
+  border:none!important;
+  box-shadow:none!important;
+  font-size:10px!important;
+  font-weight:500!important;
+  color:#87939A!important;
+  padding:4px 0!important;
+  text-decoration:none!important;
+  line-height:1.3;
+}
+.imp-v74-home-block .imp-v718-agenda-link:focus-visible{
+  outline:2px solid #00759C;outline-offset:3px;border-radius:2px;
+}
+html.impertisi-team-dark .imp-v720-home-divider{background:#45616E;}
+html.impertisi-team-dark .imp-v74-home-block .imp-v718-metric strong{color:#A5B3BC!important;}
+html.impertisi-team-dark .imp-v74-home-block .imp-v718-metric strong.has-appointments{color:#78D5F0!important;}
+html.impertisi-team-dark .imp-v74-home-block .imp-v718-agenda-link{color:#ABBDC7!important;}
+
+/* V7.21 — Respiro equilibrado entre Flashes, aceite e resumo diário. */
+.imp-v74-home-block .imp-v720-home-divider {
+  margin:16px auto 19px;
+}
+.imp-v74-home-block .imp-v720-home-divider.is-before-day {
+  margin:19px auto 18px;
+}
+.imp-v74-home-block .imp-v718-my-day h2 {
+  text-transform:none!important;
+}
+@media(max-height:700px){
+  .imp-v74-home-block .imp-v720-home-divider {margin:12px auto 14px;}
+  .imp-v74-home-block .imp-v720-home-divider.is-before-day {margin:14px auto 12px;}
+}
+
+/* V7.22 — Corrige rolagem fantasma em telas do Equipe.
+   O main legado usava min-height:100dvh E tinha barra/cabeçalho externos,
+   produzindo scroll mesmo quando todo o conteudo ja cabia na viewport.
+   Deixe o conteudo definir a altura, preservando scroll natural quando necessario.
+   Nao altere a rolagem dos paineis internos (Agenda, Carteira, orcamento, modais). */
+#imp-team-v2-shell > main {
+  min-height: 0 !important;
+  height: auto;
+  overflow-x: clip;
+}
+/* A area de navegacao e fixa; padding suficiente e apenas quando necessario.
+   Sem criar um andar vazio ao fim da Home. */
+body.imp-v720-home-active #imp-team-v2-shell > main {
+  min-height: 0 !important;
+  padding-bottom: calc(68px + env(safe-area-inset-bottom)) !important;
+}
+/* Evita rolagem lateral provocada por sombras/camadas do post-it. */
+#imp-team-v2-shell { max-width: 100%; overflow-x: clip; }
+
+/* V7.23 — post-it ligeiramente maior e acesso à agenda discreto. */
+.imp-v74-home-block .imp-v718-daily-row .imp-v711-memo-stack {width:min(100%,190px)!important;}
+.imp-v74-home-block .imp-v718-daily-row {grid-template-columns:minmax(0,1fr) minmax(0,1.20fr);}
+.imp-v74-home-block .imp-v718-agenda-link {display:inline-flex!important;align-items:center;justify-content:center;width:max-content;min-height:28px;padding:5px 11px!important;border:1px solid #D9E0E4!important;border-radius:999px!important;color:#77838A!important;background:transparent!important;box-shadow:none!important;text-transform:lowercase!important;font-weight:550!important;}
+.imp-v74-home-block .imp-v718-agenda-link:hover {background:#F5F8F9!important;}
+html.impertisi-team-dark .imp-v74-home-block .imp-v718-agenda-link{border-color:#49616C!important;color:#C5D2D8!important;}
+@media(max-width:390px){.imp-v74-home-block .imp-v718-daily-row .imp-v711-memo-stack{width:min(100%,180px)!important;}}
+/* V7.23 — a tela de suporte ganhou uma introdução, preservando o formulário legado. */
+.imp-v723-support-intro{max-width:600px;margin:12px auto 18px;padding:0 16px;font-family:Montserrat,sans-serif;color:#143F55;}
+.imp-v723-support-hero{border:1px solid #DCECF3;border-radius:20px;padding:19px 17px;background:linear-gradient(135deg,#F3FAFD,#EAF5FB);display:flex;align-items:center;gap:12px;}
+.imp-v723-support-hero-icon{display:grid;place-items:center;flex:none;width:43px;height:43px;border-radius:14px;background:#D7EEF8;color:#00759C;}
+.imp-v723-support-hero-icon svg{width:23px;height:23px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;}
+.imp-v723-support-hero h2{font-size:16px;font-weight:800;margin:0 0 4px;line-height:1.3;}
+.imp-v723-support-hero p{font-size:11px;color:#638397;line-height:1.5;margin:0;}
+.imp-v723-support-help{font-size:11px;font-weight:700;margin:18px 1px 10px;}
+.imp-v723-support-categories{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;}
+.imp-v723-support-categories button{min-height:62px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:7px;border:1px solid #E0EAF0;border-radius:13px;background:#FFF;color:#42677A;font-family:Montserrat,sans-serif;font-size:10px;font-weight:650;cursor:pointer;}
+.imp-v723-support-categories button svg{width:19px;height:19px;color:#00759C;stroke-width:1.8;}
+.imp-v723-support-categories button:focus-visible{outline:2px solid #00759C;outline-offset:2px;}
+.imp-v723-support-action{width:100%;margin-top:13px;padding:12px;border:none;border-radius:12px;background:#00759C;color:#FFF;font-family:Montserrat,sans-serif;font-weight:750;font-size:12px;cursor:pointer;}
+.imp-v723-support-footnote{display:block;margin:8px 1px 0;color:#8DA4B1;font-size:9px;line-height:1.5;}
+html.impertisi-team-dark .imp-v723-support-hero{background:#203B4B;border-color:#3D5A68;}
+html.impertisi-team-dark .imp-v723-support-intro{color:#EDF8FD;}
+html.impertisi-team-dark .imp-v723-support-categories button{background:#1B3340;color:#D2E2EC;border-color:#395A69;}
+
+/* V7.27 — histórico como ação secundária abaixo da régua de três indicadores */
+#imp-team-v2-shell [data-imp-v57-operational-host] .impertisi-os-filters {
+  margin-bottom: 2px !important;
+}
+.imp-v727-history-action-host {
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+  margin: 2px 0 14px;
+}
+.imp-v727-history-trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: 1px solid #E2E9ED;
+  background: #FFFFFF;
+  color: #758C9A;
+  padding: 5px 11px;
+  min-height: 28px;
+  border-radius: 999px;
+  font-family: Montserrat, sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color .18s, color .18s;
+}
+.imp-v727-history-trigger:hover,
+.imp-v727-history-trigger:focus-visible { color: #00759C; border-color: #AFCFDC; }
+.imp-v727-history-trigger img { width: 14px; height: 14px; object-fit: contain; opacity: .64; }
+.imp-v727-history-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483500;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  background: rgba(7, 31, 45, .42);
+  font-family: Montserrat, sans-serif;
+  animation: imp-v727-backdrop .18s ease-out;
+}
+.imp-v727-history-sheet {
+  width: 100%;
+  max-width: 550px;
+  max-height: min(76dvh, 740px);
+  min-height: 260px;
+  display: flex;
+  flex-direction: column;
+  padding: 10px 19px max(18px, env(safe-area-inset-bottom));
+  background: #FFFFFF;
+  border-radius: 22px 22px 0 0;
+  color: #153F55;
+  box-shadow: 0 -10px 40px rgba(8, 38, 55, .12);
+  animation: imp-v727-sheet-in .26s cubic-bezier(.22,1,.36,1);
+}
+.imp-v727-sheet-handle { width: 38px; height: 4px; border-radius: 99px; background: #D9E5EA; margin: 0 auto 16px; flex: 0 0 auto; }
+.imp-v727-history-topline { display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; }
+.imp-v727-history-topline h3 { margin: 0; font-size: 17px; font-weight: 800; color: #073F5D; text-transform: lowercase; }
+.imp-v727-history-topline p { margin: 5px 0 0; font-size: 10px; color: #8098A5; }
+.imp-v727-history-close { border: 0; background: #F3F7F8; color: #6E8794; font-size: 24px; line-height: 1; width: 31px; height: 31px; border-radius: 50%; cursor: pointer; }
+.imp-v727-history-context { margin: 19px 0 12px; padding: 11px 12px; font-size: 10px; line-height: 1.55; color: #758D9C; background: #F5F8F9; border-radius: 11px; }
+.imp-v727-history-records { flex: 1; min-height: 50px; overflow: auto; overscroll-behavior: contain; padding: 1px 0 8px; }
+.imp-v727-history-entry { border: 1px solid #E2EAF0; border-radius: 13px; padding: 13px 14px; display: flex; flex-direction: column; gap: 5px; margin-bottom: 8px; }
+.imp-v727-history-entry strong { font-size: 12px; color: #164F6B; }
+.imp-v727-history-entry span { font-size: 10px; color: #8299A7; }
+.imp-v727-history-empty { text-align: center; padding: 30px 12px; color: #8BA0AD; font-size: 11px; }
+.imp-v727-history-support { flex: 0 0 auto; margin-top: 10px; border: 1px solid #D9E5EC; border-radius: 12px; background: white; color: #00759C; padding: 12px 10px; font: 600 10px Montserrat, sans-serif; cursor: pointer; }
+@keyframes imp-v727-backdrop { from { opacity: 0; } to { opacity: 1; } }
+@keyframes imp-v727-sheet-in { from { transform: translateY(40px); opacity: .75; } to { transform: translateY(0); opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .imp-v727-history-overlay, .imp-v727-history-sheet { animation: none !important; }
+}
+
+/* V7.30 — indicador independente, usando exatamente a geometria da revisão.
+   Os filtros antigos mantêm a lógica de estado e as contagens, sem renderização. */
+#imp-team-v2-shell [data-imp-v57-operational-host] .impertisi-os-filters {
+  display: none !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host] .imp-v727-history-action-host {
+  width: 100%;
+  display: block;
+  margin: 16px 0 14px;
+}
+.imp-v730-operational-controls {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  width: 100%;
+  gap: 7px;
+}
+.imp-v730-status-strip {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  width: 100%;
+  height: 60px;
+  overflow: hidden;
+  background: #FFFFFF;
+  border: 1px solid #E3EBEF;
+  border-radius: 14px;
+}
+.imp-v730-status-item,
+.imp-v730-status-item[aria-pressed="true"] {
+  -webkit-appearance: none;
+  appearance: none;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-width: 0;
+  height: 100%;
+  margin: 0;
+  padding: 5px 3px;
+  border: 0;
+  border-right: 0;
+  border-radius: 0;
+  outline: 0;
+  background: #FFFFFF;
+  color: #214F66;
+  box-shadow: none;
+  font-family: Montserrat,sans-serif;
+  text-align: center;
+  cursor: pointer;
+}
+/* V7.31: a divisória pertence ao próximo segmento, nunca ao ativo.
+   Quando qualquer um dos lados está selecionado, escondemos a reta
+   para que apenas a curva contínua da seleção permaneça visível. */
+.imp-v730-status-item + .imp-v730-status-item::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 1px;
+  background: #E9EFF2;
+  pointer-events: none;
+}
+.imp-v730-status-item[aria-pressed="true"]::before,
+.imp-v730-status-item[aria-pressed="true"] + .imp-v730-status-item::before {
+  display: none;
+}
+.imp-v730-status-item > strong {
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.35;
+  color: #214F66;
+  font-variant-numeric: tabular-nums;
+}
+.imp-v730-status-item > span {
+  font-size: 9px;
+  font-weight: 400;
+  line-height: 1.35;
+  color: #8A9DAB;
+  white-space: nowrap;
+}
+/* Contorno da seleção acima das linhas, com curvatura limpa nos dois lados. */
+.imp-v730-status-item[aria-pressed="true"]::after {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border: 1px solid #E3EBEF;
+  border-radius: 13px;
+  pointer-events: none;
+  z-index: 1;
+}
+.imp-v730-status-item:focus-visible::after {
+  border-color: #00759C;
+}
+.imp-v730-operational-controls > .imp-v727-history-trigger {
+  align-self: flex-end;
+}
+
+/* V7.33 — Histórico em linha, utilizando a lista original de OS. */
+.imp-v733-history-inline-heading {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  padding:13px 2px 0;
+  font-family:Montserrat,sans-serif;
+}
+.imp-v733-history-inline-heading strong {
+  color:#123E56;
+  font-size:12px;
+  font-weight:750;
+  text-transform:lowercase;
+}
+.imp-v733-history-inline-heading button {
+  border:0;
+  background:transparent;
+  color:#7B929F;
+  font:600 10px Montserrat,sans-serif;
+  padding:5px 0;
+  cursor:pointer;
+}
+.imp-v733-history-inline-heading button:focus-visible {outline:2px solid #00759C;outline-offset:3px;}
+
+/* V7.34 — Simulações: cartões compactos sem blocos cinzas internos.
+   Não substitui os cards React nem altera o agendamento existente. */
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] .imp-v734-legacy-summary {
+  display: none !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] .imp-v734-summary-host {
+  display: block;
+  margin: 15px 0 12px;
+}
+.imp-v734-summary-strip {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  min-height: 60px;
+  border: 1px solid #E3EBEF;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #FFF;
+}
+.imp-v734-summary-item {
+  min-height: 60px;
+  padding: 10px 4px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  text-align: center;
+}
+.imp-v734-summary-item:not(:last-child) { border-right: 1px solid #E9EFF2; }
+.imp-v734-summary-item strong {
+  color: #214F66;
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+.imp-v734-summary-item span {color:#8A9DAB;font-size:9px;line-height:1.25;}
+
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] article {
+  display: grid !important;
+  grid-template-columns: minmax(0,1fr) auto !important;
+  column-gap: 12px !important;
+  row-gap: 10px !important;
+  padding: 13px 14px !important;
+  border: 1px solid #E3EBEF !important;
+  border-radius: 15px !important;
+  background: #FFF !important;
+  box-shadow: none !important;
+  overflow: hidden;
+}
+/* Linha superior: identificador discreto + situação. */
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] article > div:first-child {
+  grid-column: 1/-1;
+  grid-row: 1;
+  margin: 0 !important;
+  align-items: start !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] article > div:first-child p:first-child {
+  font-size: 8px !important;
+  color: #93A7B2 !important;
+  font-weight: 600 !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] article > div:first-child p:nth-child(2) {
+  font-size: 10px !important;
+  color: #688393 !important;
+  font-weight: 700 !important;
+  margin-top: 2px !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] article > div:first-child > span {
+  background: #EAF5FB !important;
+  color: #00759C !important;
+  font-size: 9px !important;
+  padding: 5px 9px !important;
+}
+/* Mostra o cliente primeiro e o item/serviço como descrição abaixo. */
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] article > div:nth-child(2) {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  display: flex !important;
+  flex-direction: column-reverse !important;
+  gap: 5px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  min-width: 0;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] article > div:nth-child(2) p:nth-child(2) {
+  color: #214F66 !important;
+  font-size: 12px !important;
+  font-weight: 750 !important;
+  line-height: 1.5 !important;
+  margin: 0 !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] article > div:nth-child(2) p:first-child {
+  color: #7B94A2 !important;
+  font-size: 11px !important;
+  font-weight: 500 !important;
+  line-height: 1.5 !important;
+  margin: 0 !important;
+}
+/* Valor e botão real de agendamento dividem a linha inferior. */
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] article > div:nth-child(3) {
+  grid-column: 1;
+  grid-row: 3;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  align-items: flex-start !important;
+  gap: 4px !important;
+  margin: 0 !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] article > div:nth-child(3) > p {
+  font-size: 9px !important;
+  color: #8A9DAB !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] article > div:nth-child(3) > div p:first-child {
+  display: none !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] article > div:nth-child(3) > div p:nth-child(2) {
+  color: #00759C !important;
+  font-size: 16px !important;
+  font-weight: 800 !important;
+  margin: 0 !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] article > button:last-child {
+  grid-column: 2;
+  grid-row: 3;
+  justify-self: end !important;
+  align-self: center !important;
+  margin: 0 !important;
+  width: auto !important;
+  min-width: 100px !important;
+  height: 36px !important;
+  padding: 0 13px !important;
+  border: 1px solid #C7E5F0 !important;
+  background: #EAF5FB !important;
+  color: #00759C !important;
+  border-radius: 10px !important;
+  box-shadow: none !important;
+  font-size: 0 !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] article > button:last-child:not(:disabled)::after {
+  content: "Agendar";
+  font-size: 11px;
+  font-weight: 750;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] article > button:last-child:disabled {
+  font-size: 9px !important;
+  max-width: 160px;
+  min-width: 0 !important;
+  opacity: .65;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] article[hidden] {display:none !important;}
+@media (max-width: 355px) {
+  #imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] article {padding:12px !important;column-gap:7px !important;}
+  #imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] article > button:last-child:not(:disabled) {min-width:85px !important;padding:0 8px !important;}
+}
+
+/* V7.35 — cards de simulações no formato solicitado pelo usuário */
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] article[data-imp-v735-enhanced="true"] {
+  display:block !important;
+  padding:14px 15px !important;
+  border:1px solid #DCE7ED !important;
+  border-radius:16px !important;
+  background:#FFF !important;
+  box-shadow:none !important;
+  overflow:hidden;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] article[data-imp-v735-enhanced="true"] > :not(.imp-v735-card-shell) {
+  display:none !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] .imp-v735-card-shell {
+  display:grid;
+  gap:8px;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] .imp-v735-top {
+  display:flex;
+  align-items:flex-start;
+  justify-content:space-between;
+  gap:10px;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] .imp-v735-meta {
+  min-width:0;
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:0;
+  color:#8FA1AE;
+  font-size:10px;
+  line-height:1.4;
+  text-transform:uppercase;
+  letter-spacing:.04em;
+  font-weight:700;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] .imp-v735-label::after {
+  content:" - ";
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] .imp-v735-number {
+  color:#587181;
+  font-weight:800;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] .imp-v735-number::after {
+  content:" · ";
+  color:#A8B8C1;
+  font-weight:600;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] .imp-v735-date {
+  color:#8FA1AE;
+  text-transform:none;
+  letter-spacing:0;
+  font-weight:600;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] .imp-v735-status {
+  flex:none;
+  background:#EAF5FB;
+  color:#00759C;
+  border-radius:999px;
+  padding:5px 10px;
+  font-size:10px;
+  line-height:1;
+  font-weight:800;
+  text-transform:capitalize;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] .imp-v735-middle {
+  display:flex;
+  align-items:flex-start;
+  justify-content:space-between;
+  gap:10px;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] .imp-v735-client {
+  margin:0;
+  min-width:0;
+  color:#214F66;
+  font-size:14px;
+  line-height:1.3;
+  font-weight:800;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] .imp-v735-amount {
+  margin:0;
+  flex:none;
+  color:#6F8290;
+  font-size:16px;
+  line-height:1.2;
+  font-weight:800;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] .imp-v735-service {
+  margin:0;
+  color:#5F7482;
+  font-size:12px;
+  line-height:1.4;
+  font-weight:600;
+}
+@media (max-width: 355px) {
+  #imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] .imp-v735-meta {font-size:9px;}
+  #imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] .imp-v735-client {font-size:13px;}
+  #imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] .imp-v735-amount {font-size:15px;}
+  #imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] .imp-v735-service {font-size:11px;}
+}
+
+/* V7.36 — visual final enxuto das simulações, 5 pílulas e seleção azul. */
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] > button:nth-of-type(1) {
+  display:none !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] article[data-imp-v736-number] {
+  padding:12px 14px !important;
+  border:1px solid #E3EBEF !important;
+  background:#FFFFFF !important;
+  border-radius:15px !important;
+  box-shadow:none !important;
+  cursor:pointer;
+  transition:background-color .16s ease,border-color .16s ease;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] article[data-imp-v736-number].imp-v736-selected {
+  background:#EAF5FB !important;
+  border-color:#B5DEEC !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] article[data-imp-v736-number]:focus-visible {
+  outline:2px solid #00759C;
+  outline-offset:2px;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] article[data-imp-v736-number] .imp-v735-card-shell {
+  gap:7px !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] .imp-v735-meta {
+  font-size:9px !important;
+  color:#A2AFB6 !important;
+  font-weight:500 !important;
+  letter-spacing:0 !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] .imp-v735-label,
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] .imp-v735-number,
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] .imp-v735-date {
+  font-size:9px !important;
+  color:#9AAAB4 !important;
+  font-weight:500 !important;
+  text-transform:none !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] .imp-v735-label {text-transform:uppercase !important;}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] .imp-v735-middle {
+  align-items:baseline !important;
+  margin-top:1px;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] .imp-v735-client {
+  font-size:13px !important;
+  font-weight:800 !important;
+  color:#214F66 !important;
+  overflow-wrap:anywhere;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] .imp-v735-amount {
+  font-size:13px !important;
+  font-weight:700 !important;
+  color:#7C8A93 !important;
+  white-space:nowrap;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] .imp-v735-service {
+  font-size:10px !important;
+  font-weight:400 !important;
+  color:#9CACB5 !important;
+  line-height:1.45 !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] .imp-v735-status {
+  padding:5px 9px !important;
+  font-size:9px !important;
+  border:1px solid #B9DDF4 !important;
+  background:#E8F4FF !important;
+  color:#0B6FA4 !important;
+  white-space:nowrap;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] article[data-imp-v736-status="Em contato"] .imp-v735-status {
+  background:#FFF4D8 !important;
+  color:#B7791F !important;
+  border-color:#F3D18B !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] article[data-imp-v736-status="Agendado"] .imp-v735-status {
+  background:#E6F6EC !important;
+  color:#1F8A4C !important;
+  border-color:#A9D9BB !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] article[data-imp-v736-status="Perdido"] .imp-v735-status {
+  background:#FDEBEC !important;
+  color:#C2414D !important;
+  border-color:#F3B8BE !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] article[data-imp-v736-status="Simulado"] .imp-v735-status,
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] article[data-imp-v736-status="Somente neste dispositivo"] .imp-v735-status {
+  background:#F1F3F5 !important;
+  color:#6B7280 !important;
+  border-color:#D5D9DE !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] .imp-v736-actions {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:8px;
+  border-top:1px solid #D4E7EF;
+  margin-top:4px;
+  padding-top:10px;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] .imp-v736-action {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:6px;
+  min-height:63px;
+  border:0;
+  border-radius:9px;
+  background:rgba(255,255,255,.55);
+  color:#00759C;
+  font-size:10px;
+  font-weight:700;
+  cursor:pointer;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] .imp-v736-action-contato {color:#B7791F;}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] .imp-v736-action-abandonar {color:#C2414D;}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] .imp-v736-action:disabled {
+  opacity:.35;
+  cursor:not-allowed;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] article[data-imp-v736-number][hidden] {display:none !important;}
+@media (prefers-reduced-motion:reduce) {
+  #imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] article[data-imp-v736-number] {transition:none !important;}
+}
+
+/* V7.37: desenhos originais enviados pelo usuário, sem ícones substitutos. */
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] .imp-v736-action .imp-v737-official-action-icon {
+  display:block !important;
+  width:23px !important;
+  height:23px !important;
+  object-fit:contain;
+  flex:none;
+}
+
+/* V7.38 — transição conforme referência de vídeo: card troca de face,
+   mantém sua altura, sem abrir área extra abaixo dos dados. */
+#imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) article[data-imp-v736-number] {
+  position:relative;
+  min-height:96px !important;
+  padding:0 !important;
+  overflow:hidden;
+  background:#FFF !important;
+  border-color:#E3EBEF !important;
+  transition:background-color .27s ease,border-color .27s ease,box-shadow .27s ease !important;
+}
+#imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) article[data-imp-v736-number].imp-v736-selected {
+  background:#00759C !important;
+  border-color:#00759C !important;
+  box-shadow:0 5px 15px rgba(0,117,156,.12) !important;
+}
+#imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) article[data-imp-v736-number] > .imp-v735-card-shell {
+  position:relative !important;
+  display:block !important;
+  padding:0 !important;
+  min-height:96px;
+  width:100%;
+  perspective:700px;
+}
+#imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) .imp-v738-face {
+  display:flex !important;
+  flex-direction:column;
+  box-sizing:border-box;
+  width:100%;
+  min-height:96px;
+  transition:opacity .22s ease,transform .29s cubic-bezier(.22,.65,.25,1),visibility .29s;
+  backface-visibility:hidden;
+}
+#imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) .imp-v738-front {
+  position:relative;
+  gap:7px;
+  padding:12px 14px;
+  opacity:1;
+  visibility:visible;
+  transform:rotateX(0deg) scale(1);
+  transform-origin:50% 50%;
+}
+#imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) .imp-v738-back {
+  position:absolute;
+  inset:0;
+  display:grid !important;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  align-items:center;
+  justify-items:center;
+  gap:4px;
+  padding:9px 12px;
+  opacity:0;
+  visibility:hidden;
+  pointer-events:none;
+  transform:rotateX(-12deg) translateY(5px) scale(.96);
+}
+#imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) .imp-v736-selected .imp-v738-front {
+  opacity:0;
+  visibility:hidden;
+  pointer-events:none;
+  transform:rotateX(12deg) translateY(-5px) scale(.96);
+}
+#imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) .imp-v736-selected .imp-v738-back {
+  opacity:1;
+  visibility:visible;
+  pointer-events:auto;
+  transform:rotateX(0deg) translateY(0) scale(1);
+}
+#imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) .imp-v738-back .imp-v736-action {
+  width:100%;
+  min-height:76px;
+  padding:4px 2px;
+  background:transparent !important;
+  color:#FFF !important;
+  border:0 !important;
+  box-shadow:none !important;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:5px;
+}
+#imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) .imp-v738-icon-ring {
+  width:38px;
+  height:38px;
+  border:1px solid rgba(255,255,255,.72);
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+#imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) .imp-v738-back .imp-v737-official-action-icon {
+  width:22px !important;
+  height:22px !important;
+  filter:brightness(0) invert(1);
+}
+#imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) .imp-v738-action-label {
+  color:#FFF;
+  font-size:10px;
+  font-weight:700;
+  line-height:1.2;
+}
+#imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) .imp-v738-back .imp-v736-action:disabled {opacity:.45;}
+#imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) .imp-v738-back .imp-v736-action:active:not(:disabled) {transform:scale(.94);}
+@media(prefers-reduced-motion:reduce){
+  #imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) article[data-imp-v736-number],
+  #imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) .imp-v738-face {transition:none !important;transform:none !important;}
+}
+
+/* V7.39 — vidro azul fosco com conteúdo presente atrás e ações em pop sequencial.
+   Mantém a área do card, sem expansão e sem substituir os SVGs originais. */
+#imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) article[data-imp-v736-number] {
+  isolation:isolate;
+  background:#fff !important;
+  transition:border-color .28s ease,box-shadow .28s ease !important;
+}
+#imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) article[data-imp-v736-number].imp-v736-selected {
+  background:#fff !important;
+  border-color:#7CC6E0 !important;
+  box-shadow:0 6px 16px rgba(0,117,156,.13) !important;
+}
+#imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) article[data-imp-v736-number] > .imp-v735-card-shell {
+  isolation:isolate;
+  perspective:none !important;
+}
+/* Conteúdo continua por baixo: esmaecimento + desfoque, sem esconder a face. */
+#imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) .imp-v738-front {
+  position:relative;
+  z-index:0;
+  opacity:1 !important;
+  visibility:visible !important;
+  filter:blur(0);
+  transform:scale(1) !important;
+  transition:filter .34s cubic-bezier(.2,.72,.24,1),opacity .34s ease !important;
+  will-change:filter;
+}
+#imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) .imp-v736-selected .imp-v738-front {
+  opacity:.45 !important;
+  visibility:visible !important;
+  filter:blur(5.5px);
+  transform:scale(1) !important;
+  pointer-events:none;
+}
+/* Vidro azulado translúcido aplicado entre texto e ícones. */
+#imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) .imp-v735-card-shell::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  border-radius:inherit;
+  background:linear-gradient(125deg,rgba(225,246,255,.6),rgba(50,153,198,.57) 57%,rgba(1,102,152,.63));
+  backdrop-filter:blur(3.5px) saturate(1.3);
+  -webkit-backdrop-filter:blur(3.5px) saturate(1.3);
+  opacity:0;
+  visibility:hidden;
+  pointer-events:none;
+  z-index:1;
+  transition:opacity .30s ease,visibility .30s;
+}
+#imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) .imp-v736-selected .imp-v735-card-shell::after {
+  opacity:1;
+  visibility:visible;
+}
+/* A área das ações permanece sobreposta sem alterar a altura do card. */
+#imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) .imp-v738-back {
+  z-index:2;
+  transform:none !important;
+  transition:opacity .15s ease .10s,visibility .15s !important;
+  padding:8px 12px !important;
+  gap:7px !important;
+}
+#imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) .imp-v736-selected .imp-v738-back {
+  transform:none !important;
+  opacity:1;
+  visibility:visible;
+}
+#imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) .imp-v738-back .imp-v736-action {
+  border:1px solid rgba(255,255,255,.63) !important;
+  border-radius:10px !important;
+  background:rgba(255,255,255,.82) !important;
+  box-shadow:0 4px 12px rgba(9,75,108,.12) !important;
+  min-width:0;
+  width:100%;
+  min-height:67px;
+  padding:5px 3px !important;
+  opacity:0;
+  transform:translateY(14px) scale(.75);
+  transition:opacity .18s ease,transform .43s cubic-bezier(.18,1.4,.38,1),background-color .16s ease !important;
+  will-change:transform,opacity;
+}
+#imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) .imp-v736-selected .imp-v738-back .imp-v736-action {
+  opacity:1;
+  transform:translateY(0) scale(1);
+}
+#imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) .imp-v736-selected .imp-v738-back .imp-v736-action:nth-child(1) {transition-delay:.15s !important;}
+#imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) .imp-v736-selected .imp-v738-back .imp-v736-action:nth-child(2) {transition-delay:.21s !important;}
+#imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) .imp-v736-selected .imp-v738-back .imp-v736-action:nth-child(3) {transition-delay:.27s !important;}
+#imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) .imp-v738-back .imp-v736-action:active:not(:disabled) {
+  transform:translateY(1px) scale(.96) !important;
+}
+/* Retangular, não circular. Preserva o desenho oficial dos SVGs. */
+#imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) .imp-v738-icon-ring {
+  width:37px !important;
+  height:32px !important;
+  border-radius:7px !important;
+  background:rgba(0,117,156,.075);
+  border:1px solid rgba(0,117,156,.12);
+}
+#imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) .imp-v738-back .imp-v737-official-action-icon {
+  filter:none !important;
+  width:23px !important;
+  height:23px !important;
+}
+#imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) .imp-v738-action-label {
+  color:#006F98 !important;
+  font-size:9px !important;
+  font-weight:800 !important;
+  white-space:nowrap;
+}
+#imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) .imp-v738-back .imp-v736-action:disabled {
+  opacity:.38 !important;
+}
+@media (prefers-reduced-motion:reduce) {
+  #imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) .imp-v738-front,
+  #imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) .imp-v735-card-shell::after,
+  #imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) .imp-v738-back,
+  #imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) .imp-v738-back .imp-v736-action {
+    transition:none !important;
+    transition-delay:0s !important;
+  }
+}
+
+
+/* V7.39 revisada a partir do ZIP local do usuario (18/11).
+   Origem: componentes reais, sem sobrescrever calculos ou dados. */
+
+/* As duas reguas operacionais usam markup DIFERENTE:
+   Minhas OS = .imp-v730-status-item > strong
+   Simulacoes = .imp-v734-summary-item > strong */
+#imp-team-v2-shell .imp-v730-status-strip .imp-v730-status-item > strong,
+#imp-team-v2-shell .imp-v734-summary-strip .imp-v734-summary-item > strong {
+  font-family: var(--font-impertisi-jakarta), "Plus Jakarta Sans", sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 800 !important;
+  line-height: 1.15 !important;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Rótulos dos produtos: seletor no ItemCard real, inclusive nomes longos. */
+.imp-v63-quote-screen .imp-team-product-label,
+.impertisi-quote-root .imp-team-product-label,
+.imp-v70-quote-root .imp-team-product-label {
+  font-family: var(--font-impertisi-jakarta), "Plus Jakarta Sans", Arial, sans-serif !important;
+  font-size: 11px !important;
+  font-weight: 500 !important;
+  line-height: 13px !important;
+  letter-spacing: 0 !important;
+  white-space: normal !important;
+  overflow-wrap: break-word;
+}
+
+/* Nenhuma altura arbitraria de 224px no 'meu dia': a sincronizacao usa a
+   area desenhada no <rect> do SVG de notas (veja HomeLandingExtras). */
+.imp-v74-home-block .imp-v718-daily-row {
+  display: grid !important;
+  grid-template-columns: minmax(0,1fr) minmax(0,1.12fr) !important;
+  align-items: start !important;
+  gap: 9px !important;
+  margin: 13px 0 22px !important;
+}
+.imp-v74-home-block .imp-v718-daily-row .imp-v76-notes-row {
+  display: flex !important;
+  align-items: flex-start !important;
+  justify-content: flex-end !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: visible;
+}
+.imp-v74-home-block .imp-v718-daily-row .imp-v711-memo-stack {
+  width: min(100%,183px) !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  aspect-ratio: 218 / 224;
+  align-self: flex-start;
+}
+.imp-v74-home-block .imp-v718-daily-row .imp-v711-memo-stack .imp-v76-sticky-trigger {
+  height: 100% !important;
+  min-height: 0 !important;
+}
+.imp-v74-home-block .imp-v718-daily-row .imp-v718-my-day {
+  display: flex !important;
+  align-self: start !important;
+  align-items: stretch !important;
+  justify-content: space-between !important;
+  height: auto; /* ajustada pelo retangulo real do papel */
+  min-height: 0 !important;
+  max-height: none !important;
+  box-sizing: border-box;
+  padding: 9px 8px !important;
+  gap: 5px !important;
+  border: 1px solid #E2E9ED;
+  border-radius: 18px;
+  background: linear-gradient(150deg,#F5F7F8,#ECEFF1);
+  box-shadow: 0 2px 5px rgba(26,56,71,.05);
+}
+.imp-v74-home-block .imp-v718-my-day h2 {
+  font-family: var(--font-impertisi-jakarta),"Plus Jakarta Sans",sans-serif;
+  font-size: 12px !important;
+  font-weight: 800 !important;
+  line-height: 1.2 !important;
+  margin: 0 !important;
+  color: #193E52;
+}
+.imp-v74-home-block .imp-v718-my-day .imp-v718-metric {
+  display: grid !important;
+  grid-template-columns: minmax(0,1fr) auto !important;
+  align-items: center !important;
+  min-height: 37px !important;
+  gap: 3px !important;
+  padding: 5px 7px !important;
+  border: 1px solid #fff !important;
+  border-radius: 11px !important;
+  background: rgba(255,255,255,.84) !important;
+}
+.imp-v74-home-block .imp-v718-my-day .imp-v718-metric span {grid-column:1;grid-row:1;font-size:9px !important;line-height:1.2 !important;font-weight:600 !important;color:#4E6470;}
+.imp-v74-home-block .imp-v718-my-day .imp-v718-metric strong {grid-column:2;grid-row:1;font-size:21px !important;font-weight:800 !important;line-height:1 !important;color:#00759C !important;letter-spacing:-.035em;}
+.imp-v74-home-block .imp-v718-my-day .imp-v718-my-day-rule {display:none;}
+.imp-v74-home-block .imp-v718-my-day .imp-v718-agenda-link {
+  display:flex !important;align-items:center !important;justify-content:center !important;width:100% !important;min-height:27px !important;
+  margin:0 !important;padding:4px 5px !important;border:0 !important;border-radius:9px !important;
+  background:#00759C !important;color:#fff !important;font-size:10px !important;font-weight:700 !important;line-height:1.2 !important;
+  box-shadow:none;
+}
+@media(max-width:355px){
+ .imp-v74-home-block .imp-v718-daily-row{gap:6px;}
+ .imp-v74-home-block .imp-v718-daily-row .imp-v711-memo-stack{width:min(100%,165px)!important;}
+ .imp-v74-home-block .imp-v718-my-day{padding:7px 6px;gap:4px;}
+ .imp-v74-home-block .imp-v718-my-day .imp-v718-metric{padding:4px 5px;min-height:34px;}
+}
+
+/* Uma curva unica mais larga, baixa e sem bico, com tangentes horizontais nas
+   extremidades e no topo. A base da forma sobrepoe 6px a barra. */
+.imp-v2-navigation .imp-v2-bottom-bar {
+  position:relative;
+  background:#00759C !important;
+  border-top:0 !important;
+  box-shadow:none !important;
+}
+.imp-v2-navigation .imp-v2-bottom-bar::before {
+  content:"";
+  position:absolute;
+  left:50%;top:-32px;
+  width:160px !important;height:38px !important;
+  transform:translateX(-50%);
+  background:#00759C !important;
+  clip-path:path("M0 32 C20 32 30 29 41 23 C52 15 56 8 66 5 C75 2 85 2 94 5 C104 8 108 15 119 23 C130 29 140 32 160 32 L160 38 L0 38 Z") !important;
+  border:0;box-shadow:none;pointer-events:none;z-index:0;
+}
+.imp-v2-navigation .imp-v2-fab {z-index:3;}
+
+/* Preserva a exceção gráfica aprovada do calendário (não usa Jakarta). */
+.imp-v74-home-block .imp-v73-calendar-month,
+.imp-v74-home-block .imp-v73-calendar-day {
+  font-family: var(--font-calendar-original), Montserrat, Arial, sans-serif !important;
+  font-weight: 900 !important;
+}
+.imp-v74-home-block .imp-v73-calendar-day {
+  -webkit-text-stroke: .55px currentColor;
+  text-shadow: .18px 0 currentColor, -.18px 0 currentColor;
+}
+/* Amarelo discreto nas notas, sem substituir o SVG nem bloquear edição. */
+.imp-v74-home-block .imp-v718-daily-row .imp-v711-memo-stack .imp-v76-sticky-art {
+  filter: saturate(.55) brightness(1.025) !important;
+}
+
+/* OKC: status de orçamentos / card do dia */
+.imp-v74-home-block .imp-v718-my-day h2 {text-align:center!important;width:100%!important;}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] article[data-imp-v736-status="Agendado"] .imp-v735-status {background:#F2EAF8!important;color:#80549A!important;border-color:#D9C3E8!important;}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] article[data-imp-v736-status="Concluído"] .imp-v735-status {background:#E7F6EB!important;color:#23794B!important;border-color:#B4DFC3!important;}
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] article[data-imp-v736-status="Perdido"] .imp-v738-back .imp-v736-action {pointer-events:none!important;opacity:.34!important;cursor:not-allowed!important;}
+
+/* Campo WhatsApp: dígitos estáveis e alinhados, independente de estilos herdados. */
+.imp-v66-modal input[type="tel"], .imp-v70-new-client-modal input[type="tel"] {direction:ltr!important;text-align:left!important;text-indent:0!important;letter-spacing:normal!important;padding-inline:12px!important;font-variant-numeric:tabular-nums;}
+
+#imp-team-v2-shell .imp-v734-summary-strip{grid-template-columns:repeat(4,minmax(0,1fr))!important;}
+#imp-team-v2-shell .imp-v734-summary-strip .imp-v734-summary-item{padding-inline:2px;min-width:0;}
+#imp-team-v2-shell .imp-v734-summary-strip .imp-v734-summary-item span{font-size:9px;}
+
+/* V7.43 — Central de Avisos e Suporte */
+.imp-v743-notice-page {font-family:var(--font-impertisi-jakarta),"Plus Jakarta Sans",sans-serif;}
+.imp-v743-notice-page button {font-family:inherit;}
+.imp-v743-notice-shimmer{height:3px;flex:none;background:linear-gradient(90deg,#DDEEF6 0%,#72BDD8 47%,#DDEEF6 100%);background-size:200% 100%;animation:imp-v743-shimmer 1.5s linear infinite;}
+@keyframes imp-v743-shimmer{to{background-position:-200% 0;}}
+@media(prefers-reduced-motion:reduce){.imp-v743-notice-shimmer{animation:none;}}
+.imp-v723-support-intro,.imp-v723-support-categories button,.imp-v723-support-action{font-family:var(--font-impertisi-jakarta),"Plus Jakarta Sans",sans-serif;}
+
+.imp-v743-support-skeleton{position:relative;overflow:hidden;background:#F9FCFD;}
+.imp-v743-support-skeleton:after{content:"";position:absolute;inset:0;transform:translateX(-100%);background:linear-gradient(90deg,transparent,rgba(146,201,226,.3),transparent);animation:imp-v743-skeleton 1.7s ease-in-out infinite;}
+@keyframes imp-v743-skeleton{100%{transform:translateX(100%);}}
+@media(prefers-reduced-motion:reduce){.imp-v743-support-skeleton:after{animation:none;}}
+
+/* V7.44 — duas ações no cabeçalho sem perder o centro do título. */
+#imp-team-v2-shell .imp-v34-subpage-bar.imp-v744-double-actions {
+  grid-template-columns: 84px minmax(0, 1fr) 84px;
+  padding-left: 0; padding-right: 0;
+}
+#imp-team-v2-shell .imp-v744-double-actions > .imp-v34-edge-control:first-child {justify-self: start;}
+#imp-team-v2-shell .imp-v744-double-actions > .imp-v54-header-actions {
+  width: 84px; min-width: 84px; justify-self: end; overflow: visible; display: flex;
+}
+#imp-team-v2-shell .imp-v744-double-actions > .imp-v54-header-actions .imp-v34-edge-control {
+  display: grid; flex: 0 0 42px; width: 42px; height: 34px; place-items: center;
+}
+#imp-team-v2-shell .imp-v744-double-actions > .imp-v54-header-actions .imp-v34-edge-control img {
+  display: block; width: 21px; height: 21px; object-fit: contain;
+}
+#imp-team-v2-shell .imp-v744-double-actions > .imp-v34-page-title {font-size: 12px; min-width: 0;}
+@media(max-width:350px){
+  #imp-team-v2-shell .imp-v34-subpage-bar.imp-v744-double-actions {grid-template-columns: 76px minmax(0,1fr) 76px;}
+  #imp-team-v2-shell .imp-v744-double-actions > .imp-v54-header-actions {width:76px;min-width:76px;}
+  #imp-team-v2-shell .imp-v744-double-actions > .imp-v54-header-actions .imp-v34-edge-control {flex-basis:38px;width:38px;}
+  #imp-team-v2-shell .imp-v744-double-actions > .imp-v34-page-title {font-size:11px;}
+}
+
+/* V7.45 — suporte e central: novo padrão visual sem sobrepor estilos legados */
+.imp-v723-support-intro{margin-top:6px; margin-bottom:10px;}
+.imp-v723-support-help{margin-top:8px;}
+.imp-v745-support-indicators button{font-family:var(--font-impertisi-jakarta),"Plus Jakarta Sans",sans-serif;}
+.imp-v745-support-indicators button:focus-visible{outline:2px solid #00759C;outline-offset:-2px;}
+.imp-v745-notice-content{font-family:var(--font-impertisi-jakarta),"Plus Jakarta Sans",sans-serif;}
+.imp-v745-notice-content button{font-family:inherit;}
+.imp-v745-notice-skeleton{position:relative;overflow:hidden;}
+.imp-v745-notice-skeleton::after{content:"";position:absolute;inset:0;transform:translateX(-100%);background:linear-gradient(90deg,transparent,#FFFFFFA6,transparent);animation:imp-v745-shimmer 1.35s infinite;}
+@keyframes imp-v745-shimmer{to{transform:translateX(100%);}}
+@media(prefers-reduced-motion:reduce){.imp-v745-notice-skeleton::after{animation:none;}}
+
+/* V7.47 — card dinâmico, serviços reais e prioridade ao aceite. */
+.imp-v74-home-block .imp-v747-next{min-height:126px;}
+.imp-v74-home-block .imp-v747-accept{border-color:#F5D1A8!important;background:#FFF9F2!important;}
+.imp-v74-home-block .imp-v747-accept .imp-v74-offer-top strong{color:#A74D00!important;}
+.imp-v74-home-block .imp-v747-accept button{background:#E57B18!important;}
+.imp-v74-home-block .imp-v747-confirmed{background:#F8FBFD;border-color:#DBEAF1;}
+.imp-v747-empty{text-align:center;color:#708A99;font-size:11px;padding:12px 0;}
+.imp-v747-shimmer{position:relative;overflow:hidden;border-radius:8px;background:#DCEAF2;}
+.imp-v747-shimmer::after{content:"";position:absolute;inset:0;transform:translateX(-100%);background:linear-gradient(90deg,transparent,#ffffffa6,transparent);animation:imp-v747-sweep 1.4s ease-in-out infinite;}
+@keyframes imp-v747-sweep{to{transform:translateX(100%);}}
+@media(prefers-reduced-motion:reduce){.imp-v747-shimmer::after{animation:none;}}
+
+/* V7.48 — Próximos atendimentos: neutro, compacto, sem atalho duplicado de agenda.
+   A prioridade de aceite conserva a identidade laranja original. */
+#imp-team-v2-shell .imp-v74-home-block .imp-v747-next.imp-v747-confirmed {
+  background:#F4F6F7 !important;
+  border-color:#DEE3E6 !important;
+  min-height:105px;
+  padding:14px 13px;
+  gap:11px;
+  box-shadow:none;
+}
+#imp-team-v2-shell .imp-v74-home-block .imp-v747-confirmed .imp-v74-offer-top {justify-content:center;text-align:center;}
+#imp-team-v2-shell .imp-v74-home-block .imp-v747-confirmed .imp-v74-offer-top strong {
+  color:#455862 !important;
+  text-align:center;
+  font-size:12px;
+  font-weight:750;
+}
+#imp-team-v2-shell .imp-v74-home-block .imp-v747-confirmed .imp-v74-offer-product {color:#394E59;}
+#imp-team-v2-shell .imp-v74-home-block .imp-v747-confirmed .imp-v74-offer-meta {color:#71818A;}
+#imp-team-v2-shell .imp-v74-home-block .imp-v747-confirmed .imp-v747-empty {
+  color:#788790;
+  text-align:center;
+  padding:10px 0;
+}
+#imp-team-v2-shell .imp-v74-home-block .imp-v747-next:not(.imp-v747-accept):has(.imp-v747-shimmer) {
+  background:#F4F6F7 !important;
+  border-color:#DEE3E6 !important;
+  min-height:105px;
+}
+#imp-team-v2-shell .imp-v74-home-block .imp-v747-next .imp-v747-shimmer {background:#E1E6E9;}
+
+/* V7.49 — cartão único de aceite com identidade laranja aprovada */
+#imp-team-v2-shell .imp-v74-home-block .imp-v749-accept {background:#FFF3EB!important;border:1px solid #FFE2D3!important;border-radius:21px!important;padding:16px!important;gap:13px;box-shadow:0 5px 20px rgba(233,94,39,.07);min-height:0!important;}
+#imp-team-v2-shell .imp-v749-accept-top {display:flex;align-items:flex-start;gap:12px;min-width:0;}
+#imp-team-v2-shell .imp-v749-accept-icon {display:flex;align-items:center;justify-content:center;width:44px;height:44px;min-width:44px;border-radius:14px;color:white;background:#FF6B29;}
+#imp-team-v2-shell .imp-v749-accept-content {flex:1;min-width:0;}
+#imp-team-v2-shell .imp-v749-accept-title {display:flex;justify-content:space-between;align-items:flex-start;gap:8px;}
+#imp-team-v2-shell .imp-v749-accept-title strong {color:#193749!important;font-size:14px;line-height:20px;font-weight:800;}
+#imp-team-v2-shell .imp-v749-accept-title span {flex-shrink:0;border-radius:99px;background:#FFE0CF;color:#CE5427;font-size:9px;font-weight:700;padding:5px 8px;}
+#imp-team-v2-shell .imp-v749-accept-product {font-size:11px;line-height:16px;font-weight:650;color:#395566;margin-top:6px;}
+#imp-team-v2-shell .imp-v749-accept-product small {display:block;font-size:11px;font-weight:650;line-height:16px;}
+#imp-team-v2-shell .imp-v749-accept-meta {color:#6E8490;font-size:11px;line-height:16px;margin-top:5px;}
+#imp-team-v2-shell .imp-v749-accept button {background:#FF6728!important;border-radius:13px;min-height:44px;font-size:12px;font-weight:800;box-shadow:0 8px 15px rgba(255,103,40,.12);}
+#imp-team-v2-shell .imp-v2-bell-button {position:relative;overflow:visible;}
+#imp-team-v2-shell .imp-v749-bell-badge {position:absolute;top:-3px;right:-4px;display:flex;align-items:center;justify-content:center;min-width:17px;height:17px;padding:0 4px;border-radius:999px;background:#FF6728;color:white;font-size:10px;line-height:1;font-weight:800;z-index:3;border:1.5px solid #FFF;box-sizing:border-box;}
+
+
+/* OKC V7.66 — Simulações: ícones originais azuis, sem moldura extra ao redor.
+   Os cartões de ação, o vidro azulado e os alvos de toque são preservados. */
+#imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) .imp-v738-back .imp-v738-icon-ring {
+  width:30px !important;
+  height:30px !important;
+  padding:0 !important;
+  background:transparent !important;
+  border:0 !important;
+  border-radius:0 !important;
+  box-shadow:none !important;
+}
+#imp-team-v2-shell :is([data-imp-v57-operational-host="simulacoes"], [data-imp-v57-operational-host="ordens"]) .imp-v738-back .imp-v737-official-action-icon {
+  display:block !important;
+  width:24px !important;
+  height:24px !important;
+  object-fit:contain !important;
+  filter:brightness(0) saturate(100%) invert(33%) sepia(75%) saturate(1460%) hue-rotate(158deg) brightness(87%) contrast(101%) !important;
+}
+
+/* V7.68 — rodapé oficial também durante uma OS aberta.
+   Visível acima da tela de atendimento; recolhido diante dos modais da OS. */
+.imp-v2-navigation.imp-v768-execution-navigation { z-index: 145; }
+body:has([data-impertisi-os-modal="true"]) .imp-v2-navigation.imp-v768-execution-navigation {
+  visibility: hidden;
+  pointer-events: none;
+}
+
+
+
+/* OKC V7.72 — A mesma animação, o mesmo DOM e as mesmas classes de Simulações.
+   Este bloco define APENAS geometria do card/4a ação (Abrir OS).
+   Transições, escala, desfoque, opacidade, vidro e delays dos 3 botões
+   vêm integralmente das regras V7.38/V7.39 compartilhadas acima. */
+#imp-team-v2-shell [data-imp-v57-operational-host="ordens"] article.imp-v769-os-card[data-imp-v736-number],
+#imp-team-v2-shell [data-imp-v57-operational-host="ordens"] article.imp-v769-os-card > .imp-v735-card-shell {
+  min-height:84px !important;
+  border-radius:16px !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="ordens"] article.imp-v769-os-card .imp-v738-face {
+  min-height:84px !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="ordens"] article.imp-v769-os-card .imp-v738-front {
+  flex-direction:row !important;
+  align-items:flex-start !important;
+  justify-content:space-between !important;
+  gap:8px !important;
+  padding:8px 12px !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="ordens"] article.imp-v769-os-card .imp-v738-front p.mt-1 {
+  margin-top:2px !important;
+}
+/* As três ações são agora FILHAS DIRETAS de .imp-v738-back, exatamente como em Simulações.
+   Isso ativa o MESMO nth-child(1..3) escalonado sem overrides individuais. */
+#imp-team-v2-shell [data-imp-v57-operational-host="ordens"] .imp-v738-back.imp-v769-actions {
+  display:grid !important;
+  grid-template-columns:repeat(3,minmax(0,1fr)) !important;
+  flex-direction:initial !important;
+  align-items:center !important;
+  justify-items:stretch !important;
+  gap:5px !important;
+  padding:6px 55px 6px 6px !important;
+  min-height:84px !important;
+  border-radius:16px !important;
+}
+/* O próprio vidro compartilhado ocupa só o lado esquerdo e tem quatro cantos arredondados. */
+#imp-team-v2-shell [data-imp-v57-operational-host="ordens"] article.imp-v769-os-card .imp-v735-card-shell::after {
+  right:49px;
+  border-radius:14px;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="ordens"] .imp-v738-back.imp-v769-actions > .imp-v736-action:not(.imp-v772-open-os) {
+  min-width:0;
+  min-height:67px;
+  width:100%;
+  gap:4px;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="ordens"] .imp-v738-back.imp-v769-actions > .imp-v736-action .imp-v738-action-label {
+  font-size:9px !important;
+}
+/* Quarta ação ocupa a faixa branca à direita, na MESMA face de trás.
+   Herda diretamente a transição de pop .imp-v736-action das Simulações. */
+#imp-team-v2-shell [data-imp-v57-operational-host="ordens"] .imp-v738-back.imp-v769-actions > .imp-v772-open-os {
+  position:absolute;
+  right:0; top:0; bottom:0;
+  width:49px !important;
+  height:100% !important;
+  min-height:0 !important;
+  padding:0 !important;
+  border:0 !important;
+  border-radius:0 !important;
+  box-shadow:none !important;
+  background:#FFF !important;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="ordens"] .imp-v738-back.imp-v769-actions > .imp-v772-open-os img {
+  width:22px;
+  height:22px;
+  object-fit:contain;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="ordens"] .imp-v736-selected .imp-v738-back.imp-v769-actions > .imp-v772-open-os {
+  transition-delay:.33s !important;
+}
+@media(prefers-reduced-motion:reduce) {
+  #imp-team-v2-shell [data-imp-v57-operational-host="ordens"] .imp-v736-selected .imp-v738-back.imp-v769-actions > .imp-v772-open-os {
+    transition-delay:0s !important;
+  }
+}
+
+
+/* OKC V7.73 — Somente proporções do card Minhas OS.
+   Preserva SEM ALTERAÇÃO as regras compartilhadas de animação com Simulações
+   (blur, opacity, transform, transições, curva e delays, bem como o DOM). */
+#imp-team-v2-shell [data-imp-v57-operational-host="ordens"] article.imp-v769-os-card[data-imp-v736-number],
+#imp-team-v2-shell [data-imp-v57-operational-host="ordens"] article.imp-v769-os-card > .imp-v735-card-shell,
+#imp-team-v2-shell [data-imp-v57-operational-host="ordens"] article.imp-v769-os-card .imp-v738-face {
+  min-height:74px !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="ordens"] article.imp-v769-os-card .imp-v738-front {
+  padding:5px 11px !important;
+  gap:7px !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="ordens"] article.imp-v769-os-card .imp-v738-front p.mt-1 {
+  margin-top:1px !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="ordens"] .imp-v738-back.imp-v769-actions {
+  min-height:74px !important;
+  padding:7px 55px 7px 6px !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="ordens"] .imp-v738-back.imp-v769-actions > .imp-v736-action:not(.imp-v772-open-os) {
+  min-height:58px !important;
+  height:58px !important;
+  padding:3px 2px !important;
+  gap:2px !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="ordens"] .imp-v738-back.imp-v769-actions > .imp-v736-action:not(.imp-v772-open-os) .imp-v738-icon-ring {
+  height:29px !important;
+  width:33px !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="ordens"] .imp-v738-back.imp-v769-actions > .imp-v736-action:not(.imp-v772-open-os) .imp-v737-official-action-icon {
+  width:21px !important;
+  height:21px !important;
+}
+
+
+/* OKC V7.74 — Minhas OS: o CARD FECHADO deve ter a altura real dos dados.
+   Somente a geometria do card muda. O DOM, as classes de animacao,
+   as curvas de transicao, os atrasos e os icones da V7.72/V7.73
+   permanecem INTACTOS. Nao altera a aba Simulacoes. */
+#imp-team-v2-shell [data-imp-v57-operational-host="ordens"] article.imp-v769-os-card[data-imp-v736-number]:not(.imp-v736-selected) {
+  min-height:0 !important;
+  height:max-content !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="ordens"] article.imp-v769-os-card > .imp-v735-card-shell {
+  min-height:0 !important;
+  height:auto !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="ordens"] article.imp-v769-os-card .imp-v738-face.imp-v738-front {
+  min-height:0 !important;
+  height:auto !important;
+}
+/* Com as acoes visiveis, reserva-se apenas a altura necessaria aos
+   botoes (58px + 7px superior + 7px inferior = 72px, dentro de 74px).
+   A face de tras continua sobreposta e animada exatamente como antes. */
+#imp-team-v2-shell [data-imp-v57-operational-host="ordens"] article.imp-v769-os-card.imp-v736-selected[data-imp-v736-number],
+#imp-team-v2-shell [data-imp-v57-operational-host="ordens"] article.imp-v769-os-card.imp-v736-selected > .imp-v735-card-shell {
+  min-height:74px !important;
+}
+
+
+/* OKC V7.75 — seguranca estrutural para Minhas OS.
+   O host 'ordens' agora ja nasce no JSX, sem depender do efeito de montagem.
+   Este fallback cobre qualquer renderizacao intermediaria sem esse atributo;
+   nao modifica as transicoes nem os delays de Simulacoes. */
+#imp-team-v2-shell article.imp-v769-os-card {
+  position:relative !important;
+  min-height:0 !important;
+  height:auto !important;
+}
+#imp-team-v2-shell article.imp-v769-os-card > .imp-v735-card-shell {
+  position:relative !important;
+  display:block !important;
+  min-height:0 !important;
+  height:auto !important;
+}
+#imp-team-v2-shell article.imp-v769-os-card .imp-v738-front {
+  min-height:0 !important;
+  height:auto !important;
+}
+/* A face de acoes e SEMPRE sobreposta, nunca contribui na altura fechada. */
+#imp-team-v2-shell article.imp-v769-os-card .imp-v738-back {
+  position:absolute !important;
+  inset:0 !important;
+  min-height:0 !important;
+}
+#imp-team-v2-shell article.imp-v769-os-card .imp-v738-back[aria-hidden="true"] {
+  visibility:hidden;
+  opacity:0;
+  pointer-events:none;
+}
+#imp-team-v2-shell article.imp-v769-os-card.imp-v736-selected {
+  min-height:74px !important;
+}
+#imp-team-v2-shell article.imp-v769-os-card.imp-v736-selected > .imp-v735-card-shell {
+  min-height:74px !important;
+}
+
+
+/* OKC V7.76 — Minhas OS do MESMO TAMANHO do card de Simulações.
+   A face do card de Simulações mede 96px; com 1px de borda em cada lado,
+   a altura externa é de 98px. Isto neutraliza os ajustes acumulados V7.72–75.
+   Não modifica nenhuma regra de animação, apenas a geometria do cartão de OS. */
+#imp-team-v2-shell article.imp-v769-os-card[data-imp-v736-number],
+#imp-team-v2-shell article.imp-v769-os-card[data-imp-v736-number]:not(.imp-v736-selected),
+#imp-team-v2-shell article.imp-v769-os-card[data-imp-v736-number].imp-v736-selected {
+  box-sizing: border-box !important;
+  height: 98px !important;
+  min-height: 98px !important;
+  max-height: 98px !important;
+  padding: 0 !important;
+  border-radius: 16px !important;
+}
+#imp-team-v2-shell article.imp-v769-os-card[data-imp-v736-number] > .imp-v735-card-shell,
+#imp-team-v2-shell article.imp-v769-os-card[data-imp-v736-number].imp-v736-selected > .imp-v735-card-shell {
+  box-sizing: border-box !important;
+  display: block !important;
+  height: 96px !important;
+  min-height: 96px !important;
+  max-height: 96px !important;
+  overflow: hidden !important;
+}
+#imp-team-v2-shell article.imp-v769-os-card[data-imp-v736-number] .imp-v738-face.imp-v738-front {
+  box-sizing: border-box !important;
+  height: 96px !important;
+  min-height: 96px !important;
+  max-height: 96px !important;
+  padding: 8px 11px !important;
+}
+#imp-team-v2-shell article.imp-v769-os-card[data-imp-v736-number] .imp-v738-face.imp-v738-back.imp-v769-actions {
+  box-sizing: border-box !important;
+  position: absolute !important;
+  inset: 0 !important;
+  height: 96px !important;
+  min-height: 96px !important;
+  max-height: 96px !important;
+  padding: 8px 55px 8px 6px !important;
+  align-items: center !important;
+}
+/* Mantém os botões como filhos diretos, sem tocar na entrada escalonada. */
+#imp-team-v2-shell article.imp-v769-os-card[data-imp-v736-number] .imp-v738-back.imp-v769-actions > .imp-v736-action:not(.imp-v772-open-os) {
+  height: 67px !important;
+  min-height: 67px !important;
+  max-height: 67px !important;
+}
+#imp-team-v2-shell article.imp-v769-os-card[data-imp-v736-number] .imp-v738-back.imp-v769-actions > .imp-v772-open-os {
+  height: 96px !important;
+  min-height: 96px !important;
+  max-height: 96px !important;
+}
+/* Em telas estreitas, preserva o conteúdo em uma linha com reticências. */
+#imp-team-v2-shell article.imp-v769-os-card[data-imp-v736-number] .imp-v738-front .min-w-0 > p:last-child {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+
+/* OKC V7.77 — Minhas OS: ritmo vertical da frente igual ao de Simulações.
+   Preserva o card de 98px da V7.76 e TODAS as classes/transições do verso. */
+#imp-team-v2-shell [data-imp-v57-operational-host="ordens"] article.imp-v769-os-card[data-imp-v736-number] .imp-v738-front .min-w-0 > p:nth-child(1) {
+  margin-top: 0 !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="ordens"] article.imp-v769-os-card[data-imp-v736-number] .imp-v738-front .min-w-0 > p:nth-child(2) {
+  margin-top: 12px !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="ordens"] article.imp-v769-os-card[data-imp-v736-number] .imp-v738-front .min-w-0 > p:nth-child(3) {
+  margin-top: 7px !important;
+}
+#imp-team-v2-shell [data-imp-v57-operational-host="ordens"] article.imp-v769-os-card[data-imp-v736-number] .imp-v738-front .min-w-0 > p:nth-child(4) {
+  margin-top: 3px !important;
+}
+/* As informações longas continuam discretas e sem causar expansão de altura. */
+#imp-team-v2-shell [data-imp-v57-operational-host="ordens"] article.imp-v769-os-card[data-imp-v736-number] .imp-v738-front .min-w-0 {
+  min-width: 0 !important;
+}
+
+/* OKC V7.81 — APENAS tipografia oficial dos headers.
+   A importacao global Plus Jakarta Sans definia --font-impertisi-montserrat
+   como alias da Jakarta. A Montserrat que foi aprovada anteriormente está
+   no layout como --font-calendar-original; prioriza-la nos TITULOS, sem
+   alterar fonte de cards, checklist, formulas, popup, menus e navegacao.
+   Caso o layout use o novo --font-impertisi-montserrat real, continua valido.
+   Todos os seletores ficam restritos aos headers e submenus aprovados. */
+#imp-team-v2-shell .imp-v34-subpage-bar .imp-v34-page-title,
+#imp-team-v2-shell section.imp-v34-subpage-bar h2.imp-v34-page-title {
+  font-family: var(--font-calendar-original, var(--font-impertisi-montserrat, Montserrat)), Montserrat, Arial, sans-serif !important;
+  font-size:13px !important;
+  font-weight:700 !important;
+  line-height:1.1 !important;
+  letter-spacing:.025em !important;
+  font-synthesis:none;
+}
+#imp-team-v2-shell .imp-v58-header-tabs button,
+#imp-team-v2-shell nav.imp-v58-header-submenu .imp-v58-header-tabs button {
+  font-family: var(--font-calendar-original, var(--font-impertisi-montserrat, Montserrat)), Montserrat, Arial, sans-serif !important;
+  font-size:11px !important;
+  font-weight:700 !important;
+  line-height:1.2 !important;
+  font-synthesis:none;
+}
+#imp-team-v2-shell header.imp-v2-header,
+#imp-team-v2-shell header.imp-v2-header :is(h1,h2,h3,span,button) {
+  font-family: var(--font-calendar-original, var(--font-impertisi-montserrat, Montserrat)), Montserrat, Arial, sans-serif !important;
+}
+.imp-v63-quote-screen .imp-v63-quote-header h2 {
+  font-family: var(--font-calendar-original, var(--font-impertisi-montserrat, Montserrat)), Montserrat, Arial, sans-serif !important;
+  font-size:12px !important;
+  font-weight:750 !important;
+  letter-spacing:.02em !important;
+  font-synthesis:none;
+}
+.imp-v63-quote-screen .imp-v65-person-subnav button {
+  font-family: var(--font-calendar-original, var(--font-impertisi-montserrat, Montserrat)), Montserrat, Arial, sans-serif !important;
+  font-size:11px !important;
+  font-weight:650 !important;
+  font-synthesis:none;
+}
+@media(max-width:355px) {
+  #imp-team-v2-shell .imp-v58-header-tabs button {font-size:10px !important;}
+}
+
+
+/* OKC V7.86 — Somente ajustes aprovados em Home, Novo Orçamento e botão central. */
+/* Home: resume os dois cartões em uma mesma altura visual, sem trocar SVG nem ações. */
+#imp-team-v2-shell .imp-v74-home-block .imp-v718-daily-row {
+  align-items: start !important;
+  gap: 10px !important;
+}
+#imp-team-v2-shell .imp-v74-home-block .imp-v718-daily-row .imp-v718-my-day {
+  min-height: 188px !important;
+  height: 188px !important;
+  max-height: 188px !important;
+  padding: 9px 8px !important;
+  gap: 4px !important;
+}
+#imp-team-v2-shell .imp-v74-home-block .imp-v718-daily-row .imp-v76-notes-row {
+  min-height: 188px !important;
+  align-items: flex-start !important;
+}
+#imp-team-v2-shell .imp-v74-home-block .imp-v718-daily-row .imp-v711-memo-stack {
+  max-width: 100% !important;
+}
+@media (max-width: 355px) {
+  #imp-team-v2-shell .imp-v74-home-block .imp-v718-daily-row {
+    gap: 7px !important;
+  }
+  #imp-team-v2-shell .imp-v74-home-block .imp-v718-daily-row .imp-v718-my-day {
+    min-height: 180px !important;
+    height: 180px !important;
+    max-height: 180px !important;
+  }
+}
+/* Mesmo formato de header da Carteira: faixa compacta e Montserrat do padrão aprovado. */
+.imp-v63-quote-screen .imp-v63-quote-header {
+  height: calc(34px + env(safe-area-inset-top, 0px));
+  min-height: calc(34px + env(safe-area-inset-top, 0px));
+  padding: env(safe-area-inset-top, 0px) 4px 0;
+  grid-template-columns: 42px minmax(0, 1fr) 42px;
+  box-shadow: none;
+}
+.imp-v63-quote-screen .imp-v63-quote-header h2.imp-v34-page-title {
+  font-family: var(--font-calendar-original, var(--font-impertisi-montserrat, Montserrat)), Montserrat, Arial, sans-serif !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  letter-spacing: .025em !important;
+  line-height: 1.1 !important;
+  font-synthesis: none;
+}
+.imp-v63-quote-screen .imp-v63-quote-header .imp-v63-quote-back,
+.imp-v63-quote-screen .imp-v63-quote-header .imp-v65-cart-button {
+  width: 42px;
+  height: 34px;
+  padding: 5px 9px;
+}
+/* O X tem o mesmo centro da moldura em todo o giro; apenas o sinal anima. */
+.imp-v2-navigation .imp-v2-fab-symbol,
+.imp-v2-navigation .imp-v2-fab-inner {place-items: center;}
+.imp-v2-navigation .imp-v2-fab-plus {
+  inset: 0;
+  transform-origin: 50% 50% !important;
+  transform: translateY(.8px) rotate(0deg) !important;
+  object-position: 50% 50%;
+  transition: transform 360ms cubic-bezier(.22,.8,.22,1) !important;
+}
+.imp-v2-navigation .imp-v2-fab-open .imp-v2-fab-plus {
+  transform: translateY(.8px) rotate(135deg) !important;
+}
+
+
+/* OKC V7.87 — somente alinhamento visível dos dois cartões da Home.
+   O papel ocupa 198/224 da caixa do SVG; igualar ao wrapper de 188px
+   deixava o card Para hoje cerca de 20px mais alto que a nota real. */
+#imp-team-v2-shell .imp-v74-home-block .imp-v718-daily-row .imp-v718-my-day {
+  height: clamp(145px, 43vw, 166px) !important;
+  min-height: clamp(145px, 43vw, 166px) !important;
+  max-height: clamp(145px, 43vw, 166px) !important;
+  justify-content: space-between !important;
+}
+#imp-team-v2-shell .imp-v74-home-block .imp-v718-daily-row .imp-v76-notes-row {
+  min-height: 0 !important;
+}
+@media (max-width: 355px) {
+  #imp-team-v2-shell .imp-v74-home-block .imp-v718-daily-row .imp-v718-my-day {
+    gap: 2px !important;
+    padding: 6px !important;
+  }
+  #imp-team-v2-shell .imp-v74-home-block .imp-v718-daily-row .imp-v718-my-day .imp-v718-metric {
+    min-height: 32px !important;
+  }
+}
+
+/* V7.88 — Home: conteúdo REAL no lugar do card anterior, acima de Para hoje.
+   Oculta somente o card antigo no portal; flashes, lembretes e rodapé preservados. */
+#imp-team-v2-shell .imp-v74-home-block.imp-v788-home-integrated > .imp-v74-offer,
+#imp-team-v2-shell .imp-v74-home-block.imp-v788-home-integrated > .imp-v747-next,
+#imp-team-v2-shell .imp-v74-home-block.imp-v788-home-integrated > .imp-v749-accept {
+  display: none !important;
+}
+#imp-team-v2-shell .imp-v74-home-block .imp-v788-home-cards { width:100%; min-width:0; }
+#imp-team-v2-shell .imp-v74-home-block .imp-v788-home-cards .imp-v788-panels { width:100%; min-width:0; }
+
+/* OKC V7.96 — A barra inferior do app nunca deve cobrir os botões de
+   assinatura. O atributo só existe enquanto a tela de assinatura
+   da conclusão estiver aberta; ao fechar ela volta sozinha. */
+body:has([data-impertisi-signature-view="true"]) .imp-v2-navigation {
+  display: none !important;
+}
+
+/* V8.08 — pílulas de Simulações em CAIXA ALTA, sem alterar as regras
+   de animação ou as dimensões das OS e da Home. */
+#imp-team-v2-shell [data-imp-v57-operational-host="simulacoes"] .imp-v735-status {
+  text-transform: uppercase !important;
+}
+
+/* OKC V8.10 — ajustes isolados, sem alterar ícones, formato ou dimensões. */
+/* Ícone e contador do carrinho centralizados na área compacta do header. */
+.imp-v63-quote-screen .imp-v63-quote-header .imp-v65-cart-button {
+  position: relative; display: grid; place-items: center;
+  box-sizing: border-box; padding: 0 !important;
+}
+.imp-v63-quote-screen .imp-v63-quote-header .imp-v65-cart-button > img {
+  display: block; width: 23px !important; height: 23px !important;
+  object-fit: contain; margin: 0 !important;
+}
+.imp-v63-quote-screen .imp-v63-quote-header .imp-v65-cart-button > span {
+  position: absolute; top: 0; right: 1px;
+  transform: translate(9%, -2%);
+  display: flex; align-items: center; justify-content: center;
+  line-height: 1;
+}
+/* O frame permanece fixo; apenas o sinal gira em torno do centro geométrico. */
+.imp-v2-navigation .imp-v2-fab-symbol {position: relative !important; display: block !important;}
+.imp-v2-navigation .imp-v2-fab-symbol > .imp-v2-fab-frame,
+.imp-v2-navigation .imp-v2-fab-symbol > .imp-v2-fab-plus {
+  position: absolute !important; inset: auto !important;
+  left: 50% !important; top: 50% !important;
+  width: 100% !important; height: 100% !important;
+  object-fit: contain; object-position: center;
+  transform-origin: center !important;
+}
+.imp-v2-navigation .imp-v2-fab-symbol > .imp-v2-fab-frame {
+  transform: translate(-50%, -50%) !important;
+}
+.imp-v2-navigation .imp-v2-fab-symbol > .imp-v2-fab-plus {
+  transform: translate(-50%, -50%) rotate(0deg) !important;
+  transition: transform 360ms cubic-bezier(.22,.8,.22,1) !important;
+}
+.imp-v2-navigation .imp-v2-fab-open .imp-v2-fab-plus {
+  transform: translate(-50%, -50%) rotate(135deg) !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  .imp-v2-navigation .imp-v2-fab-plus {transition-duration: 0.01ms !important;}
+}
+
+/* UI FIX 08: controles de pagamento compactos e X perfeitamente centralizado.
+   Especificidade e !important neutralizam estilos globais do tema. */
+.imp-v67-payment select,
+.imp-v67-payment input {
+  box-sizing:border-box !important;
+  height:34px !important;
+  min-height:34px !important;
+  max-height:34px !important;
+  padding:0 9px !important;
+  font-family:Montserrat,Arial,sans-serif !important;
+  font-size:12px !important;
+  font-weight:500 !important;
+  line-height:normal !important;
+}
+.imp-v67-payment select option{font-size:12px;}
+.imp-v66-modal .imp-v66-modal-header button {
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  width:30px !important;
+  height:30px !important;
+  min-width:30px !important;
+  min-height:30px !important;
+  flex:0 0 30px !important;
+  padding:0 !important;
+  line-height:1 !important;
+  font-size:0 !important;
+}
+.imp-v66-modal .imp-v66-modal-header button svg{
+  display:block !important;
+  width:14px !important;
+  height:14px !important;
+  flex:0 0 14px !important;
+  transform:none !important;
+}
+
+/* UI FIX 09 — Campo Taxa efetiva da operadora (somente este input). */
+.imp-v67-payment label.imp-v67-card-rate > input {
+  box-sizing: border-box !important;
+  height: 30px !important;
+  min-height: 30px !important;
+  max-height: 30px !important;
+  padding: 0 9px !important;
+  font-size: 11px !important;
+  font-weight: 500 !important;
+  line-height: 1 !important;
+  border-radius: 9px !important;
+}
+
+
+/* UI FIX 10 — Janela de ajuste de orçamento: campos compactos.
+   Escopo restrito ao modal; não altera lógica de desconto/majoração. */
+.imp-v67-adjustment-modal .imp-v67-adjustment-entry input,
+.imp-v67-adjustment-modal .imp-v67-adjustment-entry select,
+.imp-v67-adjustment-modal .imp-v67-authorization input,
+.imp-v67-adjustment-modal .imp-v67-authorization select {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  height: 34px !important;
+  min-height: 34px !important;
+  max-height: 34px !important;
+  padding: 0 10px !important;
+  border-radius: 9px !important;
+  font-family: Montserrat, Arial, sans-serif !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  line-height: normal !important;
+}
+.imp-v67-adjustment-modal .imp-v67-adjustment-entry,
+.imp-v67-adjustment-modal .imp-v67-authorization label {
+  gap: 5px !important;
+  font-size: 10px !important;
+}
+.imp-v67-adjustment-modal .imp-v67-authorization {
+  gap: 9px !important;
+  padding: 11px !important;
+}
+.imp-v67-adjustment-modal .imp-v67-modal-apply {
+  height: 36px !important;
+  min-height: 36px !important;
+  border-radius: 10px !important;
+  font-family: Montserrat, Arial, sans-serif !important;
+  font-size: 11px !important;
+}

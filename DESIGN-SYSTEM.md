@@ -43,3 +43,6 @@ Regra global aprovada: toda ação Compartilhar abre ShareModal; não envia ou s
 
 ## V3.3.5 — Atualizar: animação universal
 Ícone oficial `atualizar.svg` (ID preservado) espelhado horizontalmente na versão otimizada; o original histórico permanece arquivado. `RefreshButton` executa a atualização uma única vez, anima apenas o ícone no sentido horário, 360°/600 ms, e completa a última volta após conclusão ou erro; bloqueia cliques duplicados durante a operação. Respeita movimento reduzido. A aba Animações contém exemplos rápido e demorado. Cabeçalho secundário utiliza automaticamente RefreshButton para ação atualizar. Integração nos aplicativos pendente.
+
+## V3.3.6 — Recursos oficiais
+Aba Recursos reúne logos, etiqueta vermelha de serviços, pin laranja da agenda, calendário ilustrado e cinco cores do bloco de notas do Equipe. Originais enviados e código histórico recuperado incluídos no ZIP. As pranchetas originais foram preservadas byte a byte; recortes ajustam apenas viewBox e separam rótulos. A aparência dinâmica do calendário e lembretes depende dos TSX/CSS originais. Nenhum aplicativo alterado.

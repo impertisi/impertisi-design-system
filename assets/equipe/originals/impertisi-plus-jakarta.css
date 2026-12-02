@@ -1,0 +1,48 @@
+/* Impertisi Equipe — tipografia única Plus Jakarta Sans.
+   Mantém medidas, cores, pesos, layouts e funcionalidades existentes.
+   Logos, ilustrações, SVGs e imagens (incluindo o calendário NOV/18)
+   não são textos HTML e permanecem intactos. */
+
+/* Aliases para os estilos antigos: essas variáveis eram usadas em centenas
+   de regras dos componentes e precisam apontar para a NOVA família. */
+:root, body {
+  --font-impertisi-montserrat: var(--font-impertisi-jakarta), "Plus Jakarta Sans", Arial, sans-serif;
+  --font-geist-sans: var(--font-impertisi-jakarta), "Plus Jakarta Sans", Arial, sans-serif;
+  --font-geist-mono: var(--font-impertisi-jakarta), "Plus Jakarta Sans", Arial, sans-serif;
+}
+
+@theme inline {
+  --font-sans: var(--font-impertisi-jakarta);
+  --font-mono: var(--font-impertisi-jakarta);
+}
+
+html, body {
+  font-family: var(--font-impertisi-jakarta), "Plus Jakarta Sans", Arial, sans-serif !important;
+}
+
+/* Corrige declarações legadas que nomeavam Montserrat, Geist, Arial ou serif
+   diretamente. O seletor não altera font-size, font-weight ou espaçamentos.
+   Não atingir SVG nem elementos de fontes de ícones. */
+body :where(
+  div, section, main, header, footer, nav, aside, article,
+  h1, h2, h3, h4, h5, h6, p, span, small, strong, b, em,
+  a, button, input, textarea, select, option, label, legend,
+  li, ul, ol, table, td, th, caption, summary, time, output,
+  blockquote, figcaption, dt, dd
+):not(svg):not(svg *):not([data-icon-font]) {
+  font-family: var(--font-impertisi-jakarta), "Plus Jakarta Sans", Arial, sans-serif !important;
+}
+
+
+/* OKC 18/11: apenas ajustes solicitados, sem alterar funções nem rótulos usados pela lógica. */
+/* O calendário de papel mantém a tipografia gráfica anterior à Jakarta. */
+.imp-v73-calendar-month {font-family: var(--font-calendar-original), Montserrat, Arial, sans-serif !important; font-weight:850 !important;}
+.imp-v73-calendar-day {font-family: var(--font-calendar-original), Montserrat, Arial, sans-serif !important; font-weight:900 !important;}
+/* Evita alterar o subtítulo do Flash. */
+.imp-v75-flash-brand {text-transform:lowercase;}
+.imp-v75-flash-brand small {text-transform:none;}
+/* Atalhos: minúsculas visuais sem modificar os textos usados pelos eventos de clique. */
+.imp-v2-shortcuts button span {text-transform:lowercase !important;}
+/* Plus Jakarta aparenta menores algarismos: ampliar sem mexer no layout dos cartões. */
+.imp-v734-summary-item strong {font-size:14px !important;}
+.imp-v718-metric strong {font-size:27px !important;}
