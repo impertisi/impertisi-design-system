@@ -1,5 +1,5 @@
 {
-  "version": "3.3.6",
+  "version": "3.3.7",
   "source": "impertisi-design-system-v3.1.html",
   "icons": [
     {
@@ -729,6 +729,22 @@
       "cat": "Gestão",
       "fn": "Ordem de serviço. Aplicações definidas conforme a necessidade dos aplicativos.",
       "path": "icons/optimized/ordem_servico.svg"
+    },
+    {
+      "id": "condicoes_comerciais",
+      "file": "condicoes_comerciais.svg",
+      "label": "Condições comerciais",
+      "cat": "Gestão",
+      "fn": "Configurar preços, descontos e condições de pagamento.",
+      "path": "icons/optimized/condicoes_comerciais.svg"
+    },
+    {
+      "id": "elegibilidade",
+      "file": "elegibilidade.svg",
+      "label": "Elegibilidade",
+      "cat": "Gestão",
+      "fn": "Definir critérios e requisitos de elegibilidade para regras comerciais e campanhas.",
+      "path": "icons/optimized/elegibilidade.svg"
     }
   ],
   "components": "documentation/components.json",

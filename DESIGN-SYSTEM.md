@@ -46,3 +46,6 @@ Regra global aprovada: toda ação Compartilhar abre ShareModal; não envia ou s
 
 ## V3.3.6 — Recursos oficiais
 Aba Recursos reúne logos, etiqueta vermelha de serviços, pin laranja da agenda, calendário ilustrado e cinco cores do bloco de notas do Equipe. Originais enviados e código histórico recuperado incluídos no ZIP. As pranchetas originais foram preservadas byte a byte; recortes ajustam apenas viewBox e separam rótulos. A aparência dinâmica do calendário e lembretes depende dos TSX/CSS originais. Nenhum aplicativo alterado.
+
+## V3.3.7 — Condições comerciais e Elegibilidade
+Dois ícones oficiais extraídos da prancheta enviada `outros 2.svg` (respectivamente percentual em quadrado e lista de critérios). IDs `condicoes_comerciais` e `elegibilidade`, categoria Gestão. Arquivos isolados originais preservam o path e traço 42.33; versão otimizada aplica transformação afim uniforme para grade 24 × 24, traço 1.5, currentColor. 93 ícones oficiais. Nenhum outro SVG ou aplicativo alterado.

@@ -15,7 +15,7 @@ O instalador copia a biblioteca para design-system/ de cada projeto, sem sobresc
 Para usar o componente React posteriormente, importe src/Icon.tsx e tokens/tokens.css com cuidado: os tokens incluem variáveis globais da galeria. Nenhuma migração de componentes existentes foi realizada.
 
 ## V3.1
-91 ícones oficiais. Para atualizar instalações V3, utilize o atualizador verificado fornecido no pacote de atualização.
+93 ícones oficiais. Para atualizar instalações V3, utilize o atualizador verificado fornecido no pacote de atualização.
 
 ## V3.2.1 — biblioteca de componentes
 Abra `componentes.html` para demonstrações e inventário de pendências. Importação React: `src/components/index.tsx` e tokens do DS (avalie colisões antes de importar). A API desacopla a navegação e os dados reais; cada app fornece os callbacks. Não substitui as telas existentes. Use Montserrat no cabeçalho/submenu Equipe se já instalado, mantendo Plus Jakarta Sans nos demais componentes. As variantes escuro e Gestão são referências para validação.
@@ -51,3 +51,6 @@ Regra global aprovada: toda ação Compartilhar abre ShareModal; não envia ou s
 
 ## V3.3.6 — Recursos oficiais
 Aba Recursos reúne logos, etiqueta vermelha de serviços, pin laranja da agenda, calendário ilustrado e cinco cores do bloco de notas do Equipe. Originais enviados e código histórico recuperado incluídos no ZIP. As pranchetas originais foram preservadas byte a byte; recortes ajustam apenas viewBox e separam rótulos. A aparência dinâmica do calendário e lembretes depende dos TSX/CSS originais. Nenhum aplicativo alterado.
+
+## V3.3.7 — Condições comerciais e Elegibilidade
+Dois ícones oficiais extraídos da prancheta enviada `outros 2.svg` (respectivamente percentual em quadrado e lista de critérios). IDs `condicoes_comerciais` e `elegibilidade`, categoria Gestão. Arquivos isolados originais preservam o path e traço 42.33; versão otimizada aplica transformação afim uniforme para grade 24 × 24, traço 1.5, currentColor. 93 ícones oficiais. Nenhum outro SVG ou aplicativo alterado.
