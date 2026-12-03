@@ -54,3 +54,6 @@ Aba Recursos reúne logos, etiqueta vermelha de serviços, pin laranja da agenda
 
 ## V3.3.7 — Condições comerciais e Elegibilidade
 Dois ícones oficiais extraídos da prancheta enviada `outros 2.svg` (respectivamente percentual em quadrado e lista de critérios). IDs `condicoes_comerciais` e `elegibilidade`, categoria Gestão. Arquivos isolados originais preservam o path e traço 42.33; versão otimizada aplica transformação afim uniforme para grade 24 × 24, traço 1.5, currentColor. 93 ícones oficiais. Nenhum outro SVG ou aplicativo alterado.
+
+## V3.3.8 — Formas de pagamento
+Oito vetores coloridos oficiais extraídos de `cartões.svg`: Pix, Diners Club, Visa, Mastercard, Elo, American Express, Hiper e Hipercard. Prancheta original preservada byte a byte em `assets/originals/cartoes.svg`; grupos originais isolados em `assets/pagamentos/`, sem redesenho nem recoloração, apenas enquadramento ajustado para cada arte. Galeria Recursos → Formas de pagamento e ZIP atualizado com 28 arquivos. 93 ícones de interface preservados; nenhum aplicativo alterado.

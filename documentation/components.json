@@ -1,5 +1,5 @@
 {
-  "version": "3.3.7",
+  "version": "3.3.8",
   "iconBase": "3.1.0",
   "sources": {
     "tsx": "https://github.com/impertisi/impertisi-equipe/blob/main/components/TeamNavigationV2.tsx",
@@ -451,6 +451,62 @@
       "category": "Ilustrações do Equipe",
       "path": "assets/equipe/bloco-notas-lavender.svg",
       "source": "StickyArt em HomeLandingExtras.tsx — papel original, sem texto"
+    },
+    {
+      "id": "pagamento-pix",
+      "label": "Pix",
+      "category": "Formas de pagamento",
+      "path": "assets/pagamentos/pix.svg",
+      "source": "cartões.svg — arte original, cores preservadas"
+    },
+    {
+      "id": "pagamento-diners-club",
+      "label": "Diners Club",
+      "category": "Formas de pagamento",
+      "path": "assets/pagamentos/diners-club.svg",
+      "source": "cartões.svg — arte original, cores preservadas"
+    },
+    {
+      "id": "pagamento-visa",
+      "label": "Visa",
+      "category": "Formas de pagamento",
+      "path": "assets/pagamentos/visa.svg",
+      "source": "cartões.svg — arte original, cores preservadas"
+    },
+    {
+      "id": "pagamento-mastercard",
+      "label": "Mastercard",
+      "category": "Formas de pagamento",
+      "path": "assets/pagamentos/mastercard.svg",
+      "source": "cartões.svg — arte original, cores preservadas"
+    },
+    {
+      "id": "pagamento-elo",
+      "label": "Elo",
+      "category": "Formas de pagamento",
+      "path": "assets/pagamentos/elo.svg",
+      "source": "cartões.svg — arte original, cores preservadas"
+    },
+    {
+      "id": "pagamento-american-express",
+      "label": "American Express",
+      "category": "Formas de pagamento",
+      "path": "assets/pagamentos/american-express.svg",
+      "source": "cartões.svg — arte original, cores preservadas"
+    },
+    {
+      "id": "pagamento-hiper",
+      "label": "Hiper",
+      "category": "Formas de pagamento",
+      "path": "assets/pagamentos/hiper.svg",
+      "source": "cartões.svg — arte original, cores preservadas"
+    },
+    {
+      "id": "pagamento-hipercard",
+      "label": "Hipercard",
+      "category": "Formas de pagamento",
+      "path": "assets/pagamentos/hipercard.svg",
+      "source": "cartões.svg — arte original, cores preservadas"
     }
   ]
 }

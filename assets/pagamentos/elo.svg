@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="2834 2712 642 442" style="fill-rule:evenodd;clip-rule:evenodd">
+<defs>
+  <style type="text/css">
+   <![CDATA[
+    .fil17 {fill:#FEFEFE}
+    .fil18 {fill:#77B6A8}
+    .fil15 {fill:#FFE700}
+    .fil10 {fill:white}
+    .fil1 {fill:#FEFEFE;fill-rule:nonzero}
+    .fil0 {fill:black;fill-rule:nonzero}
+    .fil3 {fill:#004F98;fill-rule:nonzero}
+    .fil5 {fill:#0A5195;fill-rule:nonzero}
+    .fil9 {fill:#0E74C7;fill-rule:nonzero}
+    .fil11 {fill:#192069;fill-rule:nonzero}
+    .fil16 {fill:#B3131B;fill-rule:nonzero}
+    .fil14 {fill:#F37421;fill-rule:nonzero}
+    .fil6 {fill:#F3A427;fill-rule:nonzero}
+    .fil7 {fill:#F4F4F4;fill-rule:nonzero}
+    .fil4 {fill:#F5A500;fill-rule:nonzero}
+    .fil2 {fill:#FBFBFB;fill-rule:nonzero}
+    .fil12 {fill:#FF0016;fill-rule:nonzero}
+    .fil13 {fill:#FFA916;fill-rule:nonzero}
+    .fil8 {fill:white;fill-rule:nonzero}
+   ]]>
+  </style>
+ </defs>
+<g id="_2540958619184">
+   <path class="fil0" d="M3436.69 3151.16l-562.42 0c-20.04,0 -36.29,-16.24 -36.29,-36.28l0 -362.86c0,-20.04 16.25,-36.29 36.29,-36.29l562.42 0c20.04,0 36.29,16.25 36.29,36.29l0 362.86c0,20.04 -16.25,36.28 -36.29,36.28z"/>
+   <path class="fil1" d="M3316.48 2989.69c31.75,0 55.33,-24.19 55.33,-55.94 0,-31.45 -24.19,-56.54 -55.33,-56.54 -31.75,0 -55.33,24.19 -55.33,56.24 0,31.14 24.19,56.24 55.33,56.24zm-93.43 -56.24c0,-49.29 40.22,-91.92 93.43,-91.92 47.17,0 84.06,33.26 91.92,75.29l43.84 0 0 33.86 -43.84 0c-8.17,41.73 -45.05,74.68 -91.92,74.68 -53.52,0 -93.43,-42.33 -93.43,-91.91zm-114.29 -90.71l38.1 0 0 145.13 68.94 0 0 36.28 -68.34 0c-25.09,0 -38.7,-13.6 -38.7,-38.7l0 -142.71zm-63.8 74.08c-1.81,-10.59 -6.65,-20.26 -13.6,-27.22 -9.07,-9.07 -22.38,-14.81 -38.4,-14.81 -16.03,0 -29.03,5.44 -38.7,15.12 -6.66,6.65 -12.1,15.72 -14.82,26.91l105.52 0zm-186.25 0l43.84 0c7.86,-41.73 44.15,-75.29 90.41,-75.29 52.61,0 89.5,37.49 89.5,94.03 0,6.05 -0.61,10.89 -1.21,15.12l-141.51 0c6.65,25.7 27.82,40.82 53.22,40.82 21.77,0 38.09,-8.47 51.1,-23.28l26 23.88c-17.24,19.66 -42.94,33.26 -77.1,33.26 -46.26,0 -82.55,-32.95 -90.41,-74.68l-43.84 0 0 -33.86z"/>
+  </g>
+</svg>
