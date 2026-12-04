@@ -1,4 +1,4 @@
-# Impertisi Design System — V3.3.12
+# Impertisi Design System — V3.3.13
 
 Fonte oficial: index.html e manifest.json. Consulte ambos antes de implementar qualquer alteração visual.
 
@@ -64,3 +64,6 @@ Em todas as páginas com botão de novo cadastro e lupa na mesma régua, use `Bu
 
 ## V3.3.12 — Lupa oficial universal (referência Agendamentos)
 Substitui o estilo de lupa da V3.3.11 e as variantes anteriores: somente o ícone oficial buscar, sem superfície, borda ou sombra no botão; fechar usa o SVG oficial fechar. Campo com fundo #EAF5FB, borda 1.5 px #007FA6 e raio 13 px, conforme Agendamentos. Expansão direita→esquerda em fluxo (sem sobrepor vizinhos), 360 ms cubic-bezier(.2,.8,.2,1), opacidade/borda 240 ms. Botão de cadastro reduz a +, ações secundárias recolhem. Plus Jakarta Sans 11 px, peso 500 e placeholder 400; ícones 22 px/1.5 px. BuscaCadastro e BuscaExpansivel atualizados; tema escuro e movimento reduzido preservados. Galeria legada e migração de telas que não usam os componentes compartilhados ainda pendentes. Gestão: instalador OKC 04, sem publicação de produção.
+
+## V3.3.13 — PIN ativo e inativo
+Ícones oficiais `pin-on.svg` e `pin-off.svg` extraídos da prancheta enviada att2.svg: escudo com confirmação e escudo riscado. Geometria original preservada, transformação uniforme à grade 24 × 24, contorno nominal 1,5 e currentColor. IDs pin-on e pin-off; categoria Gestão. 95 ícones oficiais. Registro TypeScript, manifesto e galeria de ícones atualizados. Integração local da listagem Equipes via teste de layout 04; layout experimental ainda não é padrão global. Sem publicação de aplicativo.
