@@ -108,3 +108,14 @@
 .ids-layered-surface{flex:1;min-width:0;border-radius:var(--ids-layer-radius) var(--ids-layer-radius) 0 0;background:var(--ids-layer-surface);padding:12px 15px calc(90px + env(safe-area-inset-bottom,0px))}
 :is([data-theme=dark],.dark,html.impertisi-admin-dark) .ids-ui.ids-layered-page{--ids-layer-surface:#152B38;--ids-layer-text:#E2EFF4}
 @media(min-width:768px){.ids-layered-surface{padding-bottom:24px}}
+
+/* V3.4.1 — Header em camadas com submenu (Orçamentos, teste 08 aprovado). */
+.ids-ui .ids-layered-header-stack{position:sticky;top:0;z-index:90;background:var(--ids-layer-blue);flex:none}
+.ids-ui .ids-layered-header-stack>.ids-layered-header{position:static;z-index:auto}
+.ids-ui .ids-layered-submenu-host{height:38px;box-sizing:border-box;padding:0 15px 6px;background:var(--ids-layer-blue);color:#fff;box-shadow:none}
+.ids-ui .ids-layered-submenu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;width:100%;max-width:1230px;height:32px;margin:0 auto;padding:3px;box-sizing:border-box;background:#00658A;border:0;border-radius:8px;box-shadow:none}
+.ids-ui .ids-layered-submenu>button{position:relative;display:flex;align-items:center;justify-content:center;min-width:0;box-sizing:border-box;height:26px;min-height:26px;max-height:26px;padding:0 5px;margin:0;border:0;border-radius:5px;box-shadow:none;background:transparent;color:#D6EDF4;cursor:pointer;font-family:inherit;font-size:11px;font-weight:400;line-height:1.3;letter-spacing:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:background-color 180ms ease,color 180ms ease}
+.ids-ui .ids-layered-submenu>button[aria-pressed=true]{background:#007FA6;color:#fff;font-weight:600}
+.ids-ui .ids-layered-submenu>button::before,.ids-ui .ids-layered-submenu>button::after{display:none;content:none}
+.ids-ui .ids-layered-submenu>button:focus-visible{outline:2px solid #fff;outline-offset:-2px}
+@media(prefers-reduced-motion:reduce){.ids-ui .ids-layered-submenu>button{transition:none}}
