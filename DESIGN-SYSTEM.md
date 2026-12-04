@@ -1,4 +1,4 @@
-# Impertisi Design System — V3.3.2
+# Impertisi Design System — V3.3.11
 
 Fonte oficial: index.html e manifest.json. Consulte ambos antes de implementar qualquer alteração visual.
 
@@ -58,3 +58,6 @@ Oito vetores coloridos oficiais extraídos de `cartões.svg`: Pix, Diners Club, 
 
 ## V3.3.10 — PDF oficial atualizado
 `PDF.svg` substituído pelo desenho enviado em `att pdf.svg`: documento com contorno arredondado e letras PDF preenchidas em vetor. Os dois paths originais foram isolados da prancheta; normalização uniforme à grade 24 × 24, contorno 1.5 e currentColor. ID PDF, categoria Ações e total de 93 ícones preservados. Registro TypeScript, galeria e pop-up de compartilhamento sincronizados. Versão otimizada anterior arquivada em documentation/originals/PDF-v3.3.9.svg. Nenhum aplicativo alterado.
+
+## V3.3.11 — Busca expansível com cadastro (padrão global aprovado)
+Em todas as páginas com botão de novo cadastro e lupa na mesma régua, use `BuscaCadastro` de `src/components/index.tsx` e seus estilos de `src/components/components.css`. Estado fechado: botão primário azul #00759C com ícone oficial novo_mais e rótulo branco; lupa à direita; ação secundária opcional. Estado aberto: botão primário reduzido a 42 × 42 px somente com o + (continua funcional e com nome acessível); ação secundária recolhe e fica indisponível para foco e clique; campo ocupa o espaço restante. Fechar restaura a régua, limpa o filtro e devolve o foco à lupa. Escape fecha a busca. Transição 280 ms, respeita prefers-reduced-motion; temas claro/escuro. Plus Jakarta Sans, 11 px (campo peso 500, placeholder 400); altura visual 42 px, exceção aprovada para esta régua; ícones oficiais 22 px com traço 1,5 px. Em Equipes a ação secundária Testar acesso usa o ID oficial `token`. Não confundir com buscas sem ação de cadastro, que preservam sua variante. Integração local do Gestão via instalador Equipes OKC 02–03; validação visual e publicação dos apps independentes.
