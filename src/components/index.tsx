@@ -61,10 +61,23 @@ export function BuscaCadastro({value,onChange,placeholder,newLabel,onNew,disable
  </div>;
 }
 
-/** V3.4.0 — padrão preferencial de páginas do Gestão. */
-export function LayeredPage({title,onBack,actions,children,variant="list"}:{title:ReactNode;onBack?:()=>void;actions?:ReactNode;children:ReactNode;variant?:"list"|"details"|"dashboard"}){
+/** V3.4.1 — submenu segmentado oficial do header Gestão. */
+export type LayeredSubmenuOption={id:string;label:string};
+export function LayeredSubmenu({options,value,onChange,label="Submenu"}:{options:readonly LayeredSubmenuOption[];value:string;onChange:(id:string)=>void;label?:string}){
+ return <nav className="ids-layered-submenu-host" aria-label={label}>
+   <div className="ids-layered-submenu" style={{gridTemplateColumns:`repeat(${Math.max(1,options.length)},minmax(0,1fr))`}}>
+     {options.map(option=><button key={option.id} type="button" aria-pressed={option.id===value} onClick={()=>onChange(option.id)}>{option.label}</button>)}
+   </div>
+ </nav>;
+}
+
+/** V3.4.1 — padrão preferencial de páginas do Gestão, com submenu opcional. */
+export function LayeredPage({title,onBack,actions,children,variant="list",submenu}:{title:ReactNode;onBack?:()=>void;actions?:ReactNode;children:ReactNode;variant?:"list"|"details"|"dashboard";submenu?:{options:readonly LayeredSubmenuOption[];value:string;onChange:(id:string)=>void;label?:string}}){
  return <section className="ids-ui ids-layered-page" data-variant={variant}>
-   <header className="ids-layered-header">{onBack&&<button type="button" aria-label="Voltar" onClick={onBack}><ImpertisiIcon name="voltar" size={22} strokePx={1.6}/></button>}<h1>{title}</h1><div className="ids-layered-actions">{actions}</div></header>
+   <div className="ids-layered-header-stack">
+     <header className="ids-layered-header">{onBack&&<button type="button" aria-label="Voltar" onClick={onBack}><ImpertisiIcon name="voltar" size={22} strokePx={1.6}/></button>}<h1>{title}</h1><div className="ids-layered-actions">{actions}</div></header>
+     {submenu&&submenu.options.length>0&&<LayeredSubmenu {...submenu}/>}
+   </div>
    <div className="ids-layered-surface">{children}</div>
  </section>;
 }
