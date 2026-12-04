@@ -1,5 +1,5 @@
 {
-  "version": "3.3.13",
+  "version": "3.4.0",
   "source": "impertisi-design-system-v3.1.html",
   "icons": [
     {
@@ -902,5 +902,20 @@
     "assets/originals/logos.svg",
     "assets/originals/pins.svg",
     "assets/originals/cartoes.svg"
-  ]
+  ],
+  "layout": {
+    "gestao": {
+      "preferred": "LayeredPage",
+      "variants": [
+        "list",
+        "details",
+        "dashboard"
+      ],
+      "headerHeight": 40,
+      "headerColor": "#00759C",
+      "surfaceRadius": 22,
+      "iconStrokePx": 1.6,
+      "pullToRefreshThresholdPx": 90
+    }
+  }
 }
