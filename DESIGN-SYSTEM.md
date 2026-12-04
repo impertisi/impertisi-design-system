@@ -1,4 +1,4 @@
-# Impertisi Design System — V3.3.13
+# Impertisi Design System — V3.4.0
 
 Fonte oficial: index.html e manifest.json. Consulte ambos antes de implementar qualquer alteração visual.
 
@@ -70,3 +70,13 @@ Substitui o estilo de lupa da V3.3.11 e as variantes anteriores: somente o ícon
 
 ### Errata V3.3.13 — renderização PIN
 Coordenadas dos dois vetores normalizadas diretamente na grade 24 × 24, eliminando o grupo com transformação e traço 42.33, incompatível com vector-effect: non-scaling-stroke. Desenhos originais preservados, sem alterar IDs. Correção nos SVGs otimizados, registro e galeria; teste isolado em Chromium confirmou a eliminação dos quadrados. Integração local Gestão: teste de layout 05.
+
+## V3.4.0 — Página em camadas (Layered Page)
+Padrão oficial preferencial para todas as páginas internas do Gestão, aprovado a partir de Equipes teste 12. Não altera automaticamente Equipe nem Calculadora.
+- Cabeçalho azul institucional #00759C, fixo/sticky durante o gesto, altura visual 40 px mais área segura, título em caixa de frase à esquerda junto à seta, ícones oficiais de 22 px com traço de 1,6 px; ações reais à direita. Não duplicar título/voltar quando redundantes.
+- Superfície contínua, branca (ou token escuro correspondente), raio superior 22 px, margens internas 15 px. Não eliminar cards funcionais, mapas, gráficos ou informações necessárias.
+- Variantes Layered List, Layered Details e Layered Dashboard. Componente estrutural `LayeredPage` em src/components/index.tsx, CSS em src/components/components.css.
+- Listagens: indicadores em linha com sublinhado ativo; lupa expansível conforme BuscaCadastro; divisórias discretas e respiro. Detalhes: seções contínuas e ações contextuais preservadas. Dashboard: preservar indicadores e navegação.
+- Atualização por gesto: deslocar somente a superfície; limiar aproximado de 90 px; ícone oficial Atualizar branco sobre azul, gira enquanto a atualização real está pendente; retorno suave, cancelamento de gesto curto e proteção contra duplicação. Usar quando houver callback real de atualização, sem inventar chamadas ou recarregar silenciosamente a página. Não retirar a única ação funcional de atualização antes de integrar o gesto; acessibilidade por teclado preservada.
+- Cadastro/edição: Bottom Sheet quando adequado, rolagem interna, cabeçalho e ação de salvar fixos; Toast oficial após gravação confirmada. Não mudar validação ou regras de negócio como parte da migração visual.
+- Cabeçalhos e componentes anteriores mantidos por compatibilidade. O componente estrutural não executa requisições: cada módulo integra seus próprios eventos. Sem alteração de SVGs ou publicação de aplicativos.
