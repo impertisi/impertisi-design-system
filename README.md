@@ -63,3 +63,6 @@ Oito vetores coloridos oficiais extraídos de `cartões.svg`: Pix, Diners Club, 
 
 ## V3.3.10 — PDF oficial atualizado
 `PDF.svg` substituído pelo desenho enviado em `att pdf.svg`: documento com contorno arredondado e letras PDF preenchidas em vetor. Os dois paths originais foram isolados da prancheta; normalização uniforme à grade 24 × 24, contorno 1.5 e currentColor. ID PDF, categoria Ações e total de 93 ícones preservados. Registro TypeScript, galeria e pop-up de compartilhamento sincronizados. Versão otimizada anterior arquivada em documentation/originals/PDF-v3.3.9.svg. Nenhum aplicativo alterado.
+
+## V3.3.13 — PIN ativo e inativo
+Ícones oficiais `pin-on.svg` e `pin-off.svg` extraídos da prancheta enviada att2.svg: escudo com confirmação e escudo riscado. Geometria original preservada, transformação uniforme à grade 24 × 24, contorno nominal 1,5 e currentColor. IDs pin-on e pin-off; categoria Gestão. 95 ícones oficiais. Registro TypeScript, manifesto e galeria de ícones atualizados. Integração local da listagem Equipes via teste de layout 04; layout experimental ainda não é padrão global. Sem publicação de aplicativo.
