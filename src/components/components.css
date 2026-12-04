@@ -97,3 +97,14 @@
 :is([data-theme=dark],.dark,html.impertisi-admin-dark) .ids-ui.ids-cadastro-search .ids-cadastro-field{background:#264454}
 :is([data-theme=dark],.dark,html.impertisi-admin-dark) .ids-ui.ids-cadastro-search .ids-cadastro-field input{color:#D1E7F0}
 @media(prefers-reduced-motion:reduce){.ids-ui.ids-cadastro-search *,.ids-ui .ids-search-host *{transition:none!important}}
+
+/* V3.4.0 — Layered Page (Gestão). */
+.ids-ui.ids-layered-page{--ids-layer-blue:#00759C;--ids-layer-surface:#fff;--ids-layer-text:#153A50;--ids-layer-radius:22px;display:flex;flex-direction:column;min-height:100dvh;background:var(--ids-layer-blue);color:var(--ids-layer-text)}
+.ids-layered-header{position:sticky;top:0;z-index:90;display:flex;align-items:center;gap:0;min-height:calc(40px + env(safe-area-inset-top,0px));padding:env(safe-area-inset-top,0px) 10px 0;color:#fff;background:var(--ids-layer-blue)}
+.ids-layered-header h1{flex:1;min-width:0;margin:0;padding:0 4px;font-size:14px;font-weight:700;line-height:20px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:left}
+.ids-layered-header button{display:grid;place-items:center;flex:none;width:36px;min-height:40px;border:0;background:transparent;color:inherit;padding:0}
+.ids-layered-header button:focus-visible{outline:2px solid white;outline-offset:-3px}
+.ids-layered-actions{display:flex;align-items:center;flex:none;gap:2px}
+.ids-layered-surface{flex:1;min-width:0;border-radius:var(--ids-layer-radius) var(--ids-layer-radius) 0 0;background:var(--ids-layer-surface);padding:12px 15px calc(90px + env(safe-area-inset-bottom,0px))}
+:is([data-theme=dark],.dark,html.impertisi-admin-dark) .ids-ui.ids-layered-page{--ids-layer-surface:#152B38;--ids-layer-text:#E2EFF4}
+@media(min-width:768px){.ids-layered-surface{padding-bottom:24px}}
