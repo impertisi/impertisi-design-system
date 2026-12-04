@@ -1,5 +1,5 @@
 {
-  "version": "3.3.10",
+  "version": "3.3.11",
   "iconBase": "3.1.0",
   "sources": {
     "tsx": "https://github.com/impertisi/impertisi-equipe/blob/main/components/TeamNavigationV2.tsx",
@@ -187,6 +187,13 @@
       "name": "Recursos oficiais",
       "status": "oficial",
       "notes": "Logos, etiqueta de serviços, pin agenda e ilustrações Equipe; código-fonte histórico em assets/equipe/originals."
+    },
+    {
+      "category": "componentes",
+      "name": "Busca expansível com cadastro",
+      "status": "implementado",
+      "component": "BuscaCadastro",
+      "notes": "Padrão global aprovado: + permanece em 42 px, ação secundária recolhe, campo Jakarta 11 px, transição 280 ms e Escape. Equipes: token. Sem alteração da variante de busca sem cadastro."
     }
   ],
   "catalog": [
