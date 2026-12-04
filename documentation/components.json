@@ -1,5 +1,5 @@
 {
-  "version": "3.3.11",
+  "version": "3.3.12",
   "iconBase": "3.1.0",
   "sources": {
     "tsx": "https://github.com/impertisi/impertisi-equipe/blob/main/components/TeamNavigationV2.tsx",
@@ -68,8 +68,8 @@
     {
       "category": "componentes",
       "name": "Busca expansível",
-      "status": "extraido",
-      "notes": "Expansão da direita para a esquerda: 360 ms; opacidade 240 ms.",
+      "status": "implementado",
+      "notes": "Referência oficial Agendamentos: lupa sem fundo, borda ou sombra; campo #EAF5FB, borda 1.5 px #007FA6; expansão em fluxo 360 ms, opacidade 240 ms; Jakarta 11 px; SVGs oficiais 22 px / 1.5 px. Cadastro mantém +, ação secundária recolhe; sem sobreposição.",
       "component": "BuscaExpansivel"
     },
     {
@@ -193,7 +193,7 @@
       "name": "Busca expansível com cadastro",
       "status": "implementado",
       "component": "BuscaCadastro",
-      "notes": "Padrão global aprovado: + permanece em 42 px, ação secundária recolhe, campo Jakarta 11 px, transição 280 ms e Escape. Equipes: token. Sem alteração da variante de busca sem cadastro."
+      "notes": "Referência oficial Agendamentos: lupa sem fundo, borda ou sombra; campo #EAF5FB, borda 1.5 px #007FA6; expansão em fluxo 360 ms, opacidade 240 ms; Jakarta 11 px; SVGs oficiais 22 px / 1.5 px. Cadastro mantém +, ação secundária recolhe; sem sobreposição."
     }
   ],
   "catalog": [
