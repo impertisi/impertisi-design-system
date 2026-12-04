@@ -55,3 +55,6 @@ Oito vetores coloridos oficiais extraídos de `cartões.svg`: Pix, Diners Club, 
 
 ## V3.3.9 — WhatsApp oficial atualizado
 `social_whatsapp.svg` substituído pelo desenho enviado em `att whatsapp.svg`: telefone preenchido e balão contornado. Os dois paths da prancheta são preservados no SVG de origem isolado; a versão otimizada usa transformação uniforme para grade 24 × 24, contorno 1.5 e currentColor. ID, nome, categoria e total de 93 ícones mantidos. Galeria, registro TypeScript e SVG embutido do compartilhamento sincronizados. Versão anterior arquivada em documentation/originals/social_whatsapp-v3.3.8.svg. Nenhum aplicativo alterado.
+
+## V3.3.10 — PDF oficial atualizado
+`PDF.svg` substituído pelo desenho enviado em `att pdf.svg`: documento com contorno arredondado e letras PDF preenchidas em vetor. Os dois paths originais foram isolados da prancheta; normalização uniforme à grade 24 × 24, contorno 1.5 e currentColor. ID PDF, categoria Ações e total de 93 ícones preservados. Registro TypeScript, galeria e pop-up de compartilhamento sincronizados. Versão otimizada anterior arquivada em documentation/originals/PDF-v3.3.9.svg. Nenhum aplicativo alterado.
