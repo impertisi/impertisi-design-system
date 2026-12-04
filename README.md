@@ -66,3 +66,13 @@ Oito vetores coloridos oficiais extraídos de `cartões.svg`: Pix, Diners Club, 
 
 ## V3.3.13 — PIN ativo e inativo
 Ícones oficiais `pin-on.svg` e `pin-off.svg` extraídos da prancheta enviada att2.svg: escudo com confirmação e escudo riscado. Geometria original preservada, transformação uniforme à grade 24 × 24, contorno nominal 1,5 e currentColor. IDs pin-on e pin-off; categoria Gestão. 95 ícones oficiais. Registro TypeScript, manifesto e galeria de ícones atualizados. Integração local da listagem Equipes via teste de layout 04; layout experimental ainda não é padrão global. Sem publicação de aplicativo.
+
+## V3.4.0 — Página em camadas (Layered Page)
+Padrão oficial preferencial para todas as páginas internas do Gestão, aprovado a partir de Equipes teste 12. Não altera automaticamente Equipe nem Calculadora.
+- Cabeçalho azul institucional #00759C, fixo/sticky durante o gesto, altura visual 40 px mais área segura, título em caixa de frase à esquerda junto à seta, ícones oficiais de 22 px com traço de 1,6 px; ações reais à direita. Não duplicar título/voltar quando redundantes.
+- Superfície contínua, branca (ou token escuro correspondente), raio superior 22 px, margens internas 15 px. Não eliminar cards funcionais, mapas, gráficos ou informações necessárias.
+- Variantes Layered List, Layered Details e Layered Dashboard. Componente estrutural `LayeredPage` em src/components/index.tsx, CSS em src/components/components.css.
+- Listagens: indicadores em linha com sublinhado ativo; lupa expansível conforme BuscaCadastro; divisórias discretas e respiro. Detalhes: seções contínuas e ações contextuais preservadas. Dashboard: preservar indicadores e navegação.
+- Atualização por gesto: deslocar somente a superfície; limiar aproximado de 90 px; ícone oficial Atualizar branco sobre azul, gira enquanto a atualização real está pendente; retorno suave, cancelamento de gesto curto e proteção contra duplicação. Usar quando houver callback real de atualização, sem inventar chamadas ou recarregar silenciosamente a página. Não retirar a única ação funcional de atualização antes de integrar o gesto; acessibilidade por teclado preservada.
+- Cadastro/edição: Bottom Sheet quando adequado, rolagem interna, cabeçalho e ação de salvar fixos; Toast oficial após gravação confirmada. Não mudar validação ou regras de negócio como parte da migração visual.
+- Cabeçalhos e componentes anteriores mantidos por compatibilidade. O componente estrutural não executa requisições: cada módulo integra seus próprios eventos. Sem alteração de SVGs ou publicação de aplicativos.
