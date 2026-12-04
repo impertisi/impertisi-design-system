@@ -1,4 +1,4 @@
-# Impertisi Design System — V3.3.11
+# Impertisi Design System — V3.3.12
 
 Fonte oficial: index.html e manifest.json. Consulte ambos antes de implementar qualquer alteração visual.
 
@@ -61,3 +61,6 @@ Oito vetores coloridos oficiais extraídos de `cartões.svg`: Pix, Diners Club, 
 
 ## V3.3.11 — Busca expansível com cadastro (padrão global aprovado)
 Em todas as páginas com botão de novo cadastro e lupa na mesma régua, use `BuscaCadastro` de `src/components/index.tsx` e seus estilos de `src/components/components.css`. Estado fechado: botão primário azul #00759C com ícone oficial novo_mais e rótulo branco; lupa à direita; ação secundária opcional. Estado aberto: botão primário reduzido a 42 × 42 px somente com o + (continua funcional e com nome acessível); ação secundária recolhe e fica indisponível para foco e clique; campo ocupa o espaço restante. Fechar restaura a régua, limpa o filtro e devolve o foco à lupa. Escape fecha a busca. Transição 280 ms, respeita prefers-reduced-motion; temas claro/escuro. Plus Jakarta Sans, 11 px (campo peso 500, placeholder 400); altura visual 42 px, exceção aprovada para esta régua; ícones oficiais 22 px com traço 1,5 px. Em Equipes a ação secundária Testar acesso usa o ID oficial `token`. Não confundir com buscas sem ação de cadastro, que preservam sua variante. Integração local do Gestão via instalador Equipes OKC 02–03; validação visual e publicação dos apps independentes.
+
+## V3.3.12 — Lupa oficial universal (referência Agendamentos)
+Substitui o estilo de lupa da V3.3.11 e as variantes anteriores: somente o ícone oficial buscar, sem superfície, borda ou sombra no botão; fechar usa o SVG oficial fechar. Campo com fundo #EAF5FB, borda 1.5 px #007FA6 e raio 13 px, conforme Agendamentos. Expansão direita→esquerda em fluxo (sem sobrepor vizinhos), 360 ms cubic-bezier(.2,.8,.2,1), opacidade/borda 240 ms. Botão de cadastro reduz a +, ações secundárias recolhem. Plus Jakarta Sans 11 px, peso 500 e placeholder 400; ícones 22 px/1.5 px. BuscaCadastro e BuscaExpansivel atualizados; tema escuro e movimento reduzido preservados. Galeria legada e migração de telas que não usam os componentes compartilhados ainda pendentes. Gestão: instalador OKC 04, sem publicação de produção.
