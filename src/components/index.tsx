@@ -46,3 +46,17 @@ export type {ShareModalProps,ShareMode} from "./ShareModal";
 
 export {RefreshButton} from "./RefreshButton";
 export type {RefreshButtonProps} from "./RefreshButton";
+
+ // IMPERTISI_BUSCA_CADASTRO_V1
+export type BuscaCadastroProps={value:string;onChange:(value:string)=>void;placeholder:string;newLabel:string;onNew:()=>void;disabled?:boolean;resetKey?:string;secondaryAction?:{label:string;icon:IconName;onClick:()=>void;disabled?:boolean}};
+export function BuscaCadastro({value,onChange,placeholder,newLabel,onNew,disabled=false,resetKey,secondaryAction}:BuscaCadastroProps){
+ const [open,setOpen]=useState(false);const input=useRef<HTMLInputElement>(null);const toggle=useRef<HTMLButtonElement>(null);const id=useId();
+ useEffect(()=>{setOpen(false)},[resetKey]);
+ useEffect(()=>{if(open)input.current?.focus()},[open]);
+ const close=()=>{setOpen(false);onChange('');toggle.current?.focus()};
+ return <div className="ids-ui ids-cadastro-search" data-open={open}>
+  <button type="button" className="ids-cadastro-new" aria-label={newLabel} title={newLabel} disabled={disabled} onClick={onNew}><ImpertisiIcon name="novo_mais" size={22} strokePx={1.5}/><span aria-hidden="true">{newLabel}</span></button>
+  {secondaryAction&&<div className="ids-cadastro-secondary" aria-hidden={open}><button type="button" disabled={open||secondaryAction.disabled} tabIndex={open?-1:0} onClick={secondaryAction.onClick}><ImpertisiIcon name={secondaryAction.icon} size={22} strokePx={1.5}/><span>{secondaryAction.label}</span></button></div>}
+  <div className="ids-cadastro-expand"><div className="ids-cadastro-field" data-open={open} id={id} aria-hidden={!open}><input ref={input} type="search" autoComplete="off" enterKeyHint="search" aria-label={placeholder} placeholder={placeholder} value={value} tabIndex={open?0:-1} disabled={!open} onChange={e=>onChange(e.target.value)} onKeyDown={e=>{if(e.key==='Escape'){e.preventDefault();close()}}}/></div><button ref={toggle} type="button" className="ids-cadastro-toggle" aria-label={open?'Fechar busca':'Abrir busca'} aria-expanded={open} aria-controls={id} onClick={()=>open?close():setOpen(true)}><ImpertisiIcon name={open?'fechar':'buscar'} size={22} strokePx={1.5}/></button></div>
+ </div>;
+}
