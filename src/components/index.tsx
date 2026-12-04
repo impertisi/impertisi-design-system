@@ -60,3 +60,11 @@ export function BuscaCadastro({value,onChange,placeholder,newLabel,onNew,disable
   <div className="ids-cadastro-expand"><div className="ids-cadastro-field" data-open={open} id={id} aria-hidden={!open}><input ref={input} type="search" autoComplete="off" enterKeyHint="search" aria-label={placeholder} placeholder={placeholder} value={value} tabIndex={open?0:-1} disabled={!open} onChange={e=>onChange(e.target.value)} onKeyDown={e=>{if(e.key==='Escape'){e.preventDefault();close()}}}/></div><button ref={toggle} type="button" className="ids-cadastro-toggle" aria-label={open?'Fechar busca':'Abrir busca'} aria-expanded={open} aria-controls={id} onClick={()=>open?close():setOpen(true)}><ImpertisiIcon name={open?'fechar':'buscar'} size={22} strokePx={1.5}/></button></div>
  </div>;
 }
+
+/** V3.4.0 — padrão preferencial de páginas do Gestão. */
+export function LayeredPage({title,onBack,actions,children,variant="list"}:{title:ReactNode;onBack?:()=>void;actions?:ReactNode;children:ReactNode;variant?:"list"|"details"|"dashboard"}){
+ return <section className="ids-ui ids-layered-page" data-variant={variant}>
+   <header className="ids-layered-header">{onBack&&<button type="button" aria-label="Voltar" onClick={onBack}><ImpertisiIcon name="voltar" size={22} strokePx={1.6}/></button>}<h1>{title}</h1><div className="ids-layered-actions">{actions}</div></header>
+   <div className="ids-layered-surface">{children}</div>
+ </section>;
+}
