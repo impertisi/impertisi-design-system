@@ -67,3 +67,6 @@ Substitui o estilo de lupa da V3.3.11 e as variantes anteriores: somente o ícon
 
 ## V3.3.13 — PIN ativo e inativo
 Ícones oficiais `pin-on.svg` e `pin-off.svg` extraídos da prancheta enviada att2.svg: escudo com confirmação e escudo riscado. Geometria original preservada, transformação uniforme à grade 24 × 24, contorno nominal 1,5 e currentColor. IDs pin-on e pin-off; categoria Gestão. 95 ícones oficiais. Registro TypeScript, manifesto e galeria de ícones atualizados. Integração local da listagem Equipes via teste de layout 04; layout experimental ainda não é padrão global. Sem publicação de aplicativo.
+
+### Errata V3.3.13 — renderização PIN
+Coordenadas dos dois vetores normalizadas diretamente na grade 24 × 24, eliminando o grupo com transformação e traço 42.33, incompatível com vector-effect: non-scaling-stroke. Desenhos originais preservados, sem alterar IDs. Correção nos SVGs otimizados, registro e galeria; teste isolado em Chromium confirmou a eliminação dos quadrados. Integração local Gestão: teste de layout 05.
