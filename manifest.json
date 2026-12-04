@@ -1,5 +1,5 @@
 {
-  "version": "3.3.10",
+  "version": "3.3.13",
   "source": "impertisi-design-system-v3.1.html",
   "icons": [
     {
@@ -745,6 +745,22 @@
       "cat": "Gestão",
       "fn": "Definir critérios e requisitos de elegibilidade para regras comerciais e campanhas.",
       "path": "icons/optimized/elegibilidade.svg"
+    },
+    {
+      "id": "pin-on",
+      "file": "pin-on.svg",
+      "label": "PIN ativo",
+      "cat": "Gestão",
+      "fn": "Indica PIN de acesso configurado.",
+      "path": "icons/optimized/pin-on.svg"
+    },
+    {
+      "id": "pin-off",
+      "file": "pin-off.svg",
+      "label": "PIN inativo",
+      "cat": "Gestão",
+      "fn": "Indica PIN de acesso não configurado.",
+      "path": "icons/optimized/pin-off.svg"
     }
   ],
   "components": "documentation/components.json",
