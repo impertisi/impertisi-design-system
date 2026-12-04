@@ -75,3 +75,25 @@
 .ids-cadastro-search .ids-cadastro-toggle{flex:0 0 42px;width:42px;border:1px solid #D7E7EE;background:#fff;color:#00759C;padding:0}
 :is([data-theme=dark],.dark,html.impertisi-admin-dark) .ids-cadastro-search :is(.ids-cadastro-toggle,.ids-cadastro-secondary button,.ids-cadastro-field input){background:#243C49;border-color:#42616F;color:#D1E7F0}
 @media(prefers-reduced-motion:reduce){.ids-cadastro-search,.ids-cadastro-search *{transition:none!important;animation:none!important}}
+
+/* IMPERTISI_LUPA_OFICIAL_V2 — referência Agendamentos */
+.ids-ui.ids-cadastro-search{--ids-motion:360ms cubic-bezier(.2,.8,.2,1)}
+.ids-ui.ids-cadastro-search .ids-cadastro-expand{gap:0}
+.ids-ui.ids-cadastro-search[data-open=true] .ids-cadastro-expand{gap:3px}
+.ids-ui.ids-cadastro-search .ids-cadastro-toggle,.ids-ui .ids-search-host .ids-search-button{background:transparent!important;border:0!important;box-shadow:none!important;color:#00759C!important;padding:0}
+.ids-ui.ids-cadastro-search .ids-cadastro-field{box-sizing:border-box;height:42px;border:1.5px solid transparent;border-radius:13px;background:#EAF5FB;transition:opacity 240ms ease,border-color 240ms ease}
+.ids-ui.ids-cadastro-search .ids-cadastro-field[data-open=true]{border-color:#007FA6}
+.ids-ui.ids-cadastro-search .ids-cadastro-field input{height:100%;width:100%;border:0!important;border-radius:inherit;box-shadow:none!important;background:transparent!important;color:#1A536A;padding:0 8px;outline:0;font-weight:500!important}
+.ids-ui.ids-cadastro-search .ids-cadastro-field input::placeholder{color:#7A99AA;font-weight:400!important}
+.ids-ui .ids-search-host{min-width:0;gap:0}
+.ids-ui .ids-search-host .ids-search-brand{flex:1 1 0;min-width:0;overflow:hidden;white-space:nowrap;font-family:var(--font-plus-jakarta-sans,"Plus Jakarta Sans",sans-serif);transition:flex 360ms cubic-bezier(.2,.8,.2,1),opacity 240ms ease}
+.ids-ui .ids-search-host[data-open=true] .ids-search-brand{flex:0 1 0;opacity:0;pointer-events:none}
+.ids-ui .ids-search-host .ids-search-field{position:static;transform:none;box-sizing:border-box;min-width:0;width:0;flex:0 1 0;height:42px;border-radius:13px;transition:flex 360ms cubic-bezier(.2,.8,.2,1),opacity 240ms ease,border-color 240ms ease}
+.ids-ui .ids-search-host .ids-search-field[data-open=true]{width:auto;flex:1 1 0;border-color:#007FA6}
+.ids-ui .ids-search-host .ids-search-field input{font:500 11px var(--font-plus-jakarta-sans,"Plus Jakarta Sans",sans-serif);padding:0 8px;box-sizing:border-box;background:transparent!important}
+.ids-ui .ids-search-host .ids-search-field input::placeholder{font-weight:400}
+.ids-ui .ids-search-host .ids-search-button{width:42px;height:42px;flex:0 0 42px}
+:is([data-theme=dark],.dark,html.impertisi-admin-dark) :is(.ids-ui.ids-cadastro-search .ids-cadastro-toggle,.ids-ui .ids-search-host .ids-search-button){color:#AEE8F8!important;background:transparent!important}
+:is([data-theme=dark],.dark,html.impertisi-admin-dark) .ids-ui.ids-cadastro-search .ids-cadastro-field{background:#264454}
+:is([data-theme=dark],.dark,html.impertisi-admin-dark) .ids-ui.ids-cadastro-search .ids-cadastro-field input{color:#D1E7F0}
+@media(prefers-reduced-motion:reduce){.ids-ui.ids-cadastro-search *,.ids-ui .ids-search-host *{transition:none!important}}
