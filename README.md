@@ -57,3 +57,6 @@ Dois ícones oficiais extraídos da prancheta enviada `outros 2.svg` (respectiva
 
 ## V3.3.8 — Formas de pagamento
 Oito vetores coloridos oficiais extraídos de `cartões.svg`: Pix, Diners Club, Visa, Mastercard, Elo, American Express, Hiper e Hipercard. Prancheta original preservada byte a byte em `assets/originals/cartoes.svg`; grupos originais isolados em `assets/pagamentos/`, sem redesenho nem recoloração, apenas enquadramento ajustado para cada arte. Galeria Recursos → Formas de pagamento e ZIP atualizado com 28 arquivos. 93 ícones de interface preservados; nenhum aplicativo alterado.
+
+## V3.3.9 — WhatsApp oficial atualizado
+`social_whatsapp.svg` substituído pelo desenho enviado em `att whatsapp.svg`: telefone preenchido e balão contornado. Os dois paths da prancheta são preservados no SVG de origem isolado; a versão otimizada usa transformação uniforme para grade 24 × 24, contorno 1.5 e currentColor. ID, nome, categoria e total de 93 ícones mantidos. Galeria, registro TypeScript e SVG embutido do compartilhamento sincronizados. Versão anterior arquivada em documentation/originals/social_whatsapp-v3.3.8.svg. Nenhum aplicativo alterado.
