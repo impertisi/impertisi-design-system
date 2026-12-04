@@ -49,3 +49,29 @@
 @keyframes ids-toast-in{from{opacity:0;transform:translateY(7px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
 @keyframes ids-toast-out{to{opacity:0;transform:translateY(-5px) scale(.98)}}
 @media(prefers-reduced-motion:reduce){.ids-toast-message[data-phase]{animation:none!important}.ids-toast-message[data-phase=exit]{opacity:0}}
+
+/* IMPERTISI_BUSCA_CADASTRO_V1 */
+.ids-ui.ids-cadastro-search{display:flex;align-items:center;gap:0;min-width:0;width:100%;font-family:var(--font-plus-jakarta-sans,"Plus Jakarta Sans",sans-serif);--gestao-icon-px:1.5;--sw:1.63636;--ids-motion:280ms cubic-bezier(.2,.8,.2,1)}
+.ids-cadastro-search button,.ids-cadastro-search input{box-sizing:border-box;font-family:inherit!important;font-size:11px!important;line-height:1.3;min-width:0}
+.ids-cadastro-search button{display:flex;align-items:center;justify-content:center;gap:5px;height:42px;min-height:42px;border-radius:12px;font-weight:700;white-space:nowrap;cursor:pointer;padding:0 5px}
+.ids-cadastro-search button svg{flex:none}
+.ids-cadastro-search button:disabled{cursor:default;opacity:.5}
+.ids-ui.ids-cadastro-search .ids-cadastro-new{flex:1 1 0;overflow:hidden;border:1px solid #00759C!important;background:#00759C!important;color:#fff!important;transition:flex var(--ids-motion),gap var(--ids-motion),padding var(--ids-motion)}
+.ids-cadastro-new span{max-width:240px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;opacity:1;transition:max-width var(--ids-motion),opacity 140ms ease}
+.ids-cadastro-search[data-open=true] .ids-cadastro-new{flex:0 0 42px;gap:0;padding:0}
+.ids-cadastro-search[data-open=true] .ids-cadastro-new span{max-width:0;opacity:0}
+.ids-cadastro-secondary{flex:1 1 0;min-width:0;margin-left:8px;overflow:hidden;opacity:1;visibility:visible;transition:flex var(--ids-motion),margin var(--ids-motion),opacity 140ms ease,visibility 0s}
+.ids-cadastro-secondary button{width:100%;border:1px solid #D7E7EE;background:#fff;color:#00759C;overflow:hidden}
+.ids-cadastro-secondary span{min-width:0;overflow:hidden;text-overflow:ellipsis}
+.ids-cadastro-search[data-open=true] .ids-cadastro-secondary{flex:0 0 0;margin-left:0;opacity:0;visibility:hidden;pointer-events:none;transition:flex var(--ids-motion),margin var(--ids-motion),opacity 140ms ease,visibility 0s 280ms}
+.ids-cadastro-expand{display:flex;align-items:center;min-width:42px;flex:0 0 42px;margin-left:8px;gap:0;transition:flex var(--ids-motion),gap var(--ids-motion)}
+.ids-cadastro-search[data-open=true] .ids-cadastro-expand{flex:1 1 0;gap:6px}
+.ids-cadastro-field{flex:1;min-width:0;overflow:hidden;opacity:0;pointer-events:none;transition:opacity 140ms ease;height:42px}
+.ids-cadastro-field[data-open=true]{opacity:1;pointer-events:auto}
+.ids-cadastro-search .ids-cadastro-field input{height:42px;width:100%;min-width:0;padding:0 9px;border:1px solid #DCE8ED;border-radius:12px;background:#fff;color:#153A50;font-weight:500!important;outline:none;appearance:none}
+.ids-cadastro-search .ids-cadastro-field input::placeholder{font-family:inherit;font-size:11px!important;font-weight:400!important;color:#8298A2}
+.ids-cadastro-search .ids-cadastro-field input:focus{border-color:#00759C}
+.ids-cadastro-field input::-webkit-search-cancel-button{display:none}
+.ids-cadastro-search .ids-cadastro-toggle{flex:0 0 42px;width:42px;border:1px solid #D7E7EE;background:#fff;color:#00759C;padding:0}
+:is([data-theme=dark],.dark,html.impertisi-admin-dark) .ids-cadastro-search :is(.ids-cadastro-toggle,.ids-cadastro-secondary button,.ids-cadastro-field input){background:#243C49;border-color:#42616F;color:#D1E7F0}
+@media(prefers-reduced-motion:reduce){.ids-cadastro-search,.ids-cadastro-search *{transition:none!important;animation:none!important}}
