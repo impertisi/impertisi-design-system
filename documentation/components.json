@@ -1,5 +1,5 @@
 {
-  "version": "3.3.13",
+  "version": "3.4.0",
   "iconBase": "3.1.0",
   "sources": {
     "tsx": "https://github.com/impertisi/impertisi-equipe/blob/main/components/TeamNavigationV2.tsx",
@@ -194,6 +194,13 @@
       "status": "implementado",
       "component": "BuscaCadastro",
       "notes": "Referência oficial Agendamentos: lupa sem fundo, borda ou sombra; campo #EAF5FB, borda 1.5 px #007FA6; expansão em fluxo 360 ms, opacidade 240 ms; Jakarta 11 px; SVGs oficiais 22 px / 1.5 px. Cadastro mantém +, ação secundária recolhe; sem sobreposição."
+    },
+    {
+      "category": "navegacao",
+      "name": "Página em camadas — Gestão",
+      "status": "oficial",
+      "component": "LayeredPage",
+      "notes": "Referência aprovada: Equipes teste 12. Header azul #00759C, 40 px + safe area, título à esquerda, ícones oficiais 22 px/1.6 px, superfície contínua raio superior 22 px. Variantes list/details/dashboard. Pull to Refresh 90 px quando há callback de atualização; BuscaCadastro, indicadores com sublinhado, Bottom Sheet e Toast oficial. Layouts antigos preservados para compatibilidade com Equipe e Calculadora. Integração funcional do gesto e formulários é responsabilidade do módulo."
     }
   ],
   "catalog": [
