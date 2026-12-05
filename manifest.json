@@ -1,5 +1,5 @@
 {
-  "version": "3.4.0",
+  "version": "3.4.1",
   "source": "impertisi-design-system-v3.1.html",
   "icons": [
     {
@@ -915,7 +915,33 @@
       "headerColor": "#00759C",
       "surfaceRadius": 22,
       "iconStrokePx": 1.6,
-      "pullToRefreshThresholdPx": 90
+      "pullToRefreshThresholdPx": 90,
+      "submenu": {
+        "component": "LayeredSubmenu",
+        "optional": true,
+        "reference": "Orçamentos teste 08",
+        "hostHeight": 38,
+        "headerWithSubmenuHeight": 78,
+        "barHeight": 32,
+        "buttonHeight": 26,
+        "marginHorizontal": 15,
+        "bottomSpacing": 6,
+        "maxWidth": 1230,
+        "padding": 3,
+        "gap": 4,
+        "barRadius": 8,
+        "buttonRadius": 5,
+        "background": "#00658A",
+        "activeBackground": "#007FA6",
+        "activeText": "#FFFFFF",
+        "inactiveText": "#D6EDF4",
+        "fontSize": 11,
+        "activeWeight": 600,
+        "inactiveWeight": 400,
+        "lineHeight": 1.3,
+        "transitionMs": 180,
+        "stickyWithHeader": true
+      }
     }
   }
 }
