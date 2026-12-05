@@ -1,5 +1,5 @@
 {
-  "version": "3.4.0",
+  "version": "3.4.1",
   "iconBase": "3.1.0",
   "sources": {
     "tsx": "https://github.com/impertisi/impertisi-equipe/blob/main/components/TeamNavigationV2.tsx",
@@ -200,7 +200,14 @@
       "name": "Página em camadas — Gestão",
       "status": "oficial",
       "component": "LayeredPage",
-      "notes": "Referência aprovada: Equipes teste 12. Header azul #00759C, 40 px + safe area, título à esquerda, ícones oficiais 22 px/1.6 px, superfície contínua raio superior 22 px. Variantes list/details/dashboard. Pull to Refresh 90 px quando há callback de atualização; BuscaCadastro, indicadores com sublinhado, Bottom Sheet e Toast oficial. Layouts antigos preservados para compatibilidade com Equipe e Calculadora. Integração funcional do gesto e formulários é responsabilidade do módulo."
+      "notes": "Referência aprovada: Equipes teste 12. Header azul #00759C, 40 px + safe area, título à esquerda, ícones oficiais 22 px/1.6 px, superfície contínua raio superior 22 px. Variantes list/details/dashboard. Pull to Refresh 90 px quando há callback de atualização; BuscaCadastro, indicadores com sublinhado, Bottom Sheet e Toast oficial. Layouts antigos preservados para compatibilidade com Equipe e Calculadora. Integração funcional do gesto e formulários é responsabilidade do módulo. V3.4.1: prop opcional submenu, header e submenu sticky juntos; ver LayeredSubmenu."
+    },
+    {
+      "category": "navegacao",
+      "name": "Header em camadas com submenu segmentado — Gestão",
+      "status": "oficial",
+      "component": "LayeredSubmenu",
+      "notes": "Orçamentos teste 08 aprovado. Host 38 px (32 px barra + 6 px respiro), margens 15 px, padding 3 px, gap 4 px; fundo #00658A, raio 8 px; segmentos 26 px, raio 5 px, ativo #007FA6 / branco 600, inativo transparente / #D6EDF4 400; Jakarta 11 px, transição 180 ms, foco visível e movimento reduzido. Submenu na camada azul, indicadores na superfície. Estado controlado pelo módulo."
     }
   ],
   "catalog": [
@@ -393,6 +400,13 @@
       "source": "src/components/ShareModal.tsx",
       "integration": "Padrão global; integração nos apps pendente",
       "notes": "Qualquer ação Compartilhar abre ShareModal antes de enviar ou salvar. Opções WhatsApp, imagem e PDF; título e identificação configuráveis."
+    },
+    {
+      "name": "Header com submenu segmentado",
+      "category": "Navegação",
+      "status": "oficial",
+      "source": "src/components/index.tsx",
+      "integration": "Orçamentos teste 08 aprovado pelo usuário; demais módulos não migrados"
     }
   ],
   "assets": [
