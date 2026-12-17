@@ -1,5 +1,5 @@
 {
-  "version": "3.4.2",
+  "version": "3.4.3",
   "source": "impertisi-design-system-v3.1.html",
   "icons": [
     {
@@ -777,6 +777,14 @@
       "cat": "Ações",
       "fn": "Consultar o extrato financeiro.",
       "path": "icons/optimized/extrato.svg"
+    },
+    {
+      "id": "pix2",
+      "file": "pix2.svg",
+      "label": "Pix 2",
+      "cat": "Financeiro",
+      "fn": "Pix registrados no mês na Carteira das equipes.",
+      "path": "icons/optimized/pix2.svg"
     }
   ],
   "components": "documentation/components.json",

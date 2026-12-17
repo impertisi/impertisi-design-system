@@ -1,4 +1,4 @@
-# Impertisi Design System — V3.4.2
+# Impertisi Design System — V3.4.3
 
 Fonte oficial: index.html e manifest.json. Consulte ambos antes de implementar qualquer alteração visual.
 
@@ -95,3 +95,7 @@ Padrão oficial para páginas do Gestão que possuem navegação secundária, ap
 ## V3.4.2 — 17/12/2026
 
 97 ícones. A prancha `documentation/originals/ATT3.svg` atualiza `PDF` e acrescenta `CSV` e `extrato`. Usar `PDF` para documentos, `CSV` para exportação tabular e `extrato` para consultar movimentações.
+
+## V3.4.3 — Pix 2
+
+98 ícones. `pix2.svg` identifica Pix registrados na Carteira. O logo de pagamento `pagamento-pix` permanece inalterado.
