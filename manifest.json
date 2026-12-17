@@ -1,5 +1,5 @@
 {
-  "version": "3.4.1",
+  "version": "3.4.2",
   "source": "impertisi-design-system-v3.1.html",
   "icons": [
     {
@@ -761,6 +761,22 @@
       "cat": "Gestão",
       "fn": "Indica PIN de acesso não configurado.",
       "path": "icons/optimized/pin-off.svg"
+    },
+    {
+      "id": "CSV",
+      "file": "CSV.svg",
+      "label": "CSV",
+      "cat": "Ações",
+      "fn": "Exportar dados em CSV.",
+      "path": "icons/optimized/CSV.svg"
+    },
+    {
+      "id": "extrato",
+      "file": "extrato.svg",
+      "label": "Extrato",
+      "cat": "Ações",
+      "fn": "Consultar o extrato financeiro.",
+      "path": "icons/optimized/extrato.svg"
     }
   ],
   "components": "documentation/components.json",

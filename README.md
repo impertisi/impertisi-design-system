@@ -86,3 +86,8 @@ Padrão oficial para páginas do Gestão que possuem navegação secundária, ap
 - Header e submenu permanecem juntos e imóveis no Pull to Refresh; somente a superfície se desloca. Sem submenu, não reservar espaço adicional. Altura visual do conjunto com submenu: 78 px + safe area.
 - Reutilizar `LayeredPage` com prop opcional `submenu={{options:[{id,label}],value,onChange,label}}` ou `LayeredSubmenu`. Estado ativo e ações reais controlados pelo módulo; não mudar filtros ou regras de negócio. O componente não implementa o gesto de atualização por si só.
 - Referência visual: Orçamentos → Clientes / Equipes / Parceiros. Mesmas cores no tema escuro; não usar seleção branca nem recuperar o antigo bloco azul-claro.
+
+
+## V3.4.2 — 17/12/2026
+
+97 ícones. A prancha `documentation/originals/ATT3.svg` atualiza `PDF` e acrescenta `CSV` e `extrato`. Usar `PDF` para documentos, `CSV` para exportação tabular e `extrato` para consultar movimentações.
