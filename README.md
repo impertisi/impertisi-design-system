@@ -95,3 +95,11 @@ Padrão oficial para páginas do Gestão que possuem navegação secundária, ap
 ## V3.4.3 — Pix 2
 
 98 ícones. `pix2.svg` identifica Pix registrados na Carteira. O logo de pagamento `pagamento-pix` permanece inalterado.
+
+## V3.4.4 — Ícones compartilhados de produtos e serviços (18/12/2026)
+
+169 ícones oficiais no total: 98 ícones anteriores preservados e 71 SVGs novos (31 categorias principais, 37 variações e 3 medidas). As variações possuem IDs com prefixo da categoria, por exemplo `sofa_comum`, `poltrona_comum`, `poltrona_ornamental`, `cadeira_comum` e `cadeira_ornamental`. O índice `manifest.json` documenta categoria, tipo, vínculo `parent` e rótulo da variação. As medidas G/M/P pertencem ao grupo Medidas, sem vínculo a um produto específico.
+
+Pranchas originais arquivadas integralmente em `documentation/originals/icones-calculadora-principais.svg` e `documentation/originals/icones-calculadora-variacoes.svg`. Cada SVG em `icons/originals` contém apenas sua geometria original, sem o rótulo da prancha; em `icons/optimized`, a geometria é enquadrada uniformemente em 24 × 24 com currentColor e peso proporcional ao traço original (adaptativo via --sw), preservando a legibilidade dos detalhes. Não aplicar aumento uniforme de traço de ícones de interface aos desenhos de produtos.
+
+Disponíveis na galeria Ícones, manifesto e registro TypeScript para uso por Calculadora, Gestão, Equipe e Parceiros. Não dependem de preços nem de regras comerciais. Nenhum aplicativo consumidor foi alterado ou publicado. IDs anteriores e componentes existentes permanecem intactos.

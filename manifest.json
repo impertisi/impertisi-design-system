@@ -1,5 +1,5 @@
 {
-  "version": "3.4.3",
+  "version": "3.4.4",
   "source": "impertisi-design-system-v3.1.html",
   "icons": [
     {
@@ -785,6 +785,722 @@
       "cat": "Financeiro",
       "fn": "Pix registrados no mês na Carteira das equipes.",
       "path": "icons/optimized/pix2.svg"
+    },
+    {
+      "id": "sofa",
+      "file": "sofa.svg",
+      "label": "Sofá",
+      "cat": "Produtos · Categorias",
+      "fn": "Ícone compartilhado de sofá para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/sofa.svg",
+      "kind": "product"
+    },
+    {
+      "id": "cadeira",
+      "file": "cadeira.svg",
+      "label": "Cadeira",
+      "cat": "Produtos · Categorias",
+      "fn": "Ícone compartilhado de cadeira para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/cadeira.svg",
+      "kind": "product"
+    },
+    {
+      "id": "colchao",
+      "file": "colchao.svg",
+      "label": "Colchão",
+      "cat": "Produtos · Categorias",
+      "fn": "Ícone compartilhado de colchão para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/colchao.svg",
+      "kind": "product"
+    },
+    {
+      "id": "poltrona",
+      "file": "poltrona.svg",
+      "label": "Poltrona",
+      "cat": "Produtos · Categorias",
+      "fn": "Ícone compartilhado de poltrona para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/poltrona.svg",
+      "kind": "product"
+    },
+    {
+      "id": "carpete",
+      "file": "carpete.svg",
+      "label": "Carpete",
+      "cat": "Produtos · Categorias",
+      "fn": "Ícone compartilhado de carpete para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/carpete.svg",
+      "kind": "product"
+    },
+    {
+      "id": "tapete",
+      "file": "tapete.svg",
+      "label": "Tapete",
+      "cat": "Produtos · Categorias",
+      "fn": "Ícone compartilhado de tapete para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/tapete.svg",
+      "kind": "product"
+    },
+    {
+      "id": "automovel",
+      "file": "automovel.svg",
+      "label": "Automóvel",
+      "cat": "Produtos · Categorias",
+      "fn": "Ícone compartilhado de automóvel para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/automovel.svg",
+      "kind": "product"
+    },
+    {
+      "id": "cortina",
+      "file": "cortina.svg",
+      "label": "Cortina",
+      "cat": "Produtos · Categorias",
+      "fn": "Ícone compartilhado de cortina para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/cortina.svg",
+      "kind": "product"
+    },
+    {
+      "id": "puff",
+      "file": "puff.svg",
+      "label": "Puff",
+      "cat": "Produtos · Categorias",
+      "fn": "Ícone compartilhado de puff para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/puff.svg",
+      "kind": "product"
+    },
+    {
+      "id": "banqueta",
+      "file": "banqueta.svg",
+      "label": "Banqueta",
+      "cat": "Produtos · Categorias",
+      "fn": "Ícone compartilhado de banqueta para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/banqueta.svg",
+      "kind": "product"
+    },
+    {
+      "id": "recamier",
+      "file": "recamier.svg",
+      "label": "Recamier",
+      "cat": "Produtos · Categorias",
+      "fn": "Ícone compartilhado de recamier para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/recamier.svg",
+      "kind": "product"
+    },
+    {
+      "id": "namoradeira",
+      "file": "namoradeira.svg",
+      "label": "Namoradeira",
+      "cat": "Produtos · Categorias",
+      "fn": "Ícone compartilhado de namoradeira para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/namoradeira.svg",
+      "kind": "product"
+    },
+    {
+      "id": "diva",
+      "file": "diva.svg",
+      "label": "Divã",
+      "cat": "Produtos · Categorias",
+      "fn": "Ícone compartilhado de divã para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/diva.svg",
+      "kind": "product"
+    },
+    {
+      "id": "almofada",
+      "file": "almofada.svg",
+      "label": "Almofada",
+      "cat": "Produtos · Categorias",
+      "fn": "Ícone compartilhado de almofada para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/almofada.svg",
+      "kind": "product"
+    },
+    {
+      "id": "chaise",
+      "file": "chaise.svg",
+      "label": "Chaise",
+      "cat": "Produtos · Categorias",
+      "fn": "Ícone compartilhado de chaise para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/chaise.svg",
+      "kind": "product"
+    },
+    {
+      "id": "canto_alemao",
+      "file": "canto_alemao.svg",
+      "label": "Canto alemão",
+      "cat": "Produtos · Categorias",
+      "fn": "Ícone compartilhado de canto alemão para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/canto_alemao.svg",
+      "kind": "product"
+    },
+    {
+      "id": "futon",
+      "file": "futon.svg",
+      "label": "Futon",
+      "cat": "Produtos · Categorias",
+      "fn": "Ícone compartilhado de futon para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/futon.svg",
+      "kind": "product"
+    },
+    {
+      "id": "cabeceira",
+      "file": "cabeceira.svg",
+      "label": "Cabeceira",
+      "cat": "Produtos · Categorias",
+      "fn": "Ícone compartilhado de cabeceira para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/cabeceira.svg",
+      "kind": "product"
+    },
+    {
+      "id": "pillow_top",
+      "file": "pillow_top.svg",
+      "label": "Pillow top",
+      "cat": "Produtos · Categorias",
+      "fn": "Ícone compartilhado de pillow top para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/pillow_top.svg",
+      "kind": "product"
+    },
+    {
+      "id": "caminha_pet",
+      "file": "caminha_pet.svg",
+      "label": "Caminha pet",
+      "cat": "Produtos · Categorias",
+      "fn": "Ícone compartilhado de caminha pet para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/caminha_pet.svg",
+      "kind": "product"
+    },
+    {
+      "id": "pelucia",
+      "file": "pelucia.svg",
+      "label": "Bichinho de pelúcia",
+      "cat": "Produtos · Categorias",
+      "fn": "Ícone compartilhado de bichinho de pelúcia para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/pelucia.svg",
+      "kind": "product"
+    },
+    {
+      "id": "carrinho_bebe",
+      "file": "carrinho_bebe.svg",
+      "label": "Carrinho de bebê",
+      "cat": "Produtos · Categorias",
+      "fn": "Ícone compartilhado de carrinho de bebê para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/carrinho_bebe.svg",
+      "kind": "product"
+    },
+    {
+      "id": "bebe_conforto",
+      "file": "bebe_conforto.svg",
+      "label": "Bebê conforto",
+      "cat": "Produtos · Categorias",
+      "fn": "Ícone compartilhado de bebê conforto para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/bebe_conforto.svg",
+      "kind": "product"
+    },
+    {
+      "id": "moises",
+      "file": "moises.svg",
+      "label": "Moisés",
+      "cat": "Produtos · Categorias",
+      "fn": "Ícone compartilhado de moisés para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/moises.svg",
+      "kind": "product"
+    },
+    {
+      "id": "van",
+      "file": "van.svg",
+      "label": "Van",
+      "cat": "Produtos · Categorias",
+      "fn": "Ícone compartilhado de van para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/van.svg",
+      "kind": "product"
+    },
+    {
+      "id": "onibus",
+      "file": "onibus.svg",
+      "label": "Ônibus",
+      "cat": "Produtos · Categorias",
+      "fn": "Ícone compartilhado de ônibus para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/onibus.svg",
+      "kind": "product"
+    },
+    {
+      "id": "caminhao",
+      "file": "caminhao.svg",
+      "label": "Caminhão",
+      "cat": "Produtos · Categorias",
+      "fn": "Ícone compartilhado de caminhão para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/caminhao.svg",
+      "kind": "product"
+    },
+    {
+      "id": "embarcacao",
+      "file": "embarcacao.svg",
+      "label": "Embarcação",
+      "cat": "Produtos · Categorias",
+      "fn": "Ícone compartilhado de embarcação para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/embarcacao.svg",
+      "kind": "product"
+    },
+    {
+      "id": "aeronave",
+      "file": "aeronave.svg",
+      "label": "Aeronave",
+      "cat": "Produtos · Categorias",
+      "fn": "Ícone compartilhado de aeronave para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/aeronave.svg",
+      "kind": "product"
+    },
+    {
+      "id": "helicoptero",
+      "file": "helicoptero.svg",
+      "label": "Helicóptero",
+      "cat": "Produtos · Categorias",
+      "fn": "Ícone compartilhado de helicóptero para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/helicoptero.svg",
+      "kind": "product"
+    },
+    {
+      "id": "protetor_elevador",
+      "file": "protetor_elevador.svg",
+      "label": "Protetor de elevador",
+      "cat": "Produtos · Categorias",
+      "fn": "Ícone compartilhado de protetor de elevador para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/protetor_elevador.svg",
+      "kind": "product"
+    },
+    {
+      "id": "sofa_comum",
+      "file": "sofa_comum.svg",
+      "label": "Sofá · Comum",
+      "cat": "Produtos · Sofá",
+      "fn": "Ícone compartilhado de sofá · comum para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/sofa_comum.svg",
+      "kind": "variation",
+      "parent": "sofa",
+      "variation": "Comum"
+    },
+    {
+      "id": "sofa_retratil",
+      "file": "sofa_retratil.svg",
+      "label": "Sofá · Retrátil",
+      "cat": "Produtos · Sofá",
+      "fn": "Ícone compartilhado de sofá · retrátil para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/sofa_retratil.svg",
+      "kind": "variation",
+      "parent": "sofa",
+      "variation": "Retrátil"
+    },
+    {
+      "id": "sofa_chaise",
+      "file": "sofa_chaise.svg",
+      "label": "Sofá · Com chaise",
+      "cat": "Produtos · Sofá",
+      "fn": "Ícone compartilhado de sofá · com chaise para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/sofa_chaise.svg",
+      "kind": "variation",
+      "parent": "sofa",
+      "variation": "Com chaise"
+    },
+    {
+      "id": "sofa_canto",
+      "file": "sofa_canto.svg",
+      "label": "Sofá · Canto",
+      "cat": "Produtos · Sofá",
+      "fn": "Ícone compartilhado de sofá · canto para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/sofa_canto.svg",
+      "kind": "variation",
+      "parent": "sofa",
+      "variation": "Canto"
+    },
+    {
+      "id": "sofa_cama",
+      "file": "sofa_cama.svg",
+      "label": "Sofá · Cama",
+      "cat": "Produtos · Sofá",
+      "fn": "Ícone compartilhado de sofá · cama para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/sofa_cama.svg",
+      "kind": "variation",
+      "parent": "sofa",
+      "variation": "Cama"
+    },
+    {
+      "id": "sofa_modular",
+      "file": "sofa_modular.svg",
+      "label": "Sofá · Modular",
+      "cat": "Produtos · Sofá",
+      "fn": "Ícone compartilhado de sofá · modular para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/sofa_modular.svg",
+      "kind": "variation",
+      "parent": "sofa",
+      "variation": "Modular"
+    },
+    {
+      "id": "sofa_ilha",
+      "file": "sofa_ilha.svg",
+      "label": "Sofá · Ilha",
+      "cat": "Produtos · Sofá",
+      "fn": "Ícone compartilhado de sofá · ilha para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/sofa_ilha.svg",
+      "kind": "variation",
+      "parent": "sofa",
+      "variation": "Ilha"
+    },
+    {
+      "id": "sofa_retratil_canto",
+      "file": "sofa_retratil_canto.svg",
+      "label": "Sofá · Retrátil de canto",
+      "cat": "Produtos · Sofá",
+      "fn": "Ícone compartilhado de sofá · retrátil de canto para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/sofa_retratil_canto.svg",
+      "kind": "variation",
+      "parent": "sofa",
+      "variation": "Retrátil de canto"
+    },
+    {
+      "id": "sofa_organico",
+      "file": "sofa_organico.svg",
+      "label": "Sofá · Orgânico",
+      "cat": "Produtos · Sofá",
+      "fn": "Ícone compartilhado de sofá · orgânico para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/sofa_organico.svg",
+      "kind": "variation",
+      "parent": "sofa",
+      "variation": "Orgânico"
+    },
+    {
+      "id": "sofa_compacto_vacuo",
+      "file": "sofa_compacto_vacuo.svg",
+      "label": "Sofá · Compacto a vácuo",
+      "cat": "Produtos · Sofá",
+      "fn": "Ícone compartilhado de sofá · compacto a vácuo para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/sofa_compacto_vacuo.svg",
+      "kind": "variation",
+      "parent": "sofa",
+      "variation": "Compacto a vácuo"
+    },
+    {
+      "id": "tapete_sisal",
+      "file": "tapete_sisal.svg",
+      "label": "Tapete · Sisal",
+      "cat": "Produtos · Tapete",
+      "fn": "Ícone compartilhado de tapete · sisal para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/tapete_sisal.svg",
+      "kind": "variation",
+      "parent": "tapete",
+      "variation": "Sisal"
+    },
+    {
+      "id": "poltrona_comum",
+      "file": "poltrona_comum.svg",
+      "label": "Poltrona · Comum",
+      "cat": "Produtos · Poltrona",
+      "fn": "Ícone compartilhado de poltrona · comum para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/poltrona_comum.svg",
+      "kind": "variation",
+      "parent": "poltrona",
+      "variation": "Comum"
+    },
+    {
+      "id": "poltrona_amamentacao",
+      "file": "poltrona_amamentacao.svg",
+      "label": "Poltrona · Amamentação",
+      "cat": "Produtos · Poltrona",
+      "fn": "Ícone compartilhado de poltrona · amamentação para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/poltrona_amamentacao.svg",
+      "kind": "variation",
+      "parent": "poltrona",
+      "variation": "Amamentação"
+    },
+    {
+      "id": "poltrona_reclinavel",
+      "file": "poltrona_reclinavel.svg",
+      "label": "Poltrona · Papai / reclinável",
+      "cat": "Produtos · Poltrona",
+      "fn": "Ícone compartilhado de poltrona · papai / reclinável para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/poltrona_reclinavel.svg",
+      "kind": "variation",
+      "parent": "poltrona",
+      "variation": "Papai / reclinável"
+    },
+    {
+      "id": "poltrona_pes_palito",
+      "file": "poltrona_pes_palito.svg",
+      "label": "Poltrona · Pés palito",
+      "cat": "Produtos · Poltrona",
+      "fn": "Ícone compartilhado de poltrona · pés palito para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/poltrona_pes_palito.svg",
+      "kind": "variation",
+      "parent": "poltrona",
+      "variation": "Pés palito"
+    },
+    {
+      "id": "poltrona_almofadas_soltas",
+      "file": "poltrona_almofadas_soltas.svg",
+      "label": "Poltrona · Almofadas soltas",
+      "cat": "Produtos · Poltrona",
+      "fn": "Ícone compartilhado de poltrona · almofadas soltas para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/poltrona_almofadas_soltas.svg",
+      "kind": "variation",
+      "parent": "poltrona",
+      "variation": "Almofadas soltas"
+    },
+    {
+      "id": "poltrona_organica",
+      "file": "poltrona_organica.svg",
+      "label": "Poltrona · Orgânica",
+      "cat": "Produtos · Poltrona",
+      "fn": "Ícone compartilhado de poltrona · orgânica para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/poltrona_organica.svg",
+      "kind": "variation",
+      "parent": "poltrona",
+      "variation": "Orgânica"
+    },
+    {
+      "id": "poltrona_costela",
+      "file": "poltrona_costela.svg",
+      "label": "Poltrona · Costela",
+      "cat": "Produtos · Poltrona",
+      "fn": "Ícone compartilhado de poltrona · costela para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/poltrona_costela.svg",
+      "kind": "variation",
+      "parent": "poltrona",
+      "variation": "Costela"
+    },
+    {
+      "id": "poltrona_compacto_vacuo",
+      "file": "poltrona_compacto_vacuo.svg",
+      "label": "Poltrona · Compacto a vácuo",
+      "cat": "Produtos · Poltrona",
+      "fn": "Ícone compartilhado de poltrona · compacto a vácuo para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/poltrona_compacto_vacuo.svg",
+      "kind": "variation",
+      "parent": "poltrona",
+      "variation": "Compacto a vácuo"
+    },
+    {
+      "id": "poltrona_giratoria",
+      "file": "poltrona_giratoria.svg",
+      "label": "Poltrona · Giratória",
+      "cat": "Produtos · Poltrona",
+      "fn": "Ícone compartilhado de poltrona · giratória para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/poltrona_giratoria.svg",
+      "kind": "variation",
+      "parent": "poltrona",
+      "variation": "Giratória"
+    },
+    {
+      "id": "poltrona_ornamental",
+      "file": "poltrona_ornamental.svg",
+      "label": "Poltrona · Ornamental",
+      "cat": "Produtos · Poltrona",
+      "fn": "Ícone compartilhado de poltrona · ornamental para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/poltrona_ornamental.svg",
+      "kind": "variation",
+      "parent": "poltrona",
+      "variation": "Ornamental"
+    },
+    {
+      "id": "cadeira_comum",
+      "file": "cadeira_comum.svg",
+      "label": "Cadeira · Assento + encosto",
+      "cat": "Produtos · Cadeira",
+      "fn": "Ícone compartilhado de cadeira · assento + encosto para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/cadeira_comum.svg",
+      "kind": "variation",
+      "parent": "cadeira",
+      "variation": "Assento + encosto"
+    },
+    {
+      "id": "cadeira_assento_estofado",
+      "file": "cadeira_assento_estofado.svg",
+      "label": "Cadeira · Assento estofado",
+      "cat": "Produtos · Cadeira",
+      "fn": "Ícone compartilhado de cadeira · assento estofado para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/cadeira_assento_estofado.svg",
+      "kind": "variation",
+      "parent": "cadeira",
+      "variation": "Assento estofado"
+    },
+    {
+      "id": "cadeira_ornamental",
+      "file": "cadeira_ornamental.svg",
+      "label": "Cadeira · Ornamental",
+      "cat": "Produtos · Cadeira",
+      "fn": "Ícone compartilhado de cadeira · ornamental para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/cadeira_ornamental.svg",
+      "kind": "variation",
+      "parent": "cadeira",
+      "variation": "Ornamental"
+    },
+    {
+      "id": "cadeira_escritorio",
+      "file": "cadeira_escritorio.svg",
+      "label": "Cadeira · Escritório",
+      "cat": "Produtos · Cadeira",
+      "fn": "Ícone compartilhado de cadeira · escritório para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/cadeira_escritorio.svg",
+      "kind": "variation",
+      "parent": "cadeira",
+      "variation": "Escritório"
+    },
+    {
+      "id": "cadeira_gamer",
+      "file": "cadeira_gamer.svg",
+      "label": "Cadeira · Gamer",
+      "cat": "Produtos · Cadeira",
+      "fn": "Ícone compartilhado de cadeira · gamer para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/cadeira_gamer.svg",
+      "kind": "variation",
+      "parent": "cadeira",
+      "variation": "Gamer"
+    },
+    {
+      "id": "cortina_comum",
+      "file": "cortina_comum.svg",
+      "label": "Cortina · Tecido simples",
+      "cat": "Produtos · Cortina",
+      "fn": "Ícone compartilhado de cortina · tecido simples para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/cortina_comum.svg",
+      "kind": "variation",
+      "parent": "cortina",
+      "variation": "Tecido simples"
+    },
+    {
+      "id": "cortina_blackout",
+      "file": "cortina_blackout.svg",
+      "label": "Cortina · Blackout",
+      "cat": "Produtos · Cortina",
+      "fn": "Ícone compartilhado de cortina · blackout para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/cortina_blackout.svg",
+      "kind": "variation",
+      "parent": "cortina",
+      "variation": "Blackout"
+    },
+    {
+      "id": "cortina_blackout_voal",
+      "file": "cortina_blackout_voal.svg",
+      "label": "Cortina · Blackout + voal",
+      "cat": "Produtos · Cortina",
+      "fn": "Ícone compartilhado de cortina · blackout + voal para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/cortina_blackout_voal.svg",
+      "kind": "variation",
+      "parent": "cortina",
+      "variation": "Blackout + voal"
+    },
+    {
+      "id": "cortina_romana",
+      "file": "cortina_romana.svg",
+      "label": "Cortina · Romana",
+      "cat": "Produtos · Cortina",
+      "fn": "Ícone compartilhado de cortina · romana para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/cortina_romana.svg",
+      "kind": "variation",
+      "parent": "cortina",
+      "variation": "Romana"
+    },
+    {
+      "id": "cortina_rolo",
+      "file": "cortina_rolo.svg",
+      "label": "Cortina · Rolô",
+      "cat": "Produtos · Cortina",
+      "fn": "Ícone compartilhado de cortina · rolô para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/cortina_rolo.svg",
+      "kind": "variation",
+      "parent": "cortina",
+      "variation": "Rolô"
+    },
+    {
+      "id": "tapete_comum",
+      "file": "tapete_comum.svg",
+      "label": "Tapete · Comum",
+      "cat": "Produtos · Tapete",
+      "fn": "Ícone compartilhado de tapete · comum para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/tapete_comum.svg",
+      "kind": "variation",
+      "parent": "tapete",
+      "variation": "Comum"
+    },
+    {
+      "id": "tapete_felpudo",
+      "file": "tapete_felpudo.svg",
+      "label": "Tapete · Felpudo",
+      "cat": "Produtos · Tapete",
+      "fn": "Ícone compartilhado de tapete · felpudo para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/tapete_felpudo.svg",
+      "kind": "variation",
+      "parent": "tapete",
+      "variation": "Felpudo"
+    },
+    {
+      "id": "automovel_hatch",
+      "file": "automovel_hatch.svg",
+      "label": "Automóvel · Hatch",
+      "cat": "Produtos · Automóvel",
+      "fn": "Ícone compartilhado de automóvel · hatch para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/automovel_hatch.svg",
+      "kind": "variation",
+      "parent": "automovel",
+      "variation": "Hatch"
+    },
+    {
+      "id": "automovel_sedan",
+      "file": "automovel_sedan.svg",
+      "label": "Automóvel · Sedã",
+      "cat": "Produtos · Automóvel",
+      "fn": "Ícone compartilhado de automóvel · sedã para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/automovel_sedan.svg",
+      "kind": "variation",
+      "parent": "automovel",
+      "variation": "Sedã"
+    },
+    {
+      "id": "automovel_suv",
+      "file": "automovel_suv.svg",
+      "label": "Automóvel · SUV",
+      "cat": "Produtos · Automóvel",
+      "fn": "Ícone compartilhado de automóvel · suv para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/automovel_suv.svg",
+      "kind": "variation",
+      "parent": "automovel",
+      "variation": "SUV"
+    },
+    {
+      "id": "automovel_utilitario",
+      "file": "automovel_utilitario.svg",
+      "label": "Automóvel · Utilitário",
+      "cat": "Produtos · Automóvel",
+      "fn": "Ícone compartilhado de automóvel · utilitário para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/automovel_utilitario.svg",
+      "kind": "variation",
+      "parent": "automovel",
+      "variation": "Utilitário"
+    },
+    {
+      "id": "medida_g",
+      "file": "medida_g.svg",
+      "label": "Medidas · Grande",
+      "cat": "Produtos · Medidas",
+      "fn": "Ícone compartilhado de medidas · grande para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/medida_g.svg",
+      "kind": "size",
+      "variation": "Grande"
+    },
+    {
+      "id": "medida_m",
+      "file": "medida_m.svg",
+      "label": "Medidas · Médio",
+      "cat": "Produtos · Medidas",
+      "fn": "Ícone compartilhado de medidas · médio para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/medida_m.svg",
+      "kind": "size",
+      "variation": "Médio"
+    },
+    {
+      "id": "medida_p",
+      "file": "medida_p.svg",
+      "label": "Medidas · Pequeno",
+      "cat": "Produtos · Medidas",
+      "fn": "Ícone compartilhado de medidas · pequeno para produtos e serviços nos aplicativos Impertisi.",
+      "path": "icons/optimized/medida_p.svg",
+      "kind": "size",
+      "variation": "Pequeno"
     }
   ],
   "components": "documentation/components.json",
