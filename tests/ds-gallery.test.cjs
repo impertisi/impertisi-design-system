@@ -103,3 +103,16 @@ test('V3.4.4 product icons sync and preserve category relationships',()=>{
  for(const id of ['sofa_comum','poltrona_comum','poltrona_ornamental','cadeira_comum','cadeira_ornamental']) assert.ok(products.some(i=>i.id===id));
  for(const path of ['documentation/originals/icones-calculadora-principais.svg','documentation/originals/icones-calculadora-variacoes.svg']) assert.ok(fs.existsSync(path));
 });
+
+test('V3.4.5 product coordinates and numeric stroke fallbacks are renderer independent',()=> {
+ const m=JSON.parse(fs.readFileSync('manifest.json'));assert.equal(m.version,'3.4.5');
+ const gallery=JSON.parse(h.slice(h.indexOf('var he=[')+7,h.indexOf(';var o=bn(jc())')));
+ for(const p of m.icons.filter(i=>i.kind)){
+  const svg=fs.readFileSync(p.path,'utf8');
+  assert.doesNotMatch(svg,/transform="|stroke-width:calc\(/);
+  assert.match(svg,/currentColor/);
+  const entry=gallery.find(i=>i.id===p.id);
+  assert.deepEqual(entry.productStrokeWidths,Array.from(svg.matchAll(/stroke-width:var\(--ds-product-stroke-\d+, ([\d.]+)\)/g),m=>Number(m[1])));
+  for(const v of entry.productStrokeWidths)assert.ok(Number.isFinite(v)&&v>0&&v<2);
+ }
+});

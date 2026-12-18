@@ -1,4 +1,4 @@
-# Impertisi Design System — V3.4.4
+# Impertisi Design System — V3.4.5
 
 Fonte oficial: index.html e manifest.json. Consulte ambos antes de implementar qualquer alteração visual.
 
@@ -107,3 +107,7 @@ Padrão oficial para páginas do Gestão que possuem navegação secundária, ap
 Pranchas originais arquivadas integralmente em `documentation/originals/icones-calculadora-principais.svg` e `documentation/originals/icones-calculadora-variacoes.svg`. Cada SVG em `icons/originals` contém apenas sua geometria original, sem o rótulo da prancha; em `icons/optimized`, a geometria é enquadrada uniformemente em 24 × 24 com currentColor e peso proporcional ao traço original (adaptativo via --sw), preservando a legibilidade dos detalhes. Não aplicar aumento uniforme de traço de ícones de interface aos desenhos de produtos.
 
 Disponíveis na galeria Ícones, manifesto e registro TypeScript para uso por Calculadora, Gestão, Equipe e Parceiros. Não dependem de preços nem de regras comerciais. Nenhum aplicativo consumidor foi alterado ou publicado. IDs anteriores e componentes existentes permanecem intactos.
+
+## V3.4.5 — Renderização dos ícones de produtos
+
+Correção técnica dos 71 SVGs de produtos e medidas. Coordenadas normalizadas diretamente na grade 24 × 24, sem transformação de escala ou cálculos CSS de espessura. Traço explícito em unidades da grade, com mínimo visual de 0,85 para a linha dominante dos desenhos contornados. Proporção entre traços de detalhe preservada; formas preenchidas, identificadores, geometria original e ícones anteriores intactos. A galeria e ImpertisiIcon permitem ajuste de espessura por valores numéricos; a cor permanece currentColor. Os arquivos originais e pranchas permanecem inalterados. Nenhum aplicativo consumidor foi alterado.
