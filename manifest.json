@@ -1,5 +1,5 @@
 {
-  "version": "3.4.7",
+  "version": "3.4.8",
   "source": "impertisi-design-system-v3.1.html",
   "icons": [
     {
@@ -1697,6 +1697,15 @@
         "lineHeight": 1.3,
         "transitionMs": 180,
         "stickyWithHeader": true
+      },
+      "dropdown": {
+        "maxVisibleOptions": 6,
+        "optionMinHeightPx": 36,
+        "fontFamily": "Plus Jakarta Sans",
+        "fontSizePx": 12,
+        "scroll": "internal",
+        "scrollbar": "hidden",
+        "componentClass": "ids-six-options"
       }
     }
   }

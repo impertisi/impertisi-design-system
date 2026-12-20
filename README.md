@@ -115,3 +115,7 @@ Dois novos ícones oficiais Financeiro, extraídos da prancha original `document
 ## V3.4.7 — Atualização do ícone de cartão
 
 O ícone `pagamentos` passa a usar exclusivamente o cartão da prancha `documentation/originals/att5-cartao.svg`, sem alterar seu ID. Aplicável a débito e crédito. Pix usa `pix2`, sem alteração. Mantidos os 171 ícones e demais desenhos. Nenhum app consumidor foi publicado.
+
+### V3.4.8 — Listas suspensas
+
+Listas suspensas do Gestão (incluindo Sheet Modal e simulador de taxas): até 6 opções visíveis, demais opções acessíveis por rolagem interna, sem barra de rolagem. Fonte Plus Jakarta Sans 12 px, opção com altura mínima de 36 px. Limitar também à altura disponível da tela. Não usar esta regra para menus de ações, calendários ou listas comuns.

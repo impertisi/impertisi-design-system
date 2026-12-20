@@ -105,7 +105,7 @@ test('V3.4.4 product icons sync and preserve category relationships',()=>{
 });
 
 test('V3.4.5 product coordinates and numeric stroke fallbacks are renderer independent',()=> {
- const m=JSON.parse(fs.readFileSync('manifest.json'));assert.equal(m.version,'3.4.7');
+ const m=JSON.parse(fs.readFileSync('manifest.json'));assert.equal(m.version,'3.4.8');
  const gallery=JSON.parse(h.slice(h.indexOf('var he=[')+7,h.indexOf(';var o=bn(jc())')));
  for(const p of m.icons.filter(i=>i.kind)){
   const svg=fs.readFileSync(p.path,'utf8');
@@ -129,3 +129,5 @@ test('V3.4.6 payment method icons are synchronized with official SVGs',()=>{
 });
 
 test('V3.4.7 card artwork syncs while Pix uses pix2',()=>{const data=JSON.parse(fs.readFileSync('src/icons.data.ts','utf8').match(/export const icons = (\{[\s\S]*\}) as const;/)[1]);const gallery=JSON.parse(h.slice(h.indexOf('var he=[')+7,h.indexOf(';var o=bn(jc())')));for(const id of ['pagamentos','pix2']){assert.equal(data[id].svg,fs.readFileSync('icons/optimized/'+id+'.svg','utf8'));assert.equal(gallery.find(x=>x.id===id).svg,data[id].svg)}assert.match(data.pagamentos.svg,/<line/);assert.match(fs.readFileSync('icons/originals/pagamentos.svg','utf8'),/M4579.18 1824.25/);});
+
+ test('V3.4.8 dropdown rule',()=>{const m=JSON.parse(fs.readFileSync('manifest.json'));assert.equal(m.layout.gestao.dropdown.maxVisibleOptions,6);assert.match(h,/id="gestao-listas-suspensas"/);assert.match(h,/\.ids-six-options::-webkit-scrollbar/);assert.match(h,/max-height: min\(238px, 40dvh\)/);});

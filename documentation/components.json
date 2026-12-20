@@ -83,7 +83,7 @@
       "category": "componentes",
       "name": "Botões, campos e seletores",
       "status": "oficial",
-      "notes": "Aprovado na primeira galeria; verificar integração específica nos apps."
+      "notes": "Aprovado na primeira galeria; verificar integração específica nos apps. Listas suspensas do Gestão (incluindo Sheet Modal e simulador de taxas): até 6 opções visíveis, demais opções acessíveis por rolagem interna, sem barra de rolagem. Fonte Plus Jakarta Sans 12 px, opção com altura mínima de 36 px. Limitar também à altura disponível da tela. Não usar esta regra para menus de ações, calendários ou listas comuns."
     },
     {
       "category": "cards",
