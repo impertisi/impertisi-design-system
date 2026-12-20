@@ -1,4 +1,4 @@
-# Impertisi Design System — V3.4.6
+# Impertisi Design System — V3.4.7
 
 Fonte oficial: index.html e manifest.json. Consulte ambos antes de implementar qualquer alteração visual.
 
@@ -115,3 +115,7 @@ Correção técnica dos 71 SVGs de produtos e medidas. Coordenadas normalizadas 
 ## V3.4.6 — Formas de pagamento
 
 Dois novos ícones oficiais Financeiro, extraídos da prancha original `documentation/originals/att5.svg`: `dinheiro` e `transferencia`. Geometria preservada e normalizada em 24 × 24, currentColor, traço 1,5 e extremidades arredondadas. Usar `pix2` para Pix e `pagamentos` para cartões de crédito e débito. Disponíveis na galeria e registro TypeScript; 171 ícones no total. Nenhum app consumidor foi alterado ou publicado.
+
+## V3.4.7 — Atualização do ícone de cartão
+
+O ícone `pagamentos` passa a usar exclusivamente o cartão da prancha `documentation/originals/att5-cartao.svg`, sem alterar seu ID. Aplicável a débito e crédito. Pix usa `pix2`, sem alteração. Mantidos os 171 ícones e demais desenhos. Nenhum app consumidor foi publicado.
