@@ -1,5 +1,5 @@
 {
-  "version": "3.4.5",
+  "version": "3.4.6",
   "source": "impertisi-design-system-v3.1.html",
   "icons": [
     {
@@ -1501,6 +1501,22 @@
       "path": "icons/optimized/medida_p.svg",
       "kind": "size",
       "variation": "Pequeno"
+    },
+    {
+      "id": "dinheiro",
+      "file": "dinheiro.svg",
+      "label": "Dinheiro",
+      "cat": "Financeiro",
+      "fn": "Pagamento ou recebimento em espécie.",
+      "path": "icons/optimized/dinheiro.svg"
+    },
+    {
+      "id": "transferencia",
+      "file": "transferencia.svg",
+      "label": "Transferência",
+      "cat": "Financeiro",
+      "fn": "Transferência bancária entre contas.",
+      "path": "icons/optimized/transferencia.svg"
     }
   ],
   "components": "documentation/components.json",

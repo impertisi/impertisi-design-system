@@ -1970,6 +1970,24 @@ export const icons = {
       0.9856,
       0.9856
     ]
+  },
+  "dinheiro": {
+    "id": "dinheiro",
+    "file": "dinheiro.svg",
+    "label": "Dinheiro",
+    "cat": "Financeiro",
+    "fn": "Pagamento ou recebimento em espécie.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <path d=\"M4.3998 6.3001H19.5999C20.649 6.3001 21.5 7.1511 21.5 8.2003L21.4996 15.8001C21.5 16.8486 20.649 17.6995 19.5999 17.6995L4.3998 17.6999C3.351 17.6995 2.5 16.8486 2.5 15.7997V8.2003C2.5 7.1511 3.351 6.3001 4.4001 6.3001L4.3998 6.3001ZM13.8991 12.0002C13.8991 10.951 13.0485 10.1004 11.9996 10.1004C10.9505 10.1004 10.0999 10.951 10.0999 12.0002C10.0999 13.0494 10.9505 13.9 11.9996 13.9C13.0485 13.9 13.8991 13.0494 13.8991 12.0002ZM17.6994 12.0002H17.7087M6.2996 12.0002H6.3089\"/>\n</svg>\n",
+    "inner": "<path d=\"M4.3998 6.3001H19.5999C20.649 6.3001 21.5 7.1511 21.5 8.2003L21.4996 15.8001C21.5 16.8486 20.649 17.6995 19.5999 17.6995L4.3998 17.6999C3.351 17.6995 2.5 16.8486 2.5 15.7997V8.2003C2.5 7.1511 3.351 6.3001 4.4001 6.3001L4.3998 6.3001ZM13.8991 12.0002C13.8991 10.951 13.0485 10.1004 11.9996 10.1004C10.9505 10.1004 10.0999 10.951 10.0999 12.0002C10.0999 13.0494 10.9505 13.9 11.9996 13.9C13.0485 13.9 13.8991 13.0494 13.8991 12.0002ZM17.6994 12.0002H17.7087M6.2996 12.0002H6.3089\"/>"
+  },
+  "transferencia": {
+    "id": "transferencia",
+    "file": "transferencia.svg",
+    "label": "Transferência",
+    "cat": "Financeiro",
+    "fn": "Transferência bancária entre contas.",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <polyline points=\"10.9448 17.2776 16.2222 12.0002 21.5 17.2776\"/>\n  <polyline points=\"2.5 6.7224 7.7778 12.0002 13.0552 6.7224\"/>\n</svg>\n",
+    "inner": "<polyline points=\"10.9448 17.2776 16.2222 12.0002 21.5 17.2776\"/>\n  <polyline points=\"2.5 6.7224 7.7778 12.0002 13.0552 6.7224\"/>"
   }
 } as const;
 export type IconName = keyof typeof icons;

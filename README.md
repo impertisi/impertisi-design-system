@@ -107,3 +107,7 @@ Disponíveis na galeria Ícones, manifesto e registro TypeScript para uso por Ca
 ## V3.4.5 — Renderização dos ícones de produtos
 
 Correção técnica dos 71 SVGs de produtos e medidas. Coordenadas normalizadas diretamente na grade 24 × 24, sem transformação de escala ou cálculos CSS de espessura. Traço explícito em unidades da grade, com mínimo visual de 0,85 para a linha dominante dos desenhos contornados. Proporção entre traços de detalhe preservada; formas preenchidas, identificadores, geometria original e ícones anteriores intactos. A galeria e ImpertisiIcon permitem ajuste de espessura por valores numéricos; a cor permanece currentColor. Os arquivos originais e pranchas permanecem inalterados. Nenhum aplicativo consumidor foi alterado.
+
+## V3.4.6 — Formas de pagamento
+
+Dois novos ícones oficiais Financeiro, extraídos da prancha original `documentation/originals/att5.svg`: `dinheiro` e `transferencia`. Geometria preservada e normalizada em 24 × 24, currentColor, traço 1,5 e extremidades arredondadas. Usar `pix2` para Pix e `pagamentos` para cartões de crédito e débito. Disponíveis na galeria e registro TypeScript; 171 ícones no total. Nenhum app consumidor foi alterado ou publicado.
